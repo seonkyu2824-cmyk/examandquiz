@@ -257,6 +257,13 @@
   function fragment(html) {
     var tpl = document.createElement("template");
     tpl.innerHTML = html;
+    // 조각 머리의 주석(<!-- id · 출처 · 주제 -->)은 주제 힌트가 들어 있으니 DOM에 넣지 않는다.
+    var walker = document.createTreeWalker(tpl.content, NodeFilter.SHOW_COMMENT);
+    var comments = [];
+    while (walker.nextNode()) comments.push(walker.currentNode);
+    comments.forEach(function (c) {
+      c.remove();
+    });
     var base = data.base || "";
     tpl.content.querySelectorAll("[src]").forEach(function (n) {
       var src = n.getAttribute("src");
@@ -303,7 +310,7 @@
     if (it.label) head.appendChild(el("span", "q-label", it.label));
     var ex = examLabel(it.exam);
     if (ex) head.appendChild(el("span", "badge exam-badge", ex));
-    if (it.topic) head.appendChild(el("span", "q-topic", it.topic));
+    // topic은 쓸 식을 알려 주는 힌트라서 풀이를 열 때 풀이 위에 그린다(openSolution).
     li.appendChild(head);
 
     var body = el("div", "frag q-frag");
@@ -380,6 +387,12 @@
     Promise.all([fetchText((data.base || "") + it.solutionFile), ensurePreamble()])
       .then(function (r) {
         sol.innerHTML = "";
+        if (it.topic) {
+          var tp = el("p", "sol-topic");
+          tp.appendChild(el("span", "label", "주제 "));
+          tp.appendChild(document.createTextNode(it.topic));
+          sol.appendChild(tp);
+        }
         sol.appendChild(fragment(r[0]));
         EQ.math(sol);
       })
@@ -410,6 +423,14 @@
     }
   }
 
+  // 좁은 화면에서 풀이 그림은 폭에 맞게 줄어 있다. 그림을 누르면 원래 크기로 키워 그 안에서 가로로 밀어 본다.
+  list.addEventListener("click", function (e) {
+    var fig = e.target.closest && e.target.closest(".s-frag figure.sv");
+    if (!fig) return;
+    if (!fig.classList.contains("zoomed") && fig.clientWidth >= 640) return; // 넓은 화면은 이미 원래 크기
+    fig.classList.toggle("zoomed");
+  });
+
   function renderJump() {
     var nav = document.getElementById("jump");
     nav.innerHTML = "";
@@ -422,7 +443,7 @@
       var a = el("a", null, it.label || String(it.no));
       a.href = "#q-" + it.no;
       a.dataset.no = it.no;
-      a.title = it.no + ". " + (it.topic || "");
+      a.title = "문항 " + it.no;
       var g = state.graded[it.no];
       if (g === true) a.classList.add("right");
       else if (g === false) a.classList.add("wrong");

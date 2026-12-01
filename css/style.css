@@ -256,7 +256,15 @@ textarea.essay {
   margin: 8px 0; padding: 6px; background: #fff; border-radius: 8px;
   overflow-x: auto; -webkit-overflow-scrolling: touch;
 }
-.frag figure.sv svg { display: block; width: 100%; min-width: 480px; max-width: 720px; height: auto; margin: 0 auto; }
+.frag figure.sv svg { display: block; width: 100%; max-width: 720px; height: auto; margin: 0 auto; }
+.frag figure.sv.zoomed svg { width: 720px; max-width: none; }
+.frag figure.sv.zoomed figcaption { position: sticky; left: 0; max-width: calc(100vw - 72px); }
+@media (max-width: 640px) {
+  .frag figure.sv { cursor: zoom-in; }
+  .frag figure.sv.zoomed { cursor: zoom-out; }
+}
+.sol-topic { margin: 12px 0 4px; font-weight: 600; }
+.sol-topic .label { color: var(--muted); font-weight: 400; font-size: 0.85rem; }
 .frag figure.sv figcaption { font-size: 0.8rem; color: #5a6270; margin-top: 4px; }
 .frag ol.steps { margin: 0.4em 0 0; padding: 0; list-style: none; counter-reset: s; }
 .frag ol.steps > li { position: relative; padding: 0.15em 0 0.15em 30px; margin: 0.35em 0; counter-increment: s; }
