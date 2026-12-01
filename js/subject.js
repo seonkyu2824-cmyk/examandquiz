@@ -41,7 +41,15 @@
     if (rec.score && rec.score.total) return "지난 결과 " + rec.score.correct + "/" + rec.score.total;
     if (rec.score) return "지난 풀이 완료";
     var n = Object.keys(rec.answers || {}).length + Object.keys(rec.graded || {}).length;
-    return n ? "푸는 중" : null;
+    if (!n) return null;
+    // 채점(또는 스스로 채점)한 문항이 있으면 중간 결과를 같이 보인다.
+    var g = rec.graded || {};
+    var marked = 0, right = 0;
+    Object.keys(g).forEach(function (k) {
+      if (g[k] === true || g[k] === false) marked++;
+      if (g[k] === true) right++;
+    });
+    return marked ? "푸는 중 · 맞음 " + right + "/" + marked : "푸는 중";
   }
 
   order.forEach(function (g) {

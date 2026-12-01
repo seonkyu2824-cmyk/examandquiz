@@ -1,0 +1,79 @@
+<!-- P3.54 · 2025 기말 #2 (25점) · 선운동량 · 마노미터 — 축소관 볼트 힘 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 2의 관 축소부에서 $D_1$ = 8 cm, $D_2$ = 5 cm, $p_2$ = 1 atm이다. 모든 유체는 20 °C다. $V_1$ = 5 m/s이고 마노미터 눈금이 $h$ = 58 cm일 때, 플랜지 볼트들이 견뎌야 하는 전체 힘을 추정하라.</p>
+<p>* 20 °C 물의 밀도 $\rho_w$ = 998 kg/m³, 20 °C 수은의 밀도 $\rho_m$ = 13,575 kg/m³</p>
+<p>* 힌트: 여기서는 베르누이 방정식을 쓰지 말 것.</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>중력가속도 $g$ = 9.81 m/s². (물과 수은의 밀도는 시험지에 주어져 있다.)</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>$D_1$ = 8 cm, $D_2$ = 5 cm, $V_1$ = 5 m/s, $p_2$ = 1 atm(게이지 0). 마노미터(수은) 눈금 $h$ = 58 cm. $\rho_w$ = 998 kg/m³, $\rho_m$ = 13,575 kg/m³. 베르누이 사용 금지</td></tr>
+<tr><td>구할 것</td><td>플랜지 볼트가 견디는 전체 힘 $F_B$[N]</td></tr>
+<tr><td>쓰는 식</td><td>마노미터 식 $p_1 - p_2 = (\rho_m - \rho_w)gh$(§36 끝 상자, 식 36.5), 질량 보존(§28), $x$ 방향 운동량 식(§31), 게이지 압력 힘 $(p - p_a)A$(§33), 검사면이 고체를 자른 곳의 힘(§31)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>물은 왼쪽 ①에서 오른쪽 ②로 흐른다. 플랜지(볼트)는 ① 바로 오른쪽, 축소부가 시작되는 곳에 있다. 마노미터는 ①과 ②의 관 아래쪽에 연결되어 있고, ① 쪽 다리의 수은이 낮다. 관은 수평이다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<path d="M60,60 L250,60 L400,80 L640,80" fill="none" stroke="#1f2430" stroke-width="2"/>
+<path d="M60,140 L250,140 L400,120 L640,120" fill="none" stroke="#1f2430" stroke-width="2"/>
+<rect x="196" y="40" width="10" height="120" fill="#8a93a3" stroke="#1f2430"/>
+<rect x="208" y="40" width="10" height="120" fill="#8a93a3" stroke="#1f2430"/>
+<text x="150" y="178" fill="#1f2430" font-size="12">플랜지 · 볼트</text>
+<rect x="212" y="46" width="388" height="108" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="470" y="64" fill="#c0392b" font-size="12">검사체적</text>
+<line x1="80" y1="100" x2="180" y2="100" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="70" y="88" fill="#2563a8">① V<tspan dy="4" font-size="10">1</tspan><tspan dy="-4"> = 5 m/s</tspan></text>
+<line x1="540" y1="100" x2="680" y2="100" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="604" y="72" fill="#2563a8" font-size="12">② V<tspan dy="4" font-size="10">2</tspan><tspan dy="-4">, p</tspan><tspan dy="4" font-size="10">2</tspan><tspan dy="-4"> = 1 atm</tspan></text>
+<line x1="226" y1="112" x2="270" y2="112" stroke="#c0392b" stroke-width="2" marker-end="url(#mk-r)"/>
+<text x="226" y="132" fill="#c0392b" font-size="11">(p<tspan dy="3" font-size="8">1</tspan><tspan dy="-3"> − p</tspan><tspan dy="3" font-size="8">a</tspan><tspan dy="-3">)A</tspan><tspan dy="3" font-size="8">1</tspan></text>
+<line x1="270" y1="30" x2="222" y2="30" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="276" y="34" fill="#c0392b">F<tspan dy="4" font-size="10">B</tspan><tspan dy="-4"> (볼트가 축소부를 당기는 힘)</tspan></text>
+<path d="M120,140 L120,250 L560,250 L560,120" fill="none" stroke="#1f2430" stroke-width="2"/>
+<path d="M136,140 L136,234 L544,234 L544,120" fill="none" stroke="#1f2430" stroke-width="2"/>
+<path d="M121,226 L135,226 L135,235 L545,235 L545,168 L559,168 L559,249 L121,249 z" fill="#b9c0cc"/>
+<line x1="110" y1="226" x2="580" y2="226" stroke="#8a93a3" stroke-dasharray="3 3"/>
+<line x1="572" y1="170" x2="572" y2="224" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="580" y="202" fill="#1f2430">h = 58 cm</text>
+<text x="260" y="276" fill="#1f2430" font-size="12">수은 (ρ<tspan dy="4" font-size="9">m</tspan><tspan dy="-4"> = 13,575 kg/m³), 다리 위쪽은 물</tspan></text>
+<line x1="40" y1="200" x2="80" y2="200" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="84" y="204" fill="#1f2430" font-size="12">x</text>
+</svg>
+<figcaption>검사체적(빨간 점선)은 플랜지에서 볼트를 자르고 축소부와 그 안의 물을 감싼다. ① 쪽 수은이 h만큼 낮으므로 ①의 압력이 높다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(압력 차) 마노미터.</b> 베르누이를 쓰지 말라고 했으므로 압력 차는 마노미터로만 구한다. 다리 위쪽은 물, 아래는 수은이다. §36 끝 상자의 식을 쓴다.
+$$p_1 - p_2 = (\rho_m - \rho_w)\,g\,h = (13\,575 - 998)(9.81)(0.58)$$
+$$p_1 - p_2 = 12\,577 \times 5.690 = 71\,560\ \text{Pa}$$
+관 중심선은 높이가 같고, 단면 안에서 압력은 정수압으로 변하므로 두 탭의 높이가 조금 달라도 중심선의 압력 차를 이 식으로 읽는다. [보충] $p_2$는 1 atm이므로 ①의 게이지 압력은 $p_1 - p_a$ = 71,560 Pa다.</li>
+<li><b>질량 보존.</b> 정상 · 비압축이다(§28).
+$$A_1 = \frac{\pi(0.08)^2}{4} = 5.027\times10^{-3}\ \text{m}^2$$
+$$\dot m = \rho_wA_1V_1 = 998 \times 5.027\times10^{-3} \times 5 = 25.08\ \text{kg/s}$$
+$$V_2 = V_1\left(\frac{D_1}{D_2}\right)^2 = 5 \times \left(\frac{8}{5}\right)^2 = 12.8\ \text{m/s}$$</li>
+<li><b>검사체적과 좌표.</b> 플랜지에서 볼트를 자르고, 축소부 벽과 그 안의 물을 ②까지 감싼다(그림의 빨간 점선). 흐름 방향을 $+x$로 잡는다. 축소부 바깥면은 대기압이라 상쇄된다(§33). 남는 압력 힘은 ①의 물 단면에 작용하는 게이지 압력이고, 검사체적 안쪽($+x$)을 향한다. ②는 게이지 0이다. 볼트 힘 $F_B$는 축소부를 상류 쪽으로 붙잡으므로 $-F_B$로 쓴다.
+$$\sum F_x = (p_1 - p_a)A_1 - F_B$$</li>
+<li><b>각 흐름의 $x$ 성분.</b>
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>$x$ 성분 $u$</th></tr></thead>
+<tbody><tr><td>입구 ①</td><td>25.08 kg/s</td><td>+5 m/s</td></tr>
+<tr><td>출구 ②</td><td>25.08 kg/s</td><td>+12.8 m/s</td></tr></tbody></table></div></li>
+<li><b>$x$ 방향 운동량 식.</b> 정상 유동이다(§31).
+$$(p_1 - p_a)A_1 - F_B = \dot m\,(V_2 - V_1)$$
+$F_B$에 대해 푼다.
+$$F_B = (p_1 - p_a)A_1 - \dot m\,(V_2 - V_1)$$</li>
+<li><b>숫자를 넣는다.</b>
+$$(p_1 - p_a)A_1 = 71\,560 \times 5.027\times10^{-3} = 359.7\ \text{N}$$
+$$\dot m\,(V_2 - V_1) = 25.08 \times (12.8 - 5) = 195.6\ \text{N}$$
+$$F_B = 359.7 - 195.6 = 164.1\ \text{N}$$</li>
+</ol>
+<p class="ans"><b>답</b> $F_B \approx 164$ N. 볼트들은 축소부를 상류 쪽으로 당겨 붙잡는다(볼트는 인장을 받는다).</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>부호.</b> 입구 압력이 축소부를 하류로 미는 힘(360 N) 가운데 물을 5 m/s에서 12.8 m/s로 가속하는 데 196 N이 쓰이고, 나머지 164 N을 볼트가 붙잡는다. $F_B$ &gt; 0이라 그림에 가정한 방향이 맞다.</p>
+<p><b>베르누이와 비교.</b> 마찰이 없다고 보고 베르누이를 쓰면 $p_1 - p_2 = \frac12(998)(12.8^2 - 5^2) = 69.3$ kPa로 마노미터 값 71.6 kPa보다 조금 작다. 차이는 손실이다. 문제가 베르누이를 쓰지 말라고 한 이유다. [보충]</p>
+<p><b>단위.</b> Pa × m² = N, (kg/s)(m/s) = N이다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>마노미터 식에서 물의 밀도를 빼먹는다.</b> 다리 위쪽이 물이라 $(\rho_m - \rho_w)$다. 수은만 쓰면 $p_1 - p_2$ = 77.2 kPa가 되어 볼트 힘이 약 192 N으로 틀린다.</p>
+<p><b>절대 압력으로 압력 힘을 계산한다.</b> 축소부 바깥에 대기압이 고르게 작용하므로 입구에는 게이지 압력만 쓴다(§33). 절대 압력 $p_1$을 쓰면 대기압 몫(약 500 N)이 잘못 더해진다.</p>
+<p><b>$\dot m(V_2 - V_1)$의 부호.</b> 물이 빨라지므로 이 항은 양수이고, 볼트 힘을 줄인다.</p></div>
+</div>

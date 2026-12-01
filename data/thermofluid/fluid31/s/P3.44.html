@@ -1,0 +1,93 @@
+<!-- P3.44 · White P3.44 · 선운동량 — V자 후류와 항력 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>고른 흐름이 물속에 잠긴 두꺼운 원기둥을 지나가면, 하류에 속도가 느린 넓은 후류(wake)가 생긴다. 그림 P3.44는 이 후류를 V자 모양으로 단순화한 것이다. 압력 $p_1$과 $p_2$는 거의 같다. 흐름이 2차원이고 비압축성이며 종이면에 수직인 폭이 $b$일 때, 원기둥이 받는 항력 $F$의 식을 유도하라. 그 결과를 물체 길이를 기준으로 한 무차원 항력 계수 $C_D = F/(\rho U^2 bL)$의 꼴로 다시 써라.</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>단면 1(상류): 속도 $U$로 고름, 압력 $p_1$. 단면 2(하류): 가운데에서 $U/2$, 위아래로 거리 $L$인 곳에서 $U$가 되는 V자 분포, 압력 $p_2 \approx p_1$. 2차원 · 비압축성 · 정상, 폭 $b$</td></tr>
+<tr><td>구할 것</td><td>원기둥이 받는 항력 $F$의 식, 그리고 $C_D = F/(\rho U^2bL)$</td></tr>
+<tr><td>쓰는 식</td><td>유선(§22): 유선을 가로지르는 흐름은 없다. 질량 보존(§28), 고르지 않은 단면의 유량 $\int u\,dA$(§29), $x$ 방향 운동량 식(§31), 고른 압력의 상쇄(§33)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>단면 2의 분포: 가운데($y = 0$)에서 $U/2$, $y = \pm L$에서 $U$이고 그 사이는 직선. 원기둥의 길이(가로)는 $2L$로 표시되어 있다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<path d="M100,80 C260,80 400,62 560,60" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<path d="M100,200 C260,200 400,218 560,220" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<line x1="100" y1="80" x2="100" y2="200" stroke="#c0392b" stroke-dasharray="6 4"/>
+<line x1="560" y1="60" x2="560" y2="220" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="250" y="52" fill="#c0392b" font-size="12">위 경계 = 유선 (흐름이 넘지 않음)</text>
+<text x="250" y="240" fill="#c0392b" font-size="12">아래 경계 = 유선</text>
+<line x1="24" y1="92" x2="98" y2="92" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="24" y1="120" x2="98" y2="120" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="24" y1="148" x2="98" y2="148" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="24" y1="176" x2="98" y2="176" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<text x="24" y="66" fill="#2563a8">① U (고름)</text>
+<ellipse cx="300" cy="140" rx="70" ry="22" fill="#d9dee7" stroke="#1f2430"/>
+<text x="280" y="145" fill="#1f2430" font-size="12">원기둥</text>
+<line x1="226" y1="140" x2="180" y2="140" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="110" y="188" fill="#c0392b" font-size="12">F (원기둥이 유체를 미는 힘)</text>
+<line x1="560" y1="60" x2="638" y2="60" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="560" y1="100" x2="618" y2="100" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="560" y1="140" x2="598" y2="140" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="560" y1="180" x2="618" y2="180" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="560" y1="220" x2="638" y2="220" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<path d="M640,60 L600,140 L640,220" fill="none" stroke="#2563a8" stroke-dasharray="4 3"/>
+<text x="604" y="145" fill="#2563a8" font-size="12">U/2</text>
+<text x="646" y="64" fill="#2563a8" font-size="12">U</text>
+<text x="646" y="224" fill="#2563a8" font-size="12">U</text>
+<text x="574" y="246" fill="#2563a8">② V자 분포</text>
+<line x1="690" y1="62" x2="690" y2="138" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="696" y="104" fill="#1f2430">L</text>
+<line x1="690" y1="142" x2="690" y2="218" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="696" y="184" fill="#1f2430">L</text>
+<line x1="84" y1="82" x2="84" y2="198" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="40" y="214" fill="#1f2430" font-size="12">입구 높이 2h = ?</text>
+<line x1="24" y1="272" x2="64" y2="272" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="68" y="276" fill="#1f2430" font-size="12">x</text>
+<line x1="24" y1="272" x2="24" y2="240" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="30" y="244" fill="#1f2430" font-size="12">y</text>
+</svg>
+<figcaption>위아래 경계를 유선으로 잡은 검사체적(빨간 점선). 후류에서 느려진 만큼 유선 사이가 벌어져, 입구 높이 2h는 출구 높이 2L보다 작다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적을 잡는다.</b> 하류 단면 ②의 위 끝($y = L$)과 아래 끝($y = -L$)을 지나는 두 유선을 위아래 경계로 잡는다. 유선은 속도에 접하는 선이라 유선을 가로지르는 흐름이 없다(§22). 그래서 유체는 왼쪽 단면 ①로만 들어와 오른쪽 단면 ②로만 나간다. 입구 쪽 높이는 아직 모르므로 $2h$로 둔다. 흐름 방향을 $+x$로 잡는다.</li>
+<li><b>출구의 속도 분포를 식으로.</b> 위쪽 절반($0 \le y \le L$)에서 속도는 $y = 0$에서 $U/2$, $y = L$에서 $U$이고 그 사이가 직선이다.
+$$u(y) = \frac{U}{2}\left(1 + \frac{y}{L}\right), \qquad 0 \le y \le L$$
+아래쪽 절반은 위쪽과 대칭이다.</li>
+<li><b>출구 유량.</b> §29처럼 단면을 높이 $dy$인 띠로 나눈다. 띠 하나(넓이 $b\,dy$)를 지나는 부피는 $u(y)\,b\,dy$다. 위쪽 절반을 먼저 더한다.
+$$\int_0^L u(y)\,b\,dy = \frac{Ub}{2}\int_0^L\left(1 + \frac{y}{L}\right)dy = \frac{Ub}{2}\left(L + \frac{L}{2}\right) = \frac34\,ULb$$
+아래쪽 절반도 같으므로 출구 전체는 두 배다.
+$$Q_2 = \frac32\,ULb$$</li>
+<li><b>질량 보존으로 입구 높이를 구한다.</b> 비압축성 정상 유동이라 입구 유량과 출구 유량이 같다(§28). 입구는 높이 $2h$에 속도 $U$가 고르다.
+$$U(2h)b = \frac32\,ULb$$
+양변을 $Ub$로 나눈다.
+$$2h = \frac32 L$$</li>
+<li><b>압력 힘.</b> $p_1 \approx p_2$이고, 위아래 경계도 흐름 바깥의 같은 압력이라고 보면, 닫힌 면에 고른 압력이 작용하는 것이라 상쇄된다(§33). 유선 경계는 원기둥에서 멀어 마찰도 없다고 본다. 남는 $x$ 방향 힘은 원기둥이 검사체적 안의 유체를 미는 힘 하나다. 원기둥은 흐름을 막으므로 이 힘은 상류 쪽($-x$)이다. 크기를 $F$로 두고 $-F$로 쓴다.</li>
+<li><b>들어오는 운동량.</b> 입구는 속도가 고르다. 질량 유량 $\rho U(2h)b$에 속도 $U$를 곱한다.
+$$(\dot m\,u)_{in} = \rho U(2h)b \cdot U = \rho U^2\left(\frac32 L\right)b = \frac32\rho U^2Lb$$</li>
+<li><b>나가는 운동량.</b> 출구는 속도가 고르지 않다. 띠 하나를 1초에 지나는 질량은 $\rho u(y)\,b\,dy$이고, 그 질량이 $x$ 방향 속도 $u(y)$를 싣고 나간다. 그래서 띠마다 $\rho u(y)^2\,b\,dy$를 더한다. 위쪽 절반을 먼저 계산한다.
+$$\int_0^L \rho u(y)^2 b\,dy = \rho b\,\frac{U^2}{4}\int_0^L\left(1 + \frac{y}{L}\right)^2 dy$$
+$\xi = y/L$로 바꾸면 $\int_0^L(1 + y/L)^2dy = L\int_0^1(1 + \xi)^2d\xi = L\left[\frac{(1+\xi)^3}{3}\right]_0^1 = L\,\frac{8 - 1}{3} = \frac73L$이다.
+$$\int_0^L \rho u(y)^2 b\,dy = \rho b\,\frac{U^2}{4}\cdot\frac73L = \frac{7}{12}\rho U^2Lb$$
+아래쪽 절반을 더해 두 배로 한다.
+$$(\dot m\,u)_{out} = \frac76\rho U^2Lb$$</li>
+<li><b>$x$ 방향 운동량 식.</b> 정상 유동이다(§31).
+$$\sum F_x = (\dot m\,u)_{out} - (\dot m\,u)_{in}$$
+$$-F = \frac76\rho U^2Lb - \frac32\rho U^2Lb$$
+$\frac32 = \frac96$이므로
+$$-F = -\frac26\rho U^2Lb = -\frac13\rho U^2Lb$$
+$$F = \frac13\rho U^2Lb$$</li>
+<li><b>항력과 항력 계수.</b> 8단계의 $F$는 원기둥이 유체를 상류 쪽으로 미는 힘이다. 작용 · 반작용으로 유체는 원기둥을 하류 쪽($+x$)으로 같은 크기로 민다. 이것이 항력이다. 정의대로 나눈다.
+$$C_D = \frac{F}{\rho U^2bL} = \frac13$$</li>
+</ol>
+<p class="ans"><b>답</b> 항력 $F = \dfrac13\rho U^2bL$ (유체가 원기둥을 하류 쪽으로 미는 힘), $C_D = \dfrac13 \approx 0.333$</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>부호.</b> 나가는 운동량($\frac76$)이 들어오는 운동량($\frac96$)보다 작다. 유체가 느려졌으므로 누군가 유체를 뒤로 밀었다는 뜻이고, 그 누군가가 원기둥이다. 항력이 하류 쪽을 향하는 것과 맞다.</p>
+<p><b>극한.</b> 후류가 없어 출구도 $U$로 고르면, 입구 높이가 $2L$이고 운동량이 들어온 만큼 나가므로 $F = 0$이다. 속도가 줄어든 만큼만 항력이 생긴다.</p>
+<p><b>단위.</b> $\rho U^2Lb$는 (kg/m³)(m²/s²)(m)(m) = kg·m/s² = N이다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>입구 높이를 $2L$로 둔다.</b> 위아래 경계가 유선이면 그 사이로 지나는 유량이 입구와 출구에서 같아야 한다. 출구에서 유체가 느려졌으므로 입구 높이는 $\frac32L$로 더 좁다. $2L$로 두면 항력이 $\frac56\rho U^2Lb$로 틀린다.</p>
+<p><b>출구 운동량을 $\dot m \times (\text{평균 속도})$로 쓴다.</b> 속도가 고르지 않으면 $u(y)^2$을 적분해야 한다. 평균 속도 $\frac34U$를 써서 $\frac32\rho ULb \times \frac34U$로 계산하면 $\frac98\rho U^2Lb$가 되어, 맞는 값 $\frac76\rho U^2Lb$와 다르다.</p>
+<p><b>위아래 경계를 직선($y = \pm L$)으로 잡는 방법.</b> 그렇게 잡으면 위아래 면으로 유체가 빠져나가고, 그 유체는 $x$ 방향 속도 $U$를 싣고 나간다. 그 몫까지 넣으면 같은 답이 나온다. [보충]</p></div>
+</div>

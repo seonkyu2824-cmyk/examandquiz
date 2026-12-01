@@ -1,0 +1,87 @@
+<!-- P1.48 · White P1.48 · 점성 — 두 유체 사이 평판 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 P1.48처럼 얇은 판이 고정된 두 판 사이에 놓여 있고, 위아래 고정판과는 각각 점성이 아주 큰 액체 $\mu_1$, $\mu_2$로 떨어져 있다. 판 사이 간격 $h_1$과 $h_2$는 그림처럼 서로 다르다. 가운데 판이 각 유체와 닿는 면적은 $A$다. (a) 각 유체 속의 속도 분포가 직선이라고 가정하고, 판을 속도 $V$로 끄는 데 필요한 힘 $F$를 유도하라. (b) 두 점성계수 $\mu_1$과 $\mu_2$ 사이에 반드시 성립해야 하는 관계가 있는가?</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>위층: 점성계수 $\mu_1$, 두께 $h_1$. 아래층: 점성계수 $\mu_2$, 두께 $h_2$. 가운데 판의 속도 $V$, 판이 각 유체와 닿는 면적 $A$. 위아래 판은 고정. 숫자는 없고 모두 기호다.</td></tr>
+<tr><td>구할 것</td><td>(a) 판을 $V$로 끄는 힘 $F$의 식 (b) $\mu_1$과 $\mu_2$ 사이에 꼭 필요한 관계가 있는지</td></tr>
+<tr><td>쓰는 식</td><td>뉴턴의 점성 법칙 $\tau = \mu\,du/dy$(§13), 얇은 막의 전단력 $F = \mu VA/h$(§15), 힘의 균형</td></tr>
+<tr><td>그림에서 읽는 값</td><td>위층 두께 $h_1$이 아래층 두께 $h_2$보다 두껍게 그려져 있다. 힘 $F$와 속도 $V$는 오른쪽을 향한다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<text x="20" y="22" font-weight="700" fill="#1f2430">(가) 판이 받는 힘</text>
+<rect x="30" y="40" width="300" height="12" fill="#8a93a3" stroke="#1f2430"/>
+<text x="250" y="36" fill="#1f2430" font-size="12">고정판</text>
+<rect x="30" y="52" width="300" height="86" fill="#fbf1cf"/>
+<text x="40" y="96" fill="#1f2430">μ<tspan dy="4" font-size="10">1</tspan></text>
+<rect x="100" y="130" width="160" height="8" fill="#d9dee7" stroke="#1f2430"/>
+<rect x="30" y="138" width="300" height="44" fill="#fbf1cf"/>
+<text x="40" y="166" fill="#1f2430">μ<tspan dy="4" font-size="10">2</tspan></text>
+<rect x="30" y="182" width="300" height="12" fill="#8a93a3" stroke="#1f2430"/>
+<line x1="312" y1="54" x2="312" y2="128" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="292" y="96" fill="#1f2430">h<tspan dy="4" font-size="10">1</tspan></text>
+<line x1="312" y1="140" x2="312" y2="180" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="292" y="166" fill="#1f2430">h<tspan dy="4" font-size="10">2</tspan></text>
+<line x1="264" y1="134" x2="330" y2="134" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="268" y="124" fill="#c0392b" font-size="12">F</text>
+<line x1="180" y1="122" x2="120" y2="122" stroke="#c0392b" stroke-width="2" marker-end="url(#mk-r)"/>
+<text x="124" y="116" fill="#c0392b" font-size="12">τ<tspan dy="4" font-size="9">1</tspan><tspan dy="-4">A</tspan></text>
+<line x1="180" y1="148" x2="120" y2="148" stroke="#c0392b" stroke-width="2" marker-end="url(#mk-r)"/>
+<text x="124" y="164" fill="#c0392b" font-size="12">τ<tspan dy="4" font-size="9">2</tspan><tspan dy="-4">A</tspan></text>
+<text x="30" y="212" fill="#5b6472" font-size="12">위층과 아래층이 모두 판을 왼쪽으로 붙잡는다</text>
+<line x1="30" y1="254" x2="70" y2="254" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="74" y="258" fill="#1f2430" font-size="12">x</text>
+<line x1="30" y1="254" x2="30" y2="226" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="36" y="232" fill="#1f2430" font-size="12">y</text>
+
+<line x1="360" y1="14" x2="360" y2="262" stroke="#d9dee7"/>
+
+<text x="380" y="22" font-weight="700" fill="#1f2430">(나) 두 층 속의 속도 분포</text>
+<rect x="400" y="40" width="280" height="12" fill="#8a93a3" stroke="#1f2430"/>
+<text x="560" y="36" fill="#1f2430" font-size="12">속도 0</text>
+<rect x="400" y="130" width="280" height="8" fill="#d9dee7" stroke="#1f2430"/>
+<rect x="400" y="182" width="280" height="12" fill="#8a93a3" stroke="#1f2430"/>
+<text x="560" y="212" fill="#1f2430" font-size="12">속도 0</text>
+<line x1="430" y1="52" x2="430" y2="182" stroke="#1f2430"/>
+<line x1="430" y1="52" x2="530" y2="130" stroke="#2563a8" stroke-dasharray="4 3"/>
+<line x1="430" y1="182" x2="530" y2="138" stroke="#2563a8" stroke-dasharray="4 3"/>
+<line x1="430" y1="78" x2="463" y2="78" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="430" y1="104" x2="497" y2="104" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="430" y1="134" x2="530" y2="134" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="430" y1="160" x2="480" y2="160" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<text x="540" y="124" fill="#2563a8" font-size="12">V (판과 같은 속도)</text>
+<text x="560" y="88" fill="#5b6472" font-size="12">기울기 V/h<tspan dy="4" font-size="9">1</tspan></text>
+<text x="540" y="168" fill="#5b6472" font-size="12">기울기 V/h<tspan dy="4" font-size="9">2</tspan></text>
+<text x="380" y="248" fill="#5b6472" font-size="12">두 층 모두 0에서 V까지 직선으로 변한다</text>
+</svg>
+<figcaption>(가) 오른쪽으로 끄는 힘 F와, 위아래 유체가 판을 붙잡는 전단력 τ₁A, τ₂A. (나) 아래층이 얇아서 속도 기울기가 더 가파르다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>면에 닿은 유체의 속도.</b> 고체에 닿은 유체는 그 고체와 같은 속도로 움직인다(no-slip 조건, §15). 위아래 고정판에 닿은 유체는 속도가 0이고, 가운데 판에 닿은 유체는 판과 같은 $V$로 움직인다.</li>
+<li><b>층마다 속도 구배.</b> 문제에서 속도 분포를 직선으로 두라고 했으므로 층 안의 유체 속도를 $u$라 하면 각 층의 속도 구배는 (두 면의 속도 차) ÷ (간격)이다.
+$$\left.\frac{du}{dy}\right|_1 = \frac{V - 0}{h_1} = \frac{V}{h_1}, \qquad \left.\frac{du}{dy}\right|_2 = \frac{V - 0}{h_2} = \frac{V}{h_2}$$</li>
+<li><b>층마다 전단 응력.</b> 뉴턴의 점성 법칙 $\tau = \mu\,du/dy$(§13)에 넣는다.
+$$\tau_1 = \frac{\mu_1 V}{h_1}, \qquad \tau_2 = \frac{\mu_2 V}{h_2}$$</li>
+<li><b>힘의 방향.</b> 두 응력은 모두 판의 운동을 막는 방향, 곧 왼쪽($-x$)으로 판에 작용한다. 판의 윗면은 위층에, 아랫면은 아래층에 붙잡힌다. 각 면의 면적이 $A$이므로 전단력은 $\tau_1A$와 $\tau_2A$다.</li>
+<li><b>힘의 균형.</b> 판이 일정한 속도로 움직이므로 가속도가 0이고, $x$ 방향 힘의 합이 0이다(§2의 $F = ma$에서 $a = 0$).
+$$F - \tau_1 A - \tau_2 A = 0$$
+$F$에 대해 정리하고 3단계의 응력을 넣는다.
+$$F = \left(\frac{\mu_1 V}{h_1} + \frac{\mu_2 V}{h_2}\right)A$$
+공통인 $AV$로 묶는다.
+$$F = \left(\frac{\mu_1}{h_1} + \frac{\mu_2}{h_2}\right)AV \qquad \text{(a)}$$</li>
+<li><b>§15 예제로 확인한다.</b> §15 예제는 이 식에서 $\mu_1 = \mu_2$ = 0.05 kg/(m·s), $h_1$ = 0.01 m, $h_2$ = 0.005 m, $V$ = 0.4 m/s, $A$ = 0.18 m²인 경우다.
+$$F = \left(\frac{0.05}{0.01} + \frac{0.05}{0.005}\right)(0.18)(0.4) = (5 + 10)(0.072) = 1.08\ \text{N}$$
+예제의 답 1.08 N이 그대로 나온다.</li>
+<li><b>(b) 두 점성계수의 관계.</b> 위층의 전단 응력은 $\mu_1$과 $h_1$만으로, 아래층의 전단 응력은 $\mu_2$와 $h_2$만으로 따로 정해진다. 두 층은 판으로 막혀 서로 닿지 않으므로 두 응력이 같아야 할 이유가 없다. 끄는 힘 $F$는 두 힘의 합이 될 뿐이다. 따라서 $\mu_1$과 $\mu_2$ 사이에 반드시 성립해야 하는 관계는 없다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $F = \left(\dfrac{\mu_1}{h_1} + \dfrac{\mu_2}{h_2}\right)AV$, 판을 끄는 방향(오른쪽)   (b) 반드시 성립해야 하는 관계는 없다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>단위.</b> $\mu/h$는 kg/(m·s) ÷ m = kg/(m²·s)이고, 여기에 $A$[m²]와 $V$[m/s]를 곱하면 kg·m/s² = N이다.</p>
+<p><b>극한.</b> 아래층이 없으면($\mu_2 = 0$) $F = \mu_1AV/h_1$로 한 층짜리 막의 식(§15의 $F = \mu VA/h$)이 된다. 간격 $h_2$가 0에 가까워지면 $F$가 한없이 커진다. 좁은 틈일수록 끌기 힘들다는 §15 예제의 결론과 맞다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>한쪽 면만 계산한다.</b> 판은 윗면과 아랫면 두 곳에서 붙잡힌다. 두 전단력을 더해야 한다. 둘은 서로 반대 방향이 아니라 둘 다 왼쪽이다.</p>
+<p><b>(b)를 “두 응력이 같아야 한다”로 답한다.</b> 두 유체가 직접 맞닿아 있다면 경계에서 응력이 같아야 하지만, 이 문제에서는 판이 두 유체를 갈라 놓는다. 두 응력의 크기가 달라도 끄는 힘 $F$가 두 전단력의 합과 같아지면 판은 등속으로 움직인다. [보충]</p></div>
+</div>

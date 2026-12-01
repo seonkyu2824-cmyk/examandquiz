@@ -1,0 +1,82 @@
+<!-- P3.59 · White P3.59 · 선운동량 — 급확대관의 압력 회복 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>관 속 흐름이 그림 P3.59처럼 단면적 $A_1$에서 $A_2$로 갑자기 넓어지면, 모서리에 느리고 마찰이 작은 소용돌이(eddy)가 생기고 흐름은 하류로 가면서 서서히 $A_2$까지 퍼진다. 비압축성 정상 유동에 대해 그림에 제시한 검사체적을 쓰고, 모서리의 고리 모양 면에서 압력이 $p \approx p_1$이라고 가정하여, 하류의 압력이 다음과 같음을 보여라.</p>
+$$p_2 = p_1 + \rho V_1^2\,\frac{A_1}{A_2}\left(1 - \frac{A_1}{A_2}\right)$$
+<p>벽 마찰은 무시한다.</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>비압축성, 정상 유동. 상류: 압력 $p_1$, 속도 $V_1$, 단면적 $A_1$. 하류: 압력 $p_2$, 속도 $V_2$, 단면적 $A_2$. 모서리 고리 면(넓이 $A_2 - A_1$)의 압력은 $p_1$. 벽 마찰 없음</td></tr>
+<tr><td>구할 것</td><td>$p_2 = p_1 + \rho V_1^2(A_1/A_2)(1 - A_1/A_2)$임을 보이기</td></tr>
+<tr><td>쓰는 식</td><td>질량 보존(§28), $x$ 방향 운동량 식(§31), 평평한 면의 압력 힘 $F_p = pA$(§33)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>검사체적의 왼쪽 면은 관이 넓어지는 바로 그 단면(넓이 $A_2$)이다. 그 가운데 넓이 $A_1$로 흐름이 들어오고, 나머지 고리 부분은 소용돌이가 있는 모서리 면이다. 오른쪽 면은 흐름이 $A_2$로 다 퍼진 하류 단면이다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<rect x="40" y="96" width="200" height="8" fill="#8a93a3"/>
+<rect x="40" y="156" width="200" height="8" fill="#8a93a3"/>
+<rect x="232" y="56" width="8" height="48" fill="#8a93a3"/>
+<rect x="232" y="156" width="8" height="48" fill="#8a93a3"/>
+<rect x="232" y="48" width="440" height="8" fill="#8a93a3"/>
+<rect x="232" y="204" width="440" height="8" fill="#8a93a3"/>
+<rect x="244" y="58" width="376" height="144" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="540" y="76" fill="#c0392b" font-size="12">검사체적</text>
+<line x1="60" y1="130" x2="230" y2="130" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="60" y="122" fill="#2563a8">V<tspan dy="4" font-size="10">1</tspan><tspan dy="-4">, A</tspan><tspan dy="4" font-size="10">1</tspan><tspan dy="-4">, p</tspan><tspan dy="4" font-size="10">1</tspan></text>
+<path d="M248,104 Q300,110 360,130" fill="none" stroke="#8a93a3" stroke-dasharray="3 3"/>
+<path d="M248,156 Q300,150 360,130" fill="none" stroke="#8a93a3" stroke-dasharray="3 3"/>
+<path d="M270,78 a14,10 0 1,1 1,0" fill="none" stroke="#5b6472"/>
+<path d="M270,182 a14,10 0 1,1 1,0" fill="none" stroke="#5b6472"/>
+<line x1="622" y1="130" x2="690" y2="130" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="560" y="122" fill="#2563a8">V<tspan dy="4" font-size="10">2</tspan><tspan dy="-4">, A</tspan><tspan dy="4" font-size="10">2</tspan><tspan dy="-4">, p</tspan><tspan dy="4" font-size="10">2</tspan></text>
+<line x1="200" y1="76" x2="242" y2="76" stroke="#c0392b" stroke-width="2" marker-end="url(#mk-r)"/>
+<line x1="200" y1="184" x2="242" y2="184" stroke="#c0392b" stroke-width="2" marker-end="url(#mk-r)"/>
+<text x="64" y="80" fill="#c0392b" font-size="12">고리 면: 압력 p<tspan dy="4" font-size="9">1</tspan></text>
+<line x1="666" y1="160" x2="626" y2="160" stroke="#c0392b" stroke-width="2" marker-end="url(#mk-r)"/>
+<text x="628" y="184" fill="#c0392b" font-size="12">p<tspan dy="4" font-size="9">2</tspan><tspan dy="-4">A</tspan><tspan dy="4" font-size="9">2</tspan></text>
+<text x="290" y="236" fill="#5b6472" font-size="12">모서리의 소용돌이는 느리고, 그 면의 압력은 p₁로 둔다</text>
+<line x1="40" y1="236" x2="80" y2="236" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="84" y="240" fill="#1f2430" font-size="12">x</text>
+</svg>
+<figcaption>검사체적(빨간 점선)의 왼쪽 면은 넓어지는 단면 전체(넓이 A₂)다. 가운데 A₁로 흐름이 들어오고, 고리 부분은 소용돌이가 차 있지만 압력이 p₁이다. 오른쪽 면에는 p₂가 왼쪽으로 작용한다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적과 좌표.</b> 그림의 빨간 점선처럼, 관이 넓어지는 단면부터 흐름이 다 퍼진 하류 단면까지를 감싼다. 흐름 방향(오른쪽)을 $+x$로 잡는다. 왼쪽 면에서 유체가 들어오는 곳은 가운데 넓이 $A_1$뿐이다. 고리 부분의 소용돌이는 느려서 운동량을 거의 나르지 않는다고 본다.</li>
+<li><b>질량 보존.</b> 정상 · 비압축성이라 들어온 부피만큼 나간다(§28).
+$$A_1V_1 = A_2V_2$$
+하류 속도를 상류 속도로 쓴다.
+$$V_2 = V_1\frac{A_1}{A_2}$$
+질량 유량은 들어오는 쪽으로 쓴다.
+$$\dot m = \rho A_1V_1$$</li>
+<li><b>압력 힘.</b> 면마다 압력 × 넓이이고, 방향은 면을 검사체적 안쪽으로 미는 쪽이다(§33). 왼쪽 면은 가운데($A_1$)도 고리($A_2 - A_1$)도 압력이 $p_1$이라 넓이 전체 $A_2$에 $p_1$이 오른쪽으로 작용한다. 오른쪽 면에는 $p_2$가 왼쪽으로 작용한다. 관 벽은 $x$ 방향에 나란하므로 벽의 압력은 $x$ 방향 힘을 만들지 않고, 마찰은 무시한다.
+$$\sum F_x = p_1A_2 - p_2A_2$$</li>
+<li><b>각 흐름의 $x$ 성분.</b>
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>$x$ 성분 $u$</th></tr></thead>
+<tbody><tr><td>입구(가운데 $A_1$)</td><td>$\rho A_1V_1$</td><td>$+V_1$</td></tr>
+<tr><td>출구($A_2$)</td><td>$\rho A_1V_1$</td><td>$+V_2$</td></tr></tbody></table></div></li>
+<li><b>$x$ 방향 운동량 식.</b> 정상 유동이다(§31).
+$$\sum F_x = (\dot m\,u)_{out} - (\dot m\,u)_{in}$$
+3~4단계를 넣는다.
+$$(p_1 - p_2)A_2 = \rho A_1V_1\,(V_2 - V_1)$$</li>
+<li><b>$p_2$에 대해 푼다.</b> 양변을 $A_2$로 나눈다.
+$$p_1 - p_2 = \rho\frac{A_1}{A_2}V_1\,(V_2 - V_1)$$
+양변에 $-1$을 곱해 $p_2 - p_1$로 쓴다.
+$$p_2 - p_1 = \rho\frac{A_1}{A_2}V_1\,(V_1 - V_2)$$</li>
+<li><b>$V_2$를 지운다.</b> 2단계의 $V_2 = V_1A_1/A_2$를 넣는다.
+$$V_1 - V_2 = V_1 - V_1\frac{A_1}{A_2} = V_1\left(1 - \frac{A_1}{A_2}\right)$$
+그러므로
+$$p_2 - p_1 = \rho\frac{A_1}{A_2}V_1 \cdot V_1\left(1 - \frac{A_1}{A_2}\right) = \rho V_1^2\,\frac{A_1}{A_2}\left(1 - \frac{A_1}{A_2}\right)$$
+$p_1$을 오른쪽으로 옮기면 문제의 식이 된다.</li>
+</ol>
+<p class="ans"><b>답</b> $p_2 = p_1 + \rho V_1^2\dfrac{A_1}{A_2}\left(1 - \dfrac{A_1}{A_2}\right)$. $A_1$ &lt; $A_2$이므로 $p_2$ &gt; $p_1$, 곧 하류에서 압력이 오른다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>극한.</b> 넓어지지 않으면($A_1 = A_2$) 괄호가 0이라 $p_2 = p_1$이다. 맞다. 아주 크게 넓어지면($A_1/A_2 \to 0$) 역시 압력 상승이 0에 다가간다. 큰 탱크로 쏟아지는 분류는 압력을 거의 회복하지 못한다.</p>
+<p><b>크기.</b> $\frac{A_1}{A_2}(1 - \frac{A_1}{A_2})$는 $A_1/A_2 = 1/2$일 때 가장 크고 그 값이 1/4이다. 압력 상승은 많아야 $\frac14\rho V_1^2$다.</p>
+<p><b>단위.</b> $\rho V_1^2$은 (kg/m³)(m²/s²) = kg/(m·s²) = Pa이다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>왼쪽 면의 압력 힘을 $p_1A_1$로 쓴다.</b> 검사체적의 왼쪽 면은 넓이가 $A_2$다. 고리 부분에도 $p_1$이 작용한다는 것이 문제의 가정이므로 압력 힘은 $p_1A_2$다.</p>
+<p><b>질량 유량을 $\rho A_2V_1$로 쓴다.</b> 들어오는 흐름은 가운데 $A_1$로만 들어온다. 고리 부분은 소용돌이라 유량이 없다.</p></div>
+</div>

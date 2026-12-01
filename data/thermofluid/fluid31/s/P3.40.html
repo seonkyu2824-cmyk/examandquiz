@@ -1,0 +1,61 @@
+<!-- P3.40 · 2023 기말 #2 (25점) · 선운동량 — 고정 평판에 수직 분류 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 2의 물 분류가 고정된 평판에 수직으로 부딪힌다. 중력과 마찰을 무시하고, 평판을 고정하는 데 필요한 힘 $F$를 뉴턴 단위로 계산하라.</p>
+<p>참고: $\rho_{water}$ = 998 kg/m³.</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>분류 지름 $D_j$ = 10 cm, 분류 속도 $V_j$ = 8 m/s, 물의 밀도 998 kg/m³. 평판은 고정, 분류는 평판에 수직. 중력 · 마찰 무시</td></tr>
+<tr><td>구할 것</td><td>평판을 붙잡는 힘 $F$[N]</td></tr>
+<tr><td>쓰는 식</td><td>질량 보존(§28), $x$ 방향 운동량 식(§31), 압력 상쇄(§33). §34 예제 3.8에서 꺾는 각이 90°인 경우</td></tr>
+<tr><td>그림에서 읽는 값</td><td>분류는 왼쪽에서 오른쪽으로 수평하게 평판을 때리고, 평판을 따라 위아래로 나간다. 힘 $F$는 평판 오른쪽에서 왼쪽을 향한다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<rect x="250" y="40" width="230" height="190" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="256" y="58" fill="#c0392b" font-size="12">검사체적</text>
+<path d="M60,105 L130,118 L130,152 L60,165 z" fill="#d9dee7" stroke="#1f2430"/>
+<line x1="134" y1="135" x2="418" y2="135" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="150" y="118" fill="#2563a8">D<tspan dy="4" font-size="10">j</tspan><tspan dy="-4"> = 10 cm, V</tspan><tspan dy="4" font-size="10">j</tspan><tspan dy="-4"> = 8 m/s</tspan></text>
+<rect x="430" y="70" width="14" height="130" fill="#8a93a3" stroke="#1f2430"/>
+<text x="450" y="84" fill="#1f2430" font-size="12">평판</text>
+<line x1="424" y1="126" x2="424" y2="30" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<line x1="424" y1="144" x2="424" y2="240" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="360" y="34" fill="#2563a8" font-size="12">나감 ①</text>
+<text x="360" y="248" fill="#2563a8" font-size="12">나감 ②</text>
+<line x1="540" y1="135" x2="450" y2="135" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="500" y="160" fill="#c0392b">F (붙잡는 힘)</text>
+<line x1="40" y1="250" x2="80" y2="250" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="84" y="254" fill="#1f2430" font-size="12">x</text>
+<line x1="40" y1="250" x2="40" y2="214" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="46" y="218" fill="#1f2430" font-size="12">y</text>
+</svg>
+<figcaption>평판과 그 앞의 물을 감싼 검사체적(빨간 점선). 분류는 x 방향으로 들어와 평판을 따라 위아래(y 방향)로 나간다. 나가는 물은 x 성분이 없다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적과 좌표.</b> 평판과 그 앞에서 갈라지는 물을 감싸고, 평판을 붙잡는 지지대를 자르도록 잡는다(그림의 빨간 점선). 분류 방향(오른쪽)을 $+x$로 잡는다. 평판을 붙잡는 힘 $F$는 그림처럼 왼쪽이므로 $-F$로 쓴다.</li>
+<li><b>질량 보존.</b> 정상 유동이다(§28). 들어오는 질량 유량이 위아래 출구로 나뉘어 나간다.
+$$A_j = \frac{\pi(0.10)^2}{4} = 7.854\times10^{-3}\ \text{m}^2$$
+$$\dot m = \rho_{water} A_jV_j = 998 \times 7.854\times10^{-3} \times 8 = 62.71\ \text{kg/s}$$</li>
+<li><b>각 흐름의 $x$ 성분.</b> 나가는 물은 평판을 따라 위아래로만 움직인다. 위아래로 얼마씩 나뉘는지는 $x$ 방향 계산에 필요 없다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>$x$ 성분 $u$</th></tr></thead>
+<tbody><tr><td>입구(분류)</td><td>$\dot m$</td><td>$+V_j$</td></tr>
+<tr><td>출구 ①, ②</td><td>합해서 $\dot m$</td><td>0</td></tr></tbody></table></div></li>
+<li><b>$x$ 방향 힘.</b> 분류와 나가는 물은 모두 대기 중이라 압력은 상쇄된다(§33). 중력은 무시하고, 마찰도 무시한다. $x$ 방향 바깥 힘은 $-F$ 하나다.</li>
+<li><b>$x$ 방향 운동량 식.</b>
+$$\sum F_x = \sum(\dot m\,u)_{out} - \sum(\dot m\,u)_{in}$$
+$$-F = 0 - \dot mV_j$$
+$$F = \dot mV_j = \rho_{water} A_jV_j^2$$</li>
+<li><b>숫자를 넣는다.</b>
+$$F = 62.71 \times 8 = 501.6\ \text{N}$$</li>
+</ol>
+<p class="ans"><b>답</b> $F = \rho_{water} A_jV_j^2 \approx 502$ N, 분류를 거스르는 방향(왼쪽)으로 평판을 붙잡는다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>§34와 비교.</b> 예제 3.8의 $F_x = \dot mV(1 - \cos\theta)$에 꺾는 각 $\theta$ = 90°를 넣으면 $F_x = \dot mV$로 같다.</p>
+<p><b>단위.</b> $\rho_{water} A_jV_j^2$은 (kg/m³)(m²)(m²/s²) = kg·m/s² = N이다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>위아래로 나가는 몫을 계산하려 한다.</b> 나가는 물은 $x$ 성분이 0이라 얼마씩 나뉘든 $x$ 방향 식에 들어가지 않는다.</p>
+<p><b>지름과 반지름.</b> $A_j = \pi D_j^2/4$다. $\pi D_j^2$으로 쓰면 네 배가 된다.</p></div>
+</div>

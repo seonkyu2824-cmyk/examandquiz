@@ -1,0 +1,91 @@
+<!-- P3.88 · White P3.88 · 선운동량 — 제트 추진 보트 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 P3.88의 보트는 펌프로 추진하는 제트 보트다. 펌프는 체적 유량 $Q$를 만들어 선미(배의 뒤쪽)로 물을 속도 $V_j$로 내뿜는다. 보트가 받는 항력(drag)이 $F = kV^2$($k$는 상수)일 때, 보트의 정상 전진 속도 $V$를 나타내는 식을 세워라.</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>물의 밀도는 $\rho$로 둔다.</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>펌프의 체적 유량 $Q$, 선미에서 뿜는 물의 속도 $V_j$, 항력 $F = kV^2$($k$는 상수), 물의 밀도 $\rho$. 보트는 일정한 속도 $V$로 나아간다(정상). $V_j$는 보트에 대해 잰 속도로 본다(펌프가 보트에 붙어 있으므로).</td></tr>
+<tr><td>구할 것</td><td>보트의 전진 속도 $V$를 $Q$, $V_j$, $k$, $\rho$로 나타낸 식</td></tr>
+<tr><td>쓰는 식</td><td>보트를 따라가며 보는 관성 좌표계(§32의 ②), 질량 보존(§28), $x$ 방향 운동량 식 $\sum F_x = \sum(\dot m\,u)_{out} - \sum(\dot m\,u)_{in}$(§31)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>보트는 왼쪽으로 속도 $V$로 간다. 물은 보트 아래의 흡입구로 들어가 펌프를 지나 선미(오른쪽)로 $V_j$로 나간다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<text x="20" y="22" font-weight="700" fill="#1f2430">(가) 호숫가에 서서 볼 때</text>
+<line x1="20" y1="130" x2="340" y2="130" stroke="#8a93a3"/>
+<path d="M70,104 L250,104 L250,138 L96,138 Q74,132 70,104 z" fill="#d9dee7" stroke="#1f2430"/>
+<rect x="140" y="88" width="70" height="16" fill="#d9dee7" stroke="#1f2430"/>
+<line x1="150" y1="70" x2="90" y2="70" stroke="#1f2430" stroke-width="2" marker-end="url(#mk-k)"/>
+<text x="156" y="74" fill="#1f2430">보트 V</text>
+<line x1="254" y1="132" x2="320" y2="132" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="250" y="160" fill="#2563a8" font-size="12">분류 V<tspan dy="4" font-size="9">j</tspan><tspan dy="-4"> − V</tspan></text>
+<text x="40" y="180" fill="#2563a8" font-size="12">호수의 물: 정지</text>
+<text x="20" y="236" fill="#5b6472" font-size="12">보트가 계속 움직여 검사체적을 고정할 수 없다</text>
+
+<line x1="360" y1="14" x2="360" y2="262" stroke="#d9dee7"/>
+
+<text x="380" y="22" font-weight="700" fill="#1f2430">(나) 보트와 같은 속도로 따라가며 볼 때</text>
+<rect x="436" y="66" width="214" height="104" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="580" y="60" fill="#c0392b" font-size="12">검사체적</text>
+<line x1="380" y1="130" x2="700" y2="130" stroke="#8a93a3"/>
+<path d="M450,104 L630,104 L630,138 L476,138 Q454,132 450,104 z" fill="#d9dee7" stroke="#1f2430"/>
+<rect x="520" y="88" width="70" height="16" fill="#d9dee7" stroke="#1f2430"/>
+<rect x="526" y="140" width="56" height="18" fill="#fff" stroke="#1f2430"/>
+<text x="538" y="154" fill="#1f2430" font-size="12">펌프</text>
+<line x1="384" y1="150" x2="520" y2="150" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="384" y="190" fill="#2563a8" font-size="12">들어옴: V (뒤쪽으로)</text>
+<line x1="634" y1="132" x2="700" y2="132" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="606" y="190" fill="#2563a8" font-size="12">나감: V<tspan dy="4" font-size="9">j</tspan></text>
+<line x1="600" y1="80" x2="668" y2="80" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="600" y="98" fill="#c0392b" font-size="12">항력 kV²</text>
+<line x1="700" y1="252" x2="660" y2="252" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="604" y="256" fill="#1f2430" font-size="12">x (앞쪽)</text>
+<text x="384" y="226" fill="#5b6472" font-size="12">보트는 멈춰 있고, 물이 V로 뒤쪽으로 흘러온다</text>
+</svg>
+<figcaption>(가) 땅에서 보면 보트가 왼쪽으로 V로 간다. (나) 보트와 함께 움직이며 보면 보트는 멈춰 있고, 펌프는 V로 흘러오는 물을 빨아들여 선미로 Vⱼ로 내보낸다. 앞쪽(왼쪽)을 +x로 잡는다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>따라가며 본다.</b> 보트가 일정한 속도 $V$로 가므로, 보트와 같은 속도로 따라가는 관찰자는 등속 운동을 한다. 관성 좌표계라 뉴턴 법칙을 그대로 쓴다(§32의 ②). 이 관찰자에게 보트는 멈춰 있고, 잔잔하던 호수의 물은 보트 쪽으로 $V$의 빠르기로 뒤쪽을 향해 흘러온다.
+<div class="tbl-wrap"><table>
+<thead><tr><th></th><th>땅에서 본 속도</th><th>따라가며 본 속도</th></tr></thead>
+<tbody><tr><td>보트</td><td>앞쪽으로 $V$</td><td>0</td></tr>
+<tr><td>호수의 물(흡입구로 들어오는 물)</td><td>0</td><td>뒤쪽으로 $V$</td></tr>
+<tr><td>선미에서 나가는 분류</td><td>뒤쪽으로 $V_j - V$</td><td>뒤쪽으로 $V_j$</td></tr></tbody></table></div></li>
+<li><b>검사체적과 좌표.</b> 그림 (나)의 빨간 점선처럼 보트 전체(배 안의 물 포함)를 감싼다. 입구는 흡입구, 출구는 선미의 분출구다. 보트가 나아가는 앞쪽(왼쪽)을 $+x$로 잡는다.</li>
+<li><b>질량 보존.</b> 정상 유동이고 입구와 출구가 하나씩이다(§28). 펌프가 체적 유량 $Q$를 만들므로 들어오는 양과 나가는 양이 모두 $Q$다.
+$$\dot m_{in} = \dot m_{out} = \dot m = \rho Q$$</li>
+<li><b>각 흐름의 $x$ 성분을 적는다.</b> 들어오는 물도 나가는 물도 뒤쪽($-x$)으로 움직인다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>$x$ 성분 $u$</th><th>이유</th></tr></thead>
+<tbody><tr><td>입구(흡입구)</td><td>$\rho Q$</td><td>$-V$</td><td>뒤쪽으로 흘러 들어온다</td></tr>
+<tr><td>출구(선미)</td><td>$\rho Q$</td><td>$-V_j$</td><td>뒤쪽으로 뿜어져 나간다</td></tr></tbody></table></div></li>
+<li><b>검사체적이 받는 힘.</b> 검사체적 둘레의 압력은 고르게 작용한다고 보고, 닫힌 면에서 상쇄되므로 압력 힘은 넣지 않는다(§33). 문제가 보트의 저항을 모두 항력 $kV^2$ 하나로 주었기 때문이다. $x$ 방향 바깥 힘은 물이 보트 몸체를 뒤로 끄는 항력 $kV^2$ 하나다. 뒤쪽을 향하므로 $-kV^2$로 쓴다.</li>
+<li><b>$x$ 방향 운동량 식.</b> 정상 유동이라 검사체적 안의 운동량은 변하지 않는다.
+$$\sum F_x = (\dot m\,u)_{out} - (\dot m\,u)_{in}$$
+4~5단계의 값을 넣는다.
+$$-kV^2 = \rho Q(-V_j) - \rho Q(-V)$$
+우변을 정리한다.
+$$-kV^2 = -\rho Q\,(V_j - V)$$
+양변의 부호를 바꾼다.
+$$kV^2 = \rho Q\,(V_j - V)$$
+우변 $\rho Q(V_j - V)$는 분류가 보트를 앞으로 미는 힘(추력)이다. 정상 항진에서는 추력이 항력과 같다.</li>
+<li><b>$V$에 대한 2차방정식으로 정리한다.</b> 모든 항을 왼쪽으로 옮긴다.
+$$kV^2 + \rho Q\,V - \rho Q\,V_j = 0$$
+근의 공식을 쓴다($a = k$, $b = \rho Q$, $c = -\rho QV_j$).
+$$V = \frac{-\rho Q \pm \sqrt{(\rho Q)^2 + 4k\rho Q V_j}}{2k}$$
+$V$는 앞으로 가는 속도라 양수여야 하므로 + 근만 남긴다.</li>
+<li><b>깔끔하게 쓴다.</b> $\lambda = \rho Q/(2k)$로 놓고 분자와 분모를 $2k$로 나눈다.
+$$V = -\lambda + \sqrt{\lambda^2 + 2\lambda V_j}, \qquad \lambda = \frac{\rho Q}{2k}$$</li>
+</ol>
+<p class="ans"><b>답</b> $V = \dfrac{-\rho Q + \sqrt{(\rho Q)^2 + 4k\rho QV_j}}{2k}$, 같은 식으로 $V = -\lambda + \sqrt{\lambda^2 + 2\lambda V_j}$ ($\lambda = \rho Q/2k$)</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>$V$는 $V_j$보다 작다.</b> $kV^2 = \rho Q(V_j - V)$에서 좌변이 양수이므로 $V_j - V$ &gt; 0이다. 보트는 분류보다 빠를 수 없다. 분류가 보트보다 느리면 밀어 줄 수가 없으니 말이 된다.</p>
+<p><b>극한.</b> 항력이 아주 작으면($k \to 0$) $\lambda$가 아주 커지고 $V \to V_j$에 다가간다. 저항이 없으면 분류 속도까지 빨라진다. $Q \to 0$이면 $\lambda \to 0$이라 $V \to 0$이다. 물을 뿜지 않으면 서 있다.</p>
+<p><b>단위.</b> $\rho Q$는 kg/s, $k$는 $F/V^2$이라 N·s²/m² = kg/m다. $\lambda = \rho Q/2k$는 (kg/s)/(kg/m) = m/s로 속도다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>들어오는 물을 빠뜨린다.</b> 땅에서 보면 호수의 물은 멈춰 있어 운동량이 없어 보인다. 하지만 보트를 따라가며 보면 물은 $V$로 흘러 들어온다. 이것을 빠뜨리면 $kV^2 = \rho QV_j$가 되어 추력이 너무 크게 나온다.</p>
+<p><b>부호.</b> 두 흐름이 모두 뒤쪽을 향하므로 $u$가 둘 다 음수다. 표를 먼저 쓰면 헷갈리지 않는다.</p>
+<p><b>음수 근.</b> 2차방정식의 근 가운데 음수 근은 보트가 뒤로 가는 경우라 버린다.</p></div>
+</div>

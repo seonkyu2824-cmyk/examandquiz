@@ -1,0 +1,76 @@
+<!-- P3.80 · White P3.80 · 선운동량 — 잠긴 둑에 걸리는 힘 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>폭 $b$, 수심 $h_1$인 강물이 그림 P3.80처럼 물에 잠긴 장애물(“잠긴 둑”, drowned weir)을 넘어가서, 새로운 흐름 상태 $(V_2, h_2)$로 나온다. 대기압은 무시하고, 단면 1과 2에서 물의 압력이 정수압 분포라고 가정한다. 강물이 장애물에 주는 힘을 $V_1$, $h_1$, $h_2$, $b$, $\rho$, $g$로 나타내는 식을 유도하라. 강바닥에서 물의 마찰은 무시한다.</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>강의 폭 $b$(종이면에 수직). 상류 단면 1: 속도 $V_1$, 수심 $h_1$. 하류 단면 2: 속도 $V_2$, 수심 $h_2$. 물의 밀도 $\rho$. 대기압 무시(게이지 압력으로 계산). 두 단면에서 정수압 분포. 바닥 마찰 없음. 정상 유동</td></tr>
+<tr><td>구할 것</td><td>강물이 장애물에 주는 수평 힘 $F$를 $V_1$, $h_1$, $h_2$, $b$, $\rho$, $g$로 나타낸 식</td></tr>
+<tr><td>쓰는 식</td><td>질량 보존(§28), 정수압 $p = \rho g y$와 그 합력 $F_{hyd} = \frac12\rho g b h^2$(§36), $x$ 방향 운동량 식(§31). §36 예제 3.10(수문)과 같은 방법</td></tr>
+<tr><td>그림에서 읽는 값</td><td>흐름은 왼쪽에서 오른쪽으로 간다. 장애물은 바닥에 서 있고 물에 잠겨 있다. 하류 수심 $h_2$가 상류 수심 $h_1$보다 얕다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<path d="M60,70 L300,70 Q420,72 480,130 L660,130 L660,230 L60,230 z" fill="#cfe0f3"/>
+<line x1="40" y1="230" x2="680" y2="230" stroke="#1f2430" stroke-width="2"/>
+<rect x="340" y="150" width="16" height="80" fill="#8a93a3" stroke="#1f2430"/>
+<text x="318" y="144" fill="#1f2430" font-size="12">장애물</text>
+<rect x="100" y="56" width="500" height="182" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="500" y="52" fill="#c0392b" font-size="12">검사체적</text>
+<line x1="20" y1="120" x2="96" y2="120" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="20" y="108" fill="#2563a8">V<tspan dy="4" font-size="10">1</tspan></text>
+<line x1="604" y1="180" x2="680" y2="180" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="664" y="168" fill="#2563a8">V<tspan dy="4" font-size="10">2</tspan></text>
+<path d="M102,70 L102,230 L170,230 z" fill="#f6d5d1" stroke="#c0392b"/>
+<text x="108" y="214" fill="#c0392b" font-size="12">½ρgbh₁²</text>
+<path d="M598,130 L598,230 L556,230 z" fill="#f6d5d1" stroke="#c0392b"/>
+<text x="520" y="250" fill="#c0392b" font-size="12">½ρgbh₂²</text>
+<line x1="336" y1="190" x2="290" y2="190" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="212" y="176" fill="#c0392b" font-size="12">F: 장애물이 물을 미는 힘</text>
+<line x1="80" y1="72" x2="80" y2="228" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="64" y="160" fill="#1f2430">h<tspan dy="4" font-size="10">1</tspan></text>
+<line x1="630" y1="132" x2="630" y2="228" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="636" y="214" fill="#1f2430">h<tspan dy="4" font-size="10">2</tspan></text>
+<line x1="40" y1="276" x2="80" y2="276" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="84" y="280" fill="#1f2430" font-size="12">x</text>
+</svg>
+<figcaption>검사체적(빨간 점선)은 단면 1과 2 사이의 강물이다. 두 단면에는 깊이에 따라 커지는 정수압(분홍 삼각형)이 작용하고, 장애물은 물을 상류 쪽으로 F만큼 민다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적과 좌표.</b> 단면 1부터 단면 2까지의 강물을 감싼다(그림의 빨간 점선). 장애물은 검사체적 안에서 물에 힘을 준다. 흐름 방향(오른쪽)을 $+x$로 잡는다. 장애물이 물에 주는 힘은 흐름을 막으므로 상류 쪽이라 보고 $-F$로 쓴다.</li>
+<li><b>질량 보존.</b> 정상 유동이다(§28). 단면의 넓이는 (수심) × (폭)이다.
+$$\rho (h_1 b) V_1 = \rho (h_2 b) V_2$$
+공통인 $\rho b$를 지운다.
+$$h_1V_1 = h_2V_2 \qquad\Longrightarrow\qquad V_2 = V_1\frac{h_1}{h_2}$$
+질량 유량은 $\dot m = \rho b h_1 V_1$이다.</li>
+<li><b>정수압의 합력.</b> 대기압을 무시하므로 게이지 압력으로 쓴다. 수면에서 깊이 $y$인 곳의 압력은 $p = \rho g y$이고(§36), 깊이 $h$, 폭 $b$인 연직 단면 전체에 걸린 합력은 다음과 같다(§36).
+$$F_{hyd} = \int_0^h \rho g y\,b\,dy = \frac12\rho g b h^2$$
+단면 1에는 $\frac12\rho g b h_1^2$이 $+x$로(검사체적 안쪽으로), 단면 2에는 $\frac12\rho g b h_2^2$이 $-x$로 작용한다.</li>
+<li><b>다른 힘.</b> 바닥 마찰은 무시한다. 바닥의 압력과 무게는 연직이라 $x$ 방향 힘이 없다. 수면은 대기압(게이지 0)이다.
+$$\sum F_x = \frac12\rho g b h_1^2 - \frac12\rho g b h_2^2 - F$$</li>
+<li><b>각 흐름의 $x$ 성분.</b>
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>$x$ 성분 $u$</th></tr></thead>
+<tbody><tr><td>단면 1(입구)</td><td>$\rho b h_1V_1$</td><td>$V_1$</td></tr>
+<tr><td>단면 2(출구)</td><td>$\rho b h_1V_1$</td><td>$V_2$</td></tr></tbody></table></div></li>
+<li><b>$x$ 방향 운동량 식.</b>
+$$\sum F_x = (\dot m\,u)_{out} - (\dot m\,u)_{in}$$
+$$\frac12\rho g b h_1^2 - \frac12\rho g b h_2^2 - F = \rho b h_1V_1\,(V_2 - V_1)$$</li>
+<li><b>$F$에 대해 푼다.</b> $F$를 왼쪽에 남기고 나머지를 옮긴다.
+$$F = \frac12\rho g b\left(h_1^2 - h_2^2\right) - \rho b h_1V_1\,(V_2 - V_1)$$</li>
+<li><b>$V_2$를 지운다.</b> 문제는 $V_2$ 없이 쓰라고 했다. 2단계의 $V_2 = V_1h_1/h_2$를 넣는다.
+$$V_2 - V_1 = V_1\frac{h_1}{h_2} - V_1 = V_1\left(\frac{h_1}{h_2} - 1\right)$$
+$$F = \frac12\rho g b\left(h_1^2 - h_2^2\right) - \rho b h_1V_1^2\left(\frac{h_1}{h_2} - 1\right)$$</li>
+<li><b>답을 읽는다.</b> 이 $F$는 장애물이 물을 상류 쪽으로 미는 힘의 크기다. 작용 · 반작용으로 강물은 장애물을 하류 쪽($+x$)으로 같은 크기로 민다.</li>
+</ol>
+<p class="ans"><b>답</b> 강물이 장애물을 하류 쪽으로 미는 힘 $F = \dfrac12\rho g b\left(h_1^2 - h_2^2\right) - \rho b h_1V_1^2\left(\dfrac{h_1}{h_2} - 1\right)$</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>장애물이 없으면.</b> 수심이 변하지 않아($h_2 = h_1$) 두 항이 모두 0이라 $F = 0$이다.</p>
+<p><b>두 항의 뜻.</b> 첫째 항은 앞뒤 정수압의 차다. 상류가 깊어서 장애물을 하류로 민다. 둘째 항은 물이 하류로 가며 빨라지는($h_2$ &lt; $h_1$이면 $V_2$ &gt; $V_1$) 데 드는 몫이라 빼진다.</p>
+<p><b>단위.</b> $\rho g b h^2$은 (kg/m³)(m/s²)(m)(m²) = N, $\rho b h V^2$도 (kg/m³)(m)(m)(m²/s²) = N이다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>정수압 항을 빠뜨린다.</b> 수면은 대기압이라 압력이 없어 보이지만, 물속은 깊이에 따라 압력이 커진다. 교수가 예제 3.10에서 “이렇게 해서 많이 틀려요”라고 한 곳이다. 이것을 빼면 첫째 항이 통째로 사라진다.</p>
+<p><b>폭 $b$를 빠뜨린다.</b> 정수압의 합력은 $\frac12\rho g h^2$에 폭 $b$를 곱해야 힘이 된다(§36에서 교수도 판서 중 $b$를 빠뜨렸다가 넣었다).</p></div>
+</div>

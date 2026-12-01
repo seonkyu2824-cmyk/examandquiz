@@ -1,0 +1,369 @@
+{
+  "id": "fluid31",
+  "subject": "thermofluid",
+  "title": "유체 31문항 (기출 11 + 교재 지정 20)",
+  "verified": true,
+  "note": "White 유체역학 1장 7문항, 3장 24문항. 2023~2025 기말 기출 11문항 포함. 문제는 영어 원문이고, 한국어 번역은 풀이를 열면 보입니다. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "format": "html",
+  "base": "data/thermofluid/fluid31/",
+  "preamble": "preamble.html",
+  "source": {
+    "bundle": "02_열유체역학개론/06_fin_project/사이트인계/유체31/"
+  },
+  "items": [
+    {
+      "no": 1,
+      "id": "P1.10",
+      "type": "essay",
+      "label": "P1.10",
+      "topic": "차원 동차성 — Stokes–Oseen 항력식",
+      "exam": null,
+      "bodyFile": "q/P1.10.html",
+      "solutionFile": "s/P1.10.html"
+    },
+    {
+      "no": 2,
+      "id": "P1.16",
+      "type": "essay",
+      "label": "P1.16",
+      "topic": "차원 동차성 — 경계층 운동량 방정식",
+      "exam": null,
+      "bodyFile": "q/P1.16.html",
+      "solutionFile": "s/P1.16.html"
+    },
+    {
+      "no": 3,
+      "id": "P1.45",
+      "type": "essay",
+      "label": "P1.45",
+      "topic": "점성 — 기름막 위 경사면 블록",
+      "exam": null,
+      "bodyFile": "q/P1.45.html",
+      "solutionFile": "s/P1.45.html"
+    },
+    {
+      "no": 4,
+      "id": "P1.48",
+      "type": "essay",
+      "label": "P1.48",
+      "topic": "점성 — 두 유체 사이 평판",
+      "exam": null,
+      "bodyFile": "q/P1.48.html",
+      "solutionFile": "s/P1.48.html"
+    },
+    {
+      "no": 5,
+      "id": "P1.52",
+      "type": "essay",
+      "label": "P1.52",
+      "topic": "점성 — 기름 위 벨트의 구동 동력",
+      "exam": null,
+      "bodyFile": "q/P1.52.html",
+      "solutionFile": "s/P1.52.html"
+    },
+    {
+      "no": 6,
+      "id": "P1.65",
+      "type": "essay",
+      "label": "P1.65",
+      "topic": "표면장력 — 모세관 높이 보정",
+      "exam": null,
+      "bodyFile": "q/P1.65.html",
+      "solutionFile": "s/P1.65.html"
+    },
+    {
+      "no": 7,
+      "id": "P1.81",
+      "type": "essay",
+      "label": "P1.81",
+      "topic": "유선 — u = Kx, v = −Ky",
+      "exam": null,
+      "bodyFile": "q/P1.81.html",
+      "solutionFile": "s/P1.81.html"
+    },
+    {
+      "no": 8,
+      "id": "P3.16",
+      "type": "essay",
+      "label": "P3.16",
+      "topic": "질량 보존 — 평판 위 유동의 윗면 유량",
+      "exam": null,
+      "bodyFile": "q/P3.16.html",
+      "solutionFile": "s/P3.16.html"
+    },
+    {
+      "no": 9,
+      "id": "P3.34",
+      "type": "essay",
+      "label": "P3.34",
+      "topic": "질량 보존 — 로켓 모터 · 완전기체",
+      "exam": {
+        "year": 2024,
+        "no": 1,
+        "points": 25
+      },
+      "bodyFile": "q/P3.34.html",
+      "solutionFile": "s/P3.34.html"
+    },
+    {
+      "no": 10,
+      "id": "P3.38",
+      "type": "essay",
+      "label": "P3.38",
+      "topic": "질량 보존 — 눌리는 두 원판 사이",
+      "exam": null,
+      "bodyFile": "q/P3.38.html",
+      "solutionFile": "s/P3.38.html"
+    },
+    {
+      "no": 11,
+      "id": "P3.39",
+      "type": "essay",
+      "label": "P3.39",
+      "topic": "선운동량 — 물막을 가르는 쐐기",
+      "exam": null,
+      "bodyFile": "q/P3.39.html",
+      "solutionFile": "s/P3.39.html"
+    },
+    {
+      "no": 12,
+      "id": "P3.40",
+      "type": "essay",
+      "label": "P3.40",
+      "topic": "선운동량 — 고정 평판에 수직 분류",
+      "exam": {
+        "year": 2023,
+        "no": 2,
+        "points": 25
+      },
+      "bodyFile": "q/P3.40.html",
+      "solutionFile": "s/P3.40.html"
+    },
+    {
+      "no": 13,
+      "id": "P3.44",
+      "type": "essay",
+      "label": "P3.44",
+      "topic": "선운동량 — V자 후류와 항력",
+      "exam": null,
+      "bodyFile": "q/P3.44.html",
+      "solutionFile": "s/P3.44.html"
+    },
+    {
+      "no": 14,
+      "id": "P3.46",
+      "type": "essay",
+      "label": "P3.46",
+      "topic": "선운동량 — 경사 평판에서 갈라지는 분류",
+      "exam": {
+        "year": 2024,
+        "no": 2,
+        "points": 25
+      },
+      "bodyFile": "q/P3.46.html",
+      "solutionFile": "s/P3.46.html"
+    },
+    {
+      "no": 15,
+      "id": "P3.50",
+      "type": "essay",
+      "label": "P3.50",
+      "topic": "선운동량 — 제트 엔진 시험대",
+      "exam": {
+        "year": 2023,
+        "no": 3,
+        "points": 25
+      },
+      "bodyFile": "q/P3.50.html",
+      "solutionFile": "s/P3.50.html"
+    },
+    {
+      "no": 16,
+      "id": "P3.54",
+      "type": "essay",
+      "label": "P3.54",
+      "topic": "선운동량 · 마노미터 — 축소관 볼트 힘",
+      "exam": {
+        "year": 2025,
+        "no": 2,
+        "points": 25
+      },
+      "bodyFile": "q/P3.54.html",
+      "solutionFile": "s/P3.54.html"
+    },
+    {
+      "no": 17,
+      "id": "P3.55",
+      "type": "essay",
+      "label": "P3.55",
+      "topic": "선운동량 — 움직이는 수레 위 날개",
+      "exam": null,
+      "bodyFile": "q/P3.55.html",
+      "solutionFile": "s/P3.55.html"
+    },
+    {
+      "no": 18,
+      "id": "P3.59",
+      "type": "essay",
+      "label": "P3.59",
+      "topic": "선운동량 — 급확대관의 압력 회복",
+      "exam": null,
+      "bodyFile": "q/P3.59.html",
+      "solutionFile": "s/P3.59.html"
+    },
+    {
+      "no": 19,
+      "id": "P3.64",
+      "type": "essay",
+      "label": "P3.64",
+      "topic": "선운동량 — 구멍 난 평판",
+      "exam": {
+        "year": 2025,
+        "no": 1,
+        "points": 25
+      },
+      "bodyFile": "q/P3.64.html",
+      "solutionFile": "s/P3.64.html"
+    },
+    {
+      "no": 20,
+      "id": "P3.66",
+      "type": "essay",
+      "label": "P3.66",
+      "topic": "선운동량 — 저울 위 탱크",
+      "exam": {
+        "year": 2025,
+        "no": 3,
+        "points": 25
+      },
+      "bodyFile": "q/P3.66.html",
+      "solutionFile": "s/P3.66.html"
+    },
+    {
+      "no": 21,
+      "id": "P3.71",
+      "type": "essay",
+      "label": "P3.71",
+      "topic": "선운동량 — 역추진 편향판",
+      "exam": null,
+      "bodyFile": "q/P3.71.html",
+      "solutionFile": "s/P3.71.html"
+    },
+    {
+      "no": 22,
+      "id": "P3.78",
+      "type": "essay",
+      "label": "P3.78",
+      "topic": "선운동량 — 움직이는 날개열의 동력",
+      "exam": {
+        "year": 2023,
+        "no": 4,
+        "points": 25
+      },
+      "bodyFile": "q/P3.78.html",
+      "solutionFile": "s/P3.78.html"
+    },
+    {
+      "no": 23,
+      "id": "P3.80",
+      "type": "essay",
+      "label": "P3.80",
+      "topic": "선운동량 — 잠긴 둑에 걸리는 힘",
+      "exam": null,
+      "bodyFile": "q/P3.80.html",
+      "solutionFile": "s/P3.80.html"
+    },
+    {
+      "no": 24,
+      "id": "P3.88",
+      "type": "essay",
+      "label": "P3.88",
+      "topic": "선운동량 — 제트 추진 보트",
+      "exam": null,
+      "bodyFile": "q/P3.88.html",
+      "solutionFile": "s/P3.88.html"
+    },
+    {
+      "no": 25,
+      "id": "P3.96",
+      "type": "essay",
+      "label": "P3.96",
+      "topic": "선운동량 — U자관 액주 진동",
+      "exam": null,
+      "bodyFile": "q/P3.96.html",
+      "solutionFile": "s/P3.96.html"
+    },
+    {
+      "no": 26,
+      "id": "P3.101",
+      "type": "essay",
+      "label": "P3.101",
+      "topic": "질량 보존 · 선운동량 — 수위가 변하는 탱크",
+      "exam": {
+        "year": 2024,
+        "no": 4,
+        "points": 25
+      },
+      "bodyFile": "q/P3.101.html",
+      "solutionFile": "s/P3.101.html"
+    },
+    {
+      "no": 27,
+      "id": "P3.116",
+      "type": "essay",
+      "label": "P3.116",
+      "topic": "베르누이 — 탱크 분류의 도달 거리",
+      "exam": null,
+      "bodyFile": "q/P3.116.html",
+      "solutionFile": "s/P3.116.html"
+    },
+    {
+      "no": 28,
+      "id": "P3.121",
+      "type": "essay",
+      "label": "P3.121",
+      "topic": "베르누이 · 마노미터 — CO₂ 벤투리",
+      "exam": {
+        "year": 2023,
+        "no": 1,
+        "points": 25
+      },
+      "bodyFile": "q/P3.121.html",
+      "solutionFile": "s/P3.121.html"
+    },
+    {
+      "no": 29,
+      "id": "P3.123",
+      "type": "essay",
+      "label": "P3.123",
+      "topic": "베르누이 — 공기부양정",
+      "exam": null,
+      "bodyFile": "q/P3.123.html",
+      "solutionFile": "s/P3.123.html"
+    },
+    {
+      "no": 30,
+      "id": "P3.124",
+      "type": "essay",
+      "label": "P3.124",
+      "topic": "베르누이 — 벤투리 흡입",
+      "exam": {
+        "year": 2024,
+        "no": 3,
+        "points": 25
+      },
+      "bodyFile": "q/P3.124.html",
+      "solutionFile": "s/P3.124.html"
+    },
+    {
+      "no": 31,
+      "id": "P3.137",
+      "type": "essay",
+      "label": "P3.137",
+      "topic": "베르누이 — 피스톤이 미는 분출",
+      "exam": null,
+      "bodyFile": "q/P3.137.html",
+      "solutionFile": "s/P3.137.html"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+<!-- P3.121 · 2023 기말 #1 (25점) · 베르누이 · 마노미터 — CO₂ 벤투리 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 1에서 흐르는 유체는 20 °C의 CO₂(이산화탄소)다. 손실은 무시한다. $p_1$ = 170 kPa이고 마노미터 액체가 메리엄 적색유(Meriam red oil, 비중 SG = 0.827)일 때, (a) $p_2$와 (b) 기체 유량(m³/h)을 추정하라.</p>
+<p>* 참고: $\rho_{CO_2}$ = 3.07 kg/m³, $\rho_{oil}$ = 825 kg/m³, $g$ = 9.81 m/s².</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>CO₂, 20 °C, 손실 없음. $p_1$ = 170 kPa. 마노미터 액체: 적색유. 밀도 $\rho_{CO_2}$ = 3.07 kg/m³, $\rho_{oil}$ = 825 kg/m³(문제의 참고 값), $g$ = 9.81 m/s²</td></tr>
+<tr><td>구할 것</td><td>(a) 목의 압력 $p_2$ (b) 체적 유량 $Q$[m³/h]</td></tr>
+<tr><td>쓰는 식</td><td>마노미터 식 $p_1 - p_2 = (\rho_m - \rho)gh$(§36 끝 상자, 식 36.5. 이 문제에서는 $\rho_m = \rho_{oil}$, $\rho = \rho_{CO_2}$), 정상 · 비압축 베르누이 방정식(§38), 질량 보존(§28), 벤투리관(§42 예제 3.15)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>입구 지름 $D_1$ = 10 cm, 목 지름 $D_2$ = 6 cm. 마노미터 적색유의 높이 차 $h$ = 8 cm이고, 입구(1) 쪽 다리의 액면이 낮다. 두 압력 탭은 같은 높이(관 중심선)에 있다.<br>원문 그림에서 1단면 쪽 마노미터 관 끝은 관 안으로 들어가 상류를 향해 꺾여 그려져 있다. 문제는 $p_1$을 그 단면의 압력으로 주므로, 이 풀이는 보통의 벤투리 계측(벽의 정압 탭)으로 보고 푼다. 그 관을 피토관(정체 압력을 재는 관, §40)으로 읽으면 마노미터가 $p_0 - p_2 = \frac12\rho_{CO_2} V_2^2$을 재게 되어 $V_2 = \sqrt{2(645.0)/3.07}$ = 20.50 m/s, $Q$ ≈ 209 m³/h가 된다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<path d="M60,50 L300,50 L400,74 L620,74" fill="none" stroke="#1f2430" stroke-width="2"/>
+<path d="M60,150 L300,150 L400,126 L620,126" fill="none" stroke="#1f2430" stroke-width="2"/>
+<line x1="100" y1="100" x2="200" y2="100" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="100" y="88" fill="#2563a8">① V<tspan dy="4" font-size="10">1</tspan><tspan dy="-4">, p</tspan><tspan dy="4" font-size="10">1</tspan><tspan dy="-4"> = 170 kPa</tspan></text>
+<line x1="440" y1="100" x2="560" y2="100" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="452" y="92" fill="#2563a8">② V<tspan dy="4" font-size="10">2</tspan><tspan dy="-4">, p</tspan><tspan dy="4" font-size="10">2</tspan></text>
+<line x1="80" y1="100" x2="640" y2="100" stroke="#8a93a3" stroke-dasharray="6 3 2 3"/>
+<text x="230" y="40" fill="#1f2430" font-size="12">D<tspan dy="4" font-size="9">1</tspan><tspan dy="-4"> = 10 cm</tspan></text>
+<text x="480" y="64" fill="#1f2430" font-size="12">D<tspan dy="4" font-size="9">2</tspan><tspan dy="-4"> = 6 cm</tspan></text>
+<path d="M240,150 L240,260 L440,260 L440,126" fill="none" stroke="#1f2430" stroke-width="2"/>
+<path d="M256,150 L256,244 L424,244 L424,126" fill="none" stroke="#1f2430" stroke-width="2"/>
+<path d="M241,226 L255,226 L255,245 L425,245 L425,186 L439,186 L439,259 L241,259 z" fill="#f2b8b0"/>
+<line x1="232" y1="226" x2="460" y2="226" stroke="#8a93a3" stroke-dasharray="3 3"/>
+<line x1="452" y1="188" x2="452" y2="224" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="460" y="212" fill="#1f2430">h = 8 cm</text>
+<text x="270" y="284" fill="#c0392b" font-size="12">적색유 (ρ<tspan dy="4" font-size="9">oil</tspan><tspan dy="-4"> = 825 kg/m³)</tspan></text>
+<text x="96" y="200" fill="#5b6472" font-size="12">다리 위쪽은 CO₂</text>
+<path d="M120,104 Q300,92 520,104" fill="none" stroke="#2563a8" stroke-dasharray="4 3"/>
+<text x="290" y="128" fill="#2563a8" font-size="12">중심 유선 (점선)</text>
+</svg>
+<figcaption>입구 ①과 목 ②를 잇는 중심 유선(점선)에 베르누이를 쓰고, 두 점의 압력 차는 마노미터의 높이 차 h로 읽는다. 압력이 높은 ① 쪽 다리의 적색유가 내려가 있다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 마노미터로 압력 차.</b> 두 탭은 같은 높이이고, 마노미터 다리의 적색유 위쪽은 CO₂로 차 있다. §36 끝 상자의 마노미터 식을 쓴다.
+$$p_1 - p_2 = (\rho_{oil} - \rho_{CO_2})\,g\,h$$
+여기서 $h$ = 8 cm = 0.08 m다. 숫자를 넣는다.
+$$p_1 - p_2 = (825 - 3.07)(9.81)(0.08) = 821.93 \times 0.7848 = 645.0\ \text{Pa}$$</li>
+<li><b>(a) $p_2$.</b>
+$$p_2 = 170\,000 - 645 = 169\,355\ \text{Pa} \approx 169.4\ \text{kPa}$$
+압력이 0.4%밖에 변하지 않으므로 CO₂의 밀도도 거의 그대로다. 비압축성으로 다뤄도 된다.</li>
+<li><b>(b) 유선과 가정.</b> 입구 ①과 목 ②를 중심 유선으로 잇는다(§42). 베르누이 가정을 확인한다(§38). 정상이고, 2단계에서 본 대로 비압축으로 볼 수 있고, 손실이 없다고 했으므로 마찰이 없고, 축일과 열 전달이 없다. 두 점의 높이가 같아 $z$가 지워진다.
+$$\frac{p_1}{\rho_{CO_2}} + \frac12V_1^2 = \frac{p_2}{\rho_{CO_2}} + \frac12V_2^2$$</li>
+<li><b>질량 보존을 더한다.</b> 모르는 것이 $V_1$, $V_2$ 둘이므로 식이 하나 더 필요하다(§42). 정상 · 비압축이라 $A_1V_1 = A_2V_2$이고, 단면이 원이므로
+$$V_1 = V_2\frac{A_2}{A_1} = V_2\left(\frac{D_2}{D_1}\right)^2 = V_2(0.6)^2 = 0.36\,V_2$$</li>
+<li><b>$V_2$에 대해 푼다.</b> 3단계 식을 $p_1 - p_2$로 정리한다.
+$$p_1 - p_2 = \frac12\rho_{CO_2}\left(V_2^2 - V_1^2\right)$$
+4단계의 $V_1$을 넣는다.
+$$p_1 - p_2 = \frac12\rho_{CO_2} V_2^2\left[1 - \left(\frac{D_2}{D_1}\right)^4\right]$$
+$$V_2 = \sqrt{\frac{2(p_1 - p_2)}{\rho_{CO_2}\left[1 - (D_2/D_1)^4\right]}}$$
+§42의 식 (42.1)과 같은 꼴이다.</li>
+<li><b>숫자를 넣는다.</b> $(D_2/D_1)^4 = 0.6^4 = 0.1296$이므로 괄호는 0.8704다. 밀도는 CO₂의 3.07 kg/m³다.
+$$V_2 = \sqrt{\frac{2 \times 645.0}{3.07 \times 0.8704}} = \sqrt{\frac{1290.1}{2.6721}} = \sqrt{482.8} = 21.97\ \text{m/s}$$</li>
+<li><b>유량.</b> 목의 넓이에 목의 속도를 곱한다.
+$$A_2 = \frac{\pi (0.06)^2}{4} = 2.827\times10^{-3}\ \text{m}^2$$
+$$Q = A_2V_2 = 2.827\times10^{-3} \times 21.97 = 0.06213\ \text{m}^3/\text{s}$$
+1시간 = 3600 s로 바꾼다.
+$$Q = 0.06213 \times 3600 = 223.7\ \text{m}^3/\text{h}$$</li>
+</ol>
+<p class="ans"><b>답</b> (a) $p_2 \approx 169.4$ kPa (입구보다 645 Pa 낮다)   (b) $Q \approx 0.0621$ m³/s $\approx 224$ m³/h</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>비압축 가정.</b> 목의 속도 22 m/s는 CO₂의 음속(약 268 m/s, 표 A.4의 $k$ = 1.30, $R$ = 189로 $\sqrt{kRT}$)의 0.08배다. 0.3보다 훨씬 작아 비압축으로 본 것이 맞다(§20). [보충]</p>
+<p><b>입구 속도로 확인.</b> $V_1 = 0.36 \times 21.97 = 7.91$ m/s다. $\frac12(3.07)(21.97^2 - 7.91^2) = 645$ Pa로 1단계의 압력 차와 같다.</p>
+<p><b>단위.</b> $\sqrt{\text{Pa}/(\text{kg/m}^3)}$ = m/s다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>베르누이에 적색유의 밀도를 넣는다.</b> 마노미터 식에는 적색유와 CO₂의 밀도가 모두 들어가지만, 베르누이에는 흐르는 유체(CO₂, 3.07 kg/m³)의 밀도만 넣는다.</p>
+<p><b>마노미터 식에서 $\rho_{CO_2}$를 빼먹는다.</b> 이 문제에서는 3.07이 825에 비해 작아 결과가 거의 같지만, 흐르는 유체가 물이면 큰 차이가 난다. 식대로 $(\rho_{oil} - \rho_{CO_2})$를 쓴다.</p>
+<p><b>m³/h로 바꾸기.</b> 문제가 시간당 유량을 묻는다. 3600을 곱한다.</p></div>
+</div>

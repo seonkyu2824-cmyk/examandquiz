@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>문제 풀기 · 시험 문제 풀이</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
 <link rel="stylesheet" href="css/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
 </head>
 <body>
 <header class="top">
@@ -14,6 +17,7 @@
   <p class="sub" id="sub"></p>
 </header>
 <main>
+  <nav id="jump" class="jump" aria-label="문항 바로 가기" hidden></nav>
   <div id="mode"></div>
   <ol id="items" class="items"></ol>
   <section id="footer" class="quiz-footer" hidden>

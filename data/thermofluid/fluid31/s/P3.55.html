@@ -1,0 +1,86 @@
+<!-- P3.55 · White P3.55 · 선운동량 — 움직이는 수레 위 날개 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 P3.55에서 제트가 날개(vane)를 때린다. 날개는 마찰 없는 수레에 실려 오른쪽으로 일정한 속도 $V_c$로 움직인다. (a) 수레를 붙잡는 데 필요한 힘 $F_x$와 (b) 수레에 전달되는 동력 $P$를 구하라. 또 (c) 힘 $F_x$가 최대가 되는 수레 속도와 (d) 동력 $P$가 최대가 되는 수레 속도를 구하라.</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>물의 밀도는 $\rho$, 제트의 단면적은 $A_j$로 둔다.</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>물의 밀도 $\rho$, 제트 속도 $V_j$, 제트 단면적 $A_j$, 수레 속도 $V_c$(일정), 날개가 물을 꺾는 각 $\theta$. 숫자는 없고 모두 기호다.</td></tr>
+<tr><td>구할 것</td><td>(a) $F_x$ (b) $P$ (c) $F_x$가 최대인 $V_c$ (d) $P$가 최대인 $V_c$. 답은 식으로 쓴다.</td></tr>
+<tr><td>쓰는 식</td><td>질량 보존, $x$ 방향 운동량 식. 예제 3.9에서 평판을 날개로 바꾼 문제다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<text x="20" y="22" font-weight="700" fill="#1f2430">(가) 땅에 서서 볼 때</text>
+<line x1="30" y1="130" x2="150" y2="130" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="40" y="118" fill="#2563a8">제트 V<tspan dy="4" font-size="10">j</tspan></text>
+<path d="M160,138 L200,138 Q226,138 246,118 L286,78" fill="none" stroke="#8a93a3" stroke-width="8" stroke-linecap="round"/>
+<line x1="215" y1="143" x2="215" y2="168" stroke="#1f2430" stroke-width="2"/>
+<rect x="180" y="168" width="78" height="30" fill="#d9dee7" stroke="#1f2430"/>
+<circle cx="196" cy="205" r="7" fill="#fff" stroke="#1f2430"/><circle cx="242" cy="205" r="7" fill="#fff" stroke="#1f2430"/>
+<line x1="20" y1="213" x2="330" y2="213" stroke="#8a93a3"/>
+<line x1="262" y1="183" x2="322" y2="183" stroke="#1f2430" stroke-width="2" marker-end="url(#mk-k)"/>
+<text x="268" y="174" fill="#1f2430">수레 V<tspan dy="4" font-size="10">c</tspan></text>
+<text x="20" y="240" fill="#5b6472" font-size="12">날개가 달아나서 검사체적을 고정할 수 없다</text>
+
+<line x1="352" y1="14" x2="352" y2="244" stroke="#d9dee7"/>
+
+<text x="372" y="22" font-weight="700" fill="#1f2430">(나) 수레와 같은 속도로 따라가며 볼 때</text>
+<rect x="490" y="40" width="186" height="118" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="596" y="34" fill="#c0392b" font-size="12">검사체적</text>
+<path d="M510,138 L550,138 Q576,138 596,118 L636,78" fill="none" stroke="#8a93a3" stroke-width="8" stroke-linecap="round"/>
+<line x1="565" y1="143" x2="565" y2="168" stroke="#1f2430" stroke-width="2"/>
+<rect x="530" y="168" width="78" height="30" fill="#d9dee7" stroke="#1f2430"/>
+<circle cx="546" cy="205" r="7" fill="#fff" stroke="#1f2430"/><circle cx="592" cy="205" r="7" fill="#fff" stroke="#1f2430"/>
+<line x1="372" y1="213" x2="700" y2="213" stroke="#8a93a3"/>
+<line x1="380" y1="126" x2="500" y2="126" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="380" y="114" fill="#2563a8">들어옴: V<tspan dy="4" font-size="10">j</tspan><tspan dy="-4"> − V</tspan><tspan dy="4" font-size="10">c</tspan></text>
+<line x1="628" y1="74" x2="686" y2="16" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="560" y="62" fill="#2563a8" font-size="12">나감: V<tspan dy="4" font-size="9">j</tspan><tspan dy="-4"> − V</tspan><tspan dy="4" font-size="9">c</tspan></text>
+<line x1="636" y1="78" x2="700" y2="78" stroke="#8a93a3" stroke-dasharray="3 3"/>
+<path d="M664,78 A28,28 0 0 0 656,58" fill="none" stroke="#1f2430"/>
+<text x="670" y="70" fill="#1f2430">θ</text>
+<line x1="528" y1="183" x2="468" y2="183" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="398" y="178" fill="#c0392b">F<tspan dy="4" font-size="10">x</tspan><tspan dy="-4">: 붙잡는 힘</tspan></text>
+<line x1="380" y1="236" x2="420" y2="236" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="424" y="240" fill="#1f2430" font-size="12">x</text>
+<line x1="380" y1="236" x2="380" y2="200" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="386" y="204" fill="#1f2430" font-size="12">y</text>
+</svg>
+<figcaption>(나)에서는 날개와 수레가 멈춰 있다. 물은 $V_j - V_c$로 들어와 같은 빠르기로 각 θ만큼 꺾여 나간다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>따라가며 본다.</b> 수레와 같은 속도 $V_c$로 움직이면서 본다. 수레는 등속이므로 뉴턴 법칙을 그대로 쓸 수 있다. 이 관찰자에게 날개는 멈춰 있고, 제트는 $V_j - V_c$로 들어온다.</li>
+<li><b>나가는 속도를 정한다.</b> 마찰과 무게를 무시하면 물은 날개 위를 지나는 동안 빠르기가 변하지 않는다(§34 예제 3.8과 같은 가정). 그래서 나가는 물의 빠르기도 $V_j - V_c$이고, 방향만 수평에서 θ만큼 위로 꺾인다.</li>
+<li><b>질량 보존.</b> 날개에 닿는 물의 질량 유량은 따라가며 본 속도로 계산한다. 정상 유동이므로 들어온 만큼 나간다.
+$$\dot m = \rho A_j (V_j - V_c)$$</li>
+<li><b>각 흐름의 $x$ 성분을 적는다.</b> 오른쪽이 $+x$다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>$x$ 성분 $u$</th></tr></thead>
+<tbody><tr><td>입구</td><td>$\dot m$</td><td>$V_j - V_c$</td></tr>
+<tr><td>출구</td><td>$\dot m$</td><td>$(V_j - V_c)\cos\theta$</td></tr></tbody></table></div></li>
+<li><b>$x$ 방향 운동량 식.</b> 검사체적은 그림 (나)의 빨간 점선이다. 검사체적 면의 압력은 모두 대기압이라 압력 힘은 없다. $x$ 방향으로 남는 바깥 힘은 수레를 붙잡는 힘 하나이고, 그림처럼 왼쪽을 향하므로 $-F_x$로 쓴다.
+$$\sum F_x = (\dot m\,u)_{out} - (\dot m\,u)_{in}$$
+$$-F_x = \dot m (V_j - V_c)\cos\theta - \dot m (V_j - V_c)$$
+오른쪽을 $\dot m (V_j - V_c)$로 묶는다.
+$$-F_x = -\dot m (V_j - V_c)(1 - \cos\theta)$$
+양변의 부호를 바꾸고 $\dot m$을 넣는다.
+$$F_x = \rho A_j (V_j - V_c)^2 (1 - \cos\theta) \qquad \text{(a)}$$</li>
+<li><b>(b) 동력.</b> 동력은 힘 × 속도다. 물이 수레를 오른쪽으로 미는 힘의 크기가 $F_x$이고 수레는 오른쪽으로 $V_c$로 움직인다.
+$$P = F_x V_c = \rho A_j V_c (V_j - V_c)^2 (1 - \cos\theta) \qquad \text{(b)}$$</li>
+<li><b>(c) 힘이 최대일 때.</b> (a)의 식에서 $V_c$가 들어 있는 곳은 $(V_j - V_c)^2$뿐이다. $V_c$가 작을수록 이 값이 크므로, 수레가 멈춰 있을 때($V_c = 0$) 힘이 가장 크다.</li>
+<li><b>(d) 동력이 최대일 때.</b> (b)의 식에서 $V_c$에 따라 변하는 부분은 $f(V_c) = V_c (V_j - V_c)^2$이다. $V_c = 0$이면 수레가 움직이지 않아 0이고, $V_c = V_j$이면 물이 날개를 따라잡지 못해 0이다. 최대는 그 사이에 있으므로 미분해서 0이 되는 곳을 찾는다. 곱의 미분을 쓴다.
+$$\frac{df}{dV_c} = (V_j - V_c)^2 + V_c \cdot 2(V_j - V_c)(-1)$$
+$(V_j - V_c)$로 묶는다.
+$$\frac{df}{dV_c} = (V_j - V_c)\,\big[(V_j - V_c) - 2V_c\big] = (V_j - V_c)(V_j - 3V_c) = 0$$
+$V_c = V_j$는 동력이 0인 쪽이므로 버린다. 남는 답은 $V_c = V_j/3$이다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $F_x = \rho A_j (V_j - V_c)^2 (1 - \cos\theta)$   (b) $P = F_x V_c$   (c) $V_c = 0$   (d) $V_c = V_j/3$</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>θ = 0이면</b> 물이 꺾이지 않고 그대로 지나간다. 이때 $1 - \cos 0 = 0$이라 힘이 0이다. 맞다.</p>
+<p><b>θ = 90°이면</b> $1 - \cos 90^\circ = 1$이라 $F_x = \rho A_j (V_j - V_c)^2$이다. 예제 3.9(수직 평판)의 답과 같다.</p>
+<p><b>단위.</b> $\rho A_j (V_j - V_c)^2$은 (kg/m³)(m²)(m²/s²) = kg·m/s² = N이다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>왜 $-F_x$인가.</b> 운동량 식의 왼쪽에는 검사체적이 받는 힘을 $+x$ 방향을 양수로 해서 넣는다. 붙잡는 힘은 왼쪽을 향하므로 음수다. 처음에 방향을 모르겠으면 $+x$ 방향이라고 두고 풀어도 된다. 답이 음수로 나오면 반대 방향이라는 뜻이다.</p>
+<p><b>왜 $(V_j - V_c)$가 제곱인가.</b> 한 번은 질량 유량 $\dot m = \rho A_j (V_j - V_c)$에서, 한 번은 속도의 변화에서 나온다.</p></div>
+</div>

@@ -1,0 +1,64 @@
+<!-- P3.124 · 2024 기말 #3 (25점) · 베르누이 — 벤투리 흡입 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>관 흐름에서 잘록하게 좁아진 부분을 벤투리(venturi)라 한다. 벤투리는 목(throat)의 압력을 낮게 만들어, 그림 3처럼 아래 저수조의 유체를 위로 빨아올릴 수 있다. 손실이 없는 베르누이 방정식을 써서, 저수조의 유체를 목까지 막 끌어올리기에 충분한 속도 $V_1$의 식을 유도하라.</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>중력가속도는 $g$로 둔다.</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>목: 지름 $D_1$, 속도 $V_1$. 출구: 지름 $D_2$, 속도 $V_2$, 압력 $p_2 = p_a$(대기압). 저수조 수면은 대기압 $p_a$이고, 수면에서 목까지 높이 $h$. 관과 저수조의 유체는 모두 물(같은 밀도 $\rho$). 손실 없음</td></tr>
+<tr><td>구할 것</td><td>저수조의 물이 목까지 막 올라오게 하는 $V_1$의 식</td></tr>
+<tr><td>쓰는 식</td><td>정상 · 비압축 베르누이 방정식(§38), 질량 보존(§28), 벤투리관(§42 예제 3.15), 정수압 $p = \rho gy$(§36)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>관은 수평이다. 목에서 아래로 가는 가는 관이 저수조에 꽂혀 있다. $h$는 저수조 수면에서 목(관 중심)까지의 높이다. 출구 ②는 대기로 나간다($p_2 = p_a$).</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<path d="M60,40 L200,40 Q260,40 300,72 Q340,40 420,40 L640,40" fill="none" stroke="#1f2430" stroke-width="2"/>
+<path d="M60,130 L200,130 Q260,130 292,98 L292,98" fill="none" stroke="#1f2430" stroke-width="2"/>
+<path d="M308,98 Q340,130 420,130 L640,130" fill="none" stroke="#1f2430" stroke-width="2"/>
+<line x1="292" y1="98" x2="292" y2="250" stroke="#1f2430" stroke-width="2"/>
+<line x1="308" y1="98" x2="308" y2="250" stroke="#1f2430" stroke-width="2"/>
+<rect x="160" y="200" width="300" height="70" fill="#cfe0f3"/>
+<line x1="160" y1="200" x2="460" y2="200" stroke="#2563a8" stroke-width="2"/>
+<rect x="293" y="200" width="14" height="50" fill="#cfe0f3"/>
+<text x="180" y="194" fill="#1f2430" font-size="12">수면: p<tspan dy="4" font-size="9">a</tspan></text>
+<text x="360" y="250" fill="#1f2430" font-size="12">저수조 (물)</text>
+<line x1="90" y1="85" x2="200" y2="85" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="70" y="74" fill="#2563a8">물</text>
+<circle cx="300" cy="85" r="4" fill="#2563a8"/>
+<text x="230" y="26" fill="#2563a8">① 목: V<tspan dy="4" font-size="10">1</tspan><tspan dy="-4">, p</tspan><tspan dy="4" font-size="10">1</tspan><tspan dy="-4">, D</tspan><tspan dy="4" font-size="10">1</tspan></text>
+<path d="M304,85 Q460,82 600,85" fill="none" stroke="#2563a8" stroke-dasharray="4 3"/>
+<line x1="560" y1="85" x2="690" y2="85" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="530" y="160" fill="#2563a8">② V<tspan dy="4" font-size="10">2</tspan><tspan dy="-4">, p</tspan><tspan dy="4" font-size="10">2</tspan><tspan dy="-4"> = p</tspan><tspan dy="4" font-size="10">a</tspan><tspan dy="-4">, D</tspan><tspan dy="4" font-size="10">2</tspan></text>
+<line x1="330" y1="88" x2="330" y2="198" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="338" y="150" fill="#1f2430">h</text>
+<text x="40" y="282" fill="#5b6472" font-size="12">물을 목까지 올리려면 목의 압력이 대기압보다 ρgh만큼 낮아야 한다</text>
+</svg>
+<figcaption>목 ①에서 출구 ②까지 중심 유선(점선)에 베르누이를 쓴다. 목 아래 가는 관 속의 물은 정지해 있어 정수압으로 다룬다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>물이 목까지 올라올 조건.</b> 가는 관 속의 물이 막 목에 닿는 순간, 그 물은 아직 정지해 있다. 정지한 물에서는 위로 $h$만큼 올라가면 압력이 $\rho gh$만큼 낮아진다(§36의 $p = \rho gy$를 거꾸로 본 것). 수면은 대기압 $p_a$이므로 목 높이에서 가는 관 속 물의 압력은 $p_a - \rho gh$다. 물이 목까지 올라오려면 목의 압력이 이 값까지 내려가야 한다.
+$$p_1 = p_a - \rho g h \qquad\Longrightarrow\qquad p_a - p_1 = \rho g h$$</li>
+<li><b>유선과 가정.</b> 목 ①에서 출구 ②까지 관의 중심 유선을 잡는다(§42). 정상 · 비압축이고, 손실이 없다고 했으므로 마찰이 없으며, 축일과 열 전달이 없다. 관이 수평이라 $z$가 지워진다. 출구는 $p_2 = p_a$다.
+$$\frac{p_1}{\rho} + \frac12V_1^2 = \frac{p_a}{\rho} + \frac12V_2^2$$
+압력끼리 모은다.
+$$p_a - p_1 = \frac12\rho\left(V_1^2 - V_2^2\right)$$</li>
+<li><b>질량 보존.</b> 모르는 것이 $V_1$과 $V_2$ 둘이므로 질량 보존을 더한다(§28, §42). 정상 · 비압축이라 $A_1V_1 = A_2V_2$이고
+$$V_2 = V_1\left(\frac{D_1}{D_2}\right)^2$$
+2단계 식에 넣는다.
+$$p_a - p_1 = \frac12\rho V_1^2\left[1 - \left(\frac{D_1}{D_2}\right)^4\right]$$</li>
+<li><b>두 조건을 같게 놓는다.</b> 1단계의 $p_a - p_1 = \rho gh$를 넣는다.
+$$\rho g h = \frac12\rho V_1^2\left[1 - \left(\frac{D_1}{D_2}\right)^4\right]$$
+$\rho$를 지우고 $V_1$에 대해 푼다.
+$$V_1 = \sqrt{\frac{2gh}{1 - (D_1/D_2)^4}}$$</li>
+</ol>
+<p class="ans"><b>답</b> $V_1 = \sqrt{\dfrac{2gh}{1 - (D_1/D_2)^4}}$. 목의 속도가 이보다 크면 저수조의 물이 목으로 빨려 올라온다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>극한.</b> 출구가 아주 넓으면($D_2 \gg D_1$) $V_1 \to \sqrt{2gh}$로, §41의 탱크 노즐 속도와 같은 꼴이다. 목에서의 동압이 물기둥 $h$의 무게와 맞먹으면 된다는 뜻이다. $D_2 = D_1$이면 분모가 0이라 아무리 빨라도 빨아올리지 못한다. 목이 좁아지지 않으면 압력이 낮아지지 않으므로 맞다.</p>
+<p><b>단위.</b> $\sqrt{gh}$는 $\sqrt{(\text{m/s}^2)(\text{m})}$ = m/s다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>입구 쪽에서 출발한다.</b> 입구의 압력은 모른다. 압력을 아는 곳은 출구(대기압)이므로 목과 출구를 잇는다. 그림에서 $D_1$이 목, $D_2$가 출구다.</p>
+<p><b>가는 관 속에 베르누이를 쓴다.</b> 물이 막 올라오는 순간의 가는 관 속 물은 정지해 있다. 정수압으로 압력을 구한다.</p>
+<p><b>지름 비의 지수.</b> 넓이 비가 지름 비의 제곱이고, 속도의 제곱이 들어가므로 4제곱이 된다.</p></div>
+</div>

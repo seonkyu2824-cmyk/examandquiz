@@ -1,0 +1,84 @@
+<!-- P3.78 · 2023 기말 #4 (25점) · 선운동량 — 움직이는 날개열의 동력 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>지름 $D_1$인 유체 분류가 움직이는 날개들의 줄(날개열, cascade)에 절대 속도 $V_1$, 각 $\beta_1$로 들어가서, 그림 4처럼 절대 속도 $V_2$, 각 $\beta_2$로 나온다. 날개는 속도 $u$로 움직인다. 날개에 전달되는 동력 $P$를 이 변수들의 함수로 나타내는 식을 유도하라.</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>유체의 밀도는 $\rho$로 둔다.</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>분류 지름 $D_1$, 유체 밀도 $\rho$. 들어오는 절대 속도 $V_1$과 각 $\beta_1$, 나가는 절대 속도 $V_2$와 각 $\beta_2$. 날개 속도 $u$. 숫자는 없고 모두 기호다.</td></tr>
+<tr><td>구할 것</td><td>날개에 전달되는 동력 $P$의 식</td></tr>
+<tr><td>쓰는 식</td><td>질량 보존(§28), 운동량 식의 $u$ 방향 성분(§31), 동력 = 힘 × 속도(§35 견본 P3.55와 같은 방법)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>날개는 위쪽으로 $u$의 속도로 움직인다. 두 점선(날개열의 입구 면과 출구 면)은 연직이다. $\beta_1$은 $V_1$과 입구 점선 사이의 각, $\beta_2$는 $V_2$와 출구 점선 사이의 각이다. 곧 두 각 모두 날개가 움직이는 방향($u$ 방향)에서 잰다. 날개 각 $\alpha_1$, $\alpha_2$는 이 풀이에 필요하지 않다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<rect x="300" y="30" width="170" height="240" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="306" y="284" fill="#c0392b" font-size="12">검사체적 (공간에 고정)</text>
+<path d="M310,90 Q380,30 460,60" fill="none" stroke="#2563a8" stroke-width="3"/>
+<path d="M310,170 Q380,110 460,140" fill="none" stroke="#2563a8" stroke-width="3"/>
+<path d="M310,250 Q380,190 460,220" fill="none" stroke="#2563a8" stroke-width="3"/>
+<text x="360" y="208" fill="#5b6472" font-size="12">날개</text>
+<line x1="390" y1="150" x2="390" y2="106" stroke="#1f2430" stroke-width="2" marker-end="url(#mk-k)"/>
+<text x="398" y="122" fill="#1f2430">u</text>
+<line x1="190" y1="250" x2="300" y2="134" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="168" y="196" fill="#2563a8">V<tspan dy="4" font-size="10">1</tspan></text>
+<path d="M300,164 A30,30 0 0 1 279.4,155.8" fill="none" stroke="#1f2430"/>
+<text x="272" y="186" fill="#1f2430" font-size="12">β<tspan dy="4" font-size="9">1</tspan></text>
+<line x1="470" y1="120" x2="600" y2="72" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="604" y="76" fill="#2563a8">V<tspan dy="4" font-size="10">2</tspan></text>
+<line x1="470" y1="120" x2="470" y2="60" stroke="#8a93a3" stroke-dasharray="3 3"/>
+<path d="M470,84 A36,36 0 0 1 503.8,107.5" fill="none" stroke="#1f2430"/>
+<text x="496" y="88" fill="#1f2430" font-size="12">β<tspan dy="4" font-size="9">2</tspan></text>
+<line x1="640" y1="200" x2="640" y2="160" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="646" y="164" fill="#1f2430" font-size="12">y (u 방향)</text>
+<line x1="640" y1="200" x2="680" y2="200" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="684" y="204" fill="#1f2430" font-size="12">x</text>
+<text x="40" y="40" fill="#1f2430" font-size="12">y 성분</text>
+<text x="40" y="58" fill="#2563a8" font-size="12">들어옴: V<tspan dy="4" font-size="9">1</tspan><tspan dy="-4"> cos β</tspan><tspan dy="4" font-size="9">1</tspan></text>
+<text x="40" y="76" fill="#2563a8" font-size="12">나감: V<tspan dy="4" font-size="9">2</tspan><tspan dy="-4"> cos β</tspan><tspan dy="4" font-size="9">2</tspan></text>
+</svg>
+<figcaption>날개열이 지나가는 구간을 공간에 고정한 검사체적으로 감싼다. 날개는 위(y 방향)로 u로 움직이고, 각 β₁, β₂는 이 방향에서 잰다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적을 공간에 고정한다.</b> 날개가 한 장이 아니라 줄지어 있다. 한 장이 지나가면 다음 날개가 곧바로 분류를 받으므로, 분류는 끊기지 않고 날개 사이를 지나며 꺾인다. 그래서 날개열이 지나가는 구간을 공간에 고정한 검사체적으로 감싼다(그림의 빨간 점선). 날개가 바뀌어 들어올 뿐 흐름의 모습은 늘 같으므로 정상 유동으로 본다. 고정 검사체적이라 속도는 땅에서 본 절대 속도를 그대로 쓴다(§31, §32).</li>
+<li><b>좌표.</b> 날개가 움직이는 방향(위)을 $+y$로 잡는다. 동력은 날개가 움직이는 방향의 힘에 날개 속도를 곱한 것이므로 $y$ 방향만 풀면 된다.</li>
+<li><b>질량 보존.</b> 정상 유동이고 입구와 출구가 하나씩이다(§28). 분류 전체가 날개열을 지나므로 질량 유량은 분류의 유량이다.
+$$\dot m = \rho A_1V_1 = \rho\frac{\pi D_1^2}{4}V_1$$</li>
+<li><b>각 흐름의 $y$ 성분.</b> 두 각 모두 $y$ 방향(점선)에서 잰 각이므로 $y$ 성분은 cos이다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>$y$ 성분 $v$</th></tr></thead>
+<tbody><tr><td>입구</td><td>$\dot m$</td><td>$V_1\cos\beta_1$</td></tr>
+<tr><td>출구</td><td>$\dot m$</td><td>$V_2\cos\beta_2$</td></tr></tbody></table></div></li>
+<li><b>$y$ 방향 운동량 식.</b> 분류는 대기 중에 있어 압력 힘은 상쇄되고(§33), 무게는 무시한다. $y$ 방향 바깥 힘은 날개들이 유체에 주는 힘 $F_{y}$뿐이다.
+$$\sum F_y = (\dot m\,v)_{out} - (\dot m\,v)_{in}$$
+$$F_y = \dot m\,(V_2\cos\beta_2 - V_1\cos\beta_1)$$</li>
+<li><b>날개가 받는 힘.</b> 작용 · 반작용으로 유체는 날개에 반대 방향의 힘을 준다. 날개가 받는 $y$ 방향 힘은
+$$F_{\text{날개}} = -F_y = \dot m\,(V_1\cos\beta_1 - V_2\cos\beta_2)$$
+양수이면 날개가 움직이는 방향(위)으로 밀린다.</li>
+<li><b>동력.</b> 동력은 힘 × 속도다. 날개는 이 힘을 받으며 같은 방향으로 $u$로 움직인다.
+$$P = F_{\text{날개}}\,u$$
+3단계의 $\dot m$을 넣는다.
+$$P = \rho\frac{\pi D_1^2}{4}V_1\,u\,(V_1\cos\beta_1 - V_2\cos\beta_2)$$</li>
+</ol>
+<p class="ans"><b>답</b> $P = \rho\dfrac{\pi D_1^2}{4}V_1\,u\,(V_1\cos\beta_1 - V_2\cos\beta_2)$, 곧 $P = \rho Q u(V_1\cos\beta_1 - V_2\cos\beta_2)$, $Q = \dfrac{\pi D_1^2}{4}V_1$</p>
+
+<div class="box note"><span class="bl">수업 방식으로 보면</span>
+<p><b>따라가는 관찰자.</b> 교수는 움직이는 물체를 땅에서 보지 말고, 그 물체와 같은 속도로 따라가며 고정 검사체적으로 보라고 했다(§35 예제 3.9). 날개와 같이 위로 $u$로 움직이는 관찰자는 등속이라 관성 좌표계이고, 이 관찰자에게 날개열은 멈춰 있다.</p>
+<p><b>상대 속도의 $y$ 성분.</b> 관찰자는 자기 속도 $u$를 뺀 속도를 본다. 각은 본문과 같이 $u$ 방향에서 잰 $\beta_1$, $\beta_2$다.</p>
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>상대 속도의 $y$ 성분</th></tr></thead>
+<tbody><tr><td>입구</td><td>$\rho Q$</td><td>$V_1\cos\beta_1 - u$</td></tr>
+<tr><td>출구</td><td>$\rho Q$</td><td>$V_2\cos\beta_2 - u$</td></tr></tbody></table></div>
+<p><b>질량 유량은 분류 전체.</b> 예제 3.9의 평판 한 장은 달아나므로 받는 양이 $\rho A_j(V_j - V_c)$로 줄었다. 날개열은 날개가 잇달아 들어와 분류 전체를 받으므로 $\rho Q$, $Q = \frac{\pi D_1^2}{4}V_1$이다. 이 점이 예제 3.9와 다르다.</p>
+<p><b>같은 힘이 나온다.</b> $y$ 방향 운동량 식에 넣으면 $u$가 지워진다.
+$$F_y = \rho Q\left[(V_2\cos\beta_2 - u) - (V_1\cos\beta_1 - u)\right] = \rho Q\,(V_2\cos\beta_2 - V_1\cos\beta_1)$$
+본문 5단계와 같은 식이므로 동력도 $P = \rho Q u(V_1\cos\beta_1 - V_2\cos\beta_2)$로 같다.</p></div>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>날개가 멈추면.</b> $u = 0$이면 힘은 있어도 날개가 움직이지 않으므로 $P = 0$이다.</p>
+<p><b>꺾이지 않으면.</b> 분류가 날개를 그냥 지나가 $V_2\cos\beta_2 = V_1\cos\beta_1$이면 날개 방향 운동량이 변하지 않아 $P = 0$이다.</p>
+<p><b>단위.</b> $\rho D_1^2V_1$은 kg/s, 여기에 (m/s)(m/s)를 곱하면 kg·m²/s³ = W다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>질량 유량에 상대 속도를 쓴다.</b> P3.55처럼 날개 하나가 달아나면 그 날개에 닿는 물의 양이 $\rho A_j(V_j - V_c)$로 줄어든다. 날개열은 날개가 잇달아 들어와 분류 전체를 받으므로, 고정 검사체적으로 보면 들어오는 양은 분류 전체 $\rho A_1V_1$이다.</p>
+<p><b>cos와 sin.</b> 그림에서 $\beta$는 수평이 아니라 연직 점선, 곧 $u$ 방향에서 잰 각이다. 그래서 $u$ 방향 성분이 cos다.</p>
+<p><b>$x$ 방향 힘을 넣는다.</b> 날개는 $x$ 방향으로 움직이지 않으므로 $x$ 방향 힘은 동력에 기여하지 않는다.</p></div>
+</div>

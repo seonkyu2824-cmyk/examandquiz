@@ -1,0 +1,87 @@
+<!-- P3.123 · White P3.123 · 베르누이 — 공기부양정 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 P3.123의 공기부양정(air-cushion vehicle)은 해면 표준 공기를 팬으로 빨아들여, 틈이 3 cm인 고리 모양 스커트(skirt) 아래로 빠른 속도로 내보낸다. 차체의 무게가 50 kN일 때 (a) 필요한 공기 유량과 (b) 팬 동력(kW)을 추정하라.</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>해면 표준 공기의 밀도 $\rho$ = 1.2255 kg/m³ (White 표 A.6, 고도 0 m).</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>무게 $W$ = 50 kN, 차체 바닥 지름 $D$ = 6 m, 스커트 틈 $h$ = 3 cm, 해면 표준 공기</td></tr>
+<tr><td>구할 것</td><td>(a) 공기 유량 $Q$[m³/s] (b) 팬 동력 $P$[kW]</td></tr>
+<tr><td>쓰는 식</td><td>평평한 면의 압력 힘 $F_p = (p - p_a)A$(§33), 정상 · 비압축 베르누이 방정식(§38), 탱크에서 빠져나가는 흐름(§41 예제 3.13과 같은 구조), 정상 유동 에너지 식의 헤드 꼴(§47 식 47.1)과 동력 $P = \rho g Q h$(§47 식 47.2, §49 예제 3.23과 같은 순서)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>차체 아래의 공기 영역이 점 ①이다. 공기는 바닥 둘레의 틈($h$ = 3 cm)으로 바깥을 향해 속도 $V$로 나간다. $D$ = 6 m는 차체 바닥(틈이 있는 둘레)의 지름이다. 팬은 차체 위쪽에서 공기를 아래로 밀어 넣는다.</td></tr>
+<tr><td>찾아야 하는 값</td><td>해면 표준 공기의 밀도. 교재(White) 표 A.6의 고도 0 m 값 $\rho$ = 1.2255 kg/m³. 음속은 같은 표에서 340.3 m/s</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<line x1="40" y1="230" x2="680" y2="230" stroke="#1f2430" stroke-width="2"/>
+<path d="M190,214 Q230,120 340,110 L380,110 Q490,120 530,214 L530,229 L190,229 z" fill="#eef4fb"/>
+<path d="M150,214 Q190,80 340,70 L340,110 Q230,120 190,214 z" fill="#d9dee7" stroke="#1f2430"/>
+<path d="M570,214 Q530,80 380,70 L380,110 Q490,120 530,214 z" fill="#d9dee7" stroke="#1f2430"/>
+<rect x="140" y="206" width="36" height="8" fill="#8a93a3" stroke="#1f2430"/>
+<rect x="544" y="206" width="36" height="8" fill="#8a93a3" stroke="#1f2430"/>
+<line x1="360" y1="30" x2="360" y2="98" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="196" y="44" fill="#2563a8" font-size="12">팬이 공기를 밀어 넣는다</text>
+<circle cx="360" cy="170" r="4" fill="#2563a8"/>
+<text x="370" y="174" fill="#2563a8">① V ≈ 0, p<tspan dy="4" font-size="9">1</tspan></text>
+<path d="M352,176 Q260,210 150,222" fill="none" stroke="#2563a8" stroke-dasharray="4 3"/>
+<line x1="140" y1="222" x2="70" y2="222" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<line x1="580" y1="222" x2="650" y2="222" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="40" y="208" fill="#2563a8">② V, 대기압</text>
+<text x="604" y="208" fill="#2563a8">V</text>
+<line x1="120" y1="214" x2="120" y2="230" stroke="#1f2430"/>
+<text x="92" y="250" fill="#1f2430" font-size="12">h = 3 cm</text>
+<line x1="160" y1="258" x2="560" y2="258" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="340" y="274" fill="#1f2430">D = 6 m</text>
+<line x1="470" y1="40" x2="470" y2="96" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="480" y="70" fill="#c0392b">W = 50 kN</text>
+<line x1="300" y1="226" x2="300" y2="166" stroke="#c0392b" stroke-width="2" marker-end="url(#mk-r)"/>
+<line x1="440" y1="226" x2="440" y2="190" stroke="#c0392b" stroke-width="2" marker-end="url(#mk-r)"/>
+<text x="236" y="156" fill="#c0392b" font-size="12">(p<tspan dy="4" font-size="9">1</tspan><tspan dy="-4"> − p</tspan><tspan dy="4" font-size="9">a</tspan><tspan dy="-4">) × πD²/4</tspan></text>
+</svg>
+<figcaption>차체 아래의 공기(①)는 거의 멈춰 있고, 대기압보다 높은 압력으로 차체를 떠받친다. 이 공기가 둘레의 3 cm 틈(②)으로 빠져나간다. 점선이 ①에서 ②로 가는 유선이다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>차체 아래의 압력.</b> 차체는 떠서 가만히 있으므로 연직 방향 힘이 균형을 이룬다. 위에서 누르는 것은 무게 $W$이고, 아래에서 떠받치는 것은 차체 아래 공기의 게이지 압력 $p_1 - p_a$가 바닥 면적 $\pi D^2/4$에 주는 힘이다(§33).
+$$(p_1 - p_a)\frac{\pi D^2}{4} = W$$
+$$p_1 - p_a = \frac{W}{\pi D^2/4} = \frac{50\,000}{\pi(6)^2/4} = \frac{50\,000}{28.274} = 1768.4\ \text{Pa}$$</li>
+<li><b>유선과 가정.</b> 차체 아래의 거의 멈춘 공기(점 ①)에서 틈 출구(점 ②)까지 유선을 잡는다. 탱크의 물이 노즐로 빠지는 §41 예제 3.13과 같은 구조다. 베르누이를 쓸 가정을 확인한다(§38). 정상이고, 이 구간에는 팬이 없어 축일이 없고, 열 전달도 없으며, 마찰은 무시한다. 공기를 비압축으로 보아도 되는지는 6단계에서 속도로 확인한다.</li>
+<li><b>베르누이 방정식.</b> 높이 차는 없다. $V_1 \approx 0$이고 $p_2 = p_a$다.
+$$\frac{p_1}{\rho} + 0 = \frac{p_a}{\rho} + \frac12V^2$$
+$V$에 대해 푼다.
+$$V = \sqrt{\frac{2(p_1 - p_a)}{\rho}}$$</li>
+<li><b>숫자를 넣는다.</b> $\rho$ = 1.2255 kg/m³(표 A.6)이다.
+$$V = \sqrt{\frac{2 \times 1768.4}{1.2255}} = \sqrt{2886.0} = 53.72\ \text{m/s}$$</li>
+<li><b>(a) 유량.</b> 틈은 둘레 $\pi D$, 높이 $h$인 띠 모양이다. 넓이는 $\pi D h$이고, 이 넓이를 속도 $V$로 지난다(§28).
+$$A_{\text{틈}} = \pi D h = \pi \times 6 \times 0.03 = 0.5655\ \text{m}^2$$
+$$Q = V A_{\text{틈}} = 53.72 \times 0.5655 = 30.38\ \text{m}^3/\text{s}$$</li>
+<li><b>비압축 가정 확인.</b> 마하수는 $Ma = V/a = 53.72/340.3 = 0.16$이다($a$는 음속, 해면 표준 공기에서 340.3 m/s). 0.3보다 작으므로 비압축성으로 본 것이 맞다(§20).</li>
+<li><b>(b) 검사체적과 에너지 식.</b> 팬의 동력은 정상 유동 에너지 식을 헤드 꼴로 써서 구한다(§47). 이번에는 팬을 감싸도록 검사체적을 잡는다. 입구는 팬 입구 바깥의 대기로, 공기가 멈춰 있고 압력은 $p_a$다. 출구는 차체 아래 점 ①로, 속도 $V_1 \approx 0$이고 압력은 $p_1$이다. 정상 유동이고 입구와 출구가 하나씩이므로 질량 유량은 같다. §49 예제 3.23처럼 압력 헤드 꼴로 쓴다(입구 값에는 첨자 in을 붙인다).
+$$\frac{p_{in}}{\rho g} + \frac{\alpha_{in}V_{in}^2}{2g} + z_{in} = \frac{p_1}{\rho g} + \frac{\alpha_1V_1^2}{2g} + z_1 + h_t + h_f$$
+지울 항과 그 근거는 다음과 같다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>항</th><th>처리</th><th>근거</th></tr></thead>
+<tbody><tr><td>$p_{in}/\rho g$</td><td>$p_a/\rho g$</td><td>팬 입구 바깥은 대기다</td></tr>
+<tr><td>속도 헤드 $\alpha V^2/2g$</td><td>양쪽 0</td><td>입구의 대기와 차체 아래(①) 모두 공기가 거의 멈춰 있다</td></tr>
+<tr><td>높이 $z_{in}$, $z_1$</td><td>높이 차 무시</td><td>공기는 가벼워 높이 1 m의 차가 $\rho g \times 1$ ≈ 12 Pa로, 1768 Pa의 1%가 안 된다 [보충]</td></tr>
+<tr><td>열 전달</td><td>0</td><td>회전 기계는 가열하지 않는다(§47)</td></tr>
+<tr><td>손실 $h_f$</td><td>0</td><td>손실을 무시하고 필요한 최소 동력을 구한다</td></tr></tbody></table></div>
+남는 식은 다음과 같다.
+$$\frac{p_a}{\rho g} = \frac{p_1}{\rho g} + h_t \qquad\Longrightarrow\qquad h_t = -\frac{p_1 - p_a}{\rho g}$$
+$h_t$는 유체에서 뽑아낸 헤드라서, 유체에 일을 넣는 팬에서는 음수로 나온다. 팬이 공기에 넣어 준 헤드를 $h_p = -h_t$로 쓴다. [보충]
+$$h_p = \frac{p_1 - p_a}{\rho g} = \frac{1768.4}{1.2255 \times 9.81} = 147.1\ \text{m}$$
+헤드가 크게 나오는 것은 공기가 가벼워 같은 압력 차가 높은 공기 기둥에 해당하기 때문이다.</li>
+<li><b>(b) 팬 동력.</b> §47에서 한 순서대로, 헤드에 $g$를 곱하고 질량 유량 $\rho Q$를 곱한다(식 47.2). 팬을 지나는 유량은 틈으로 나가는 유량과 같다(§28).
+$$P = \rho g Q h_p = (p_1 - p_a)\,Q$$
+$$P = 1768.4 \times 30.38 = 53\,720\ \text{W} \approx 53.7\ \text{kW}$$</li>
+</ol>
+<p class="ans"><b>답</b> (a) $Q \approx 30.4$ m³/s   (b) $P \approx 53.7$ kW (손실이 없을 때의 최소 동력)</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>압력의 크기.</b> 차체 아래의 게이지 압력은 약 1.77 kPa로 대기압(약 101 kPa)의 2% 정도다. 넓은 바닥에 조금만 압력을 더해도 50 kN을 떠받친다.</p>
+<p><b>단위.</b> $\sqrt{\text{Pa}/(\text{kg/m}^3)} = \sqrt{(\text{kg}/(\text{m·s}^2))/(\text{kg/m}^3)} = \sqrt{\text{m}^2/\text{s}^2}$ = m/s다. 동력 $\rho g Q h_p$는 (kg/m³)(m/s²)(m³/s)(m) = kg·m²/s³ = N·m/s = W다(§49와 같은 점검).</p>
+<p><b>다른 계산법.</b> 동력을 1초에 나가는 운동에너지 $\frac12\rho QV^2$로 계산해도 $\frac12(1.2255)(30.38)(53.72)^2 = 53.7$ kW로 같다. 손실이 없으면 팬이 준 압력이 모두 운동에너지로 바뀌기 때문이다. [보충]</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>틈의 넓이를 원 넓이로 쓴다.</b> 공기가 나가는 곳은 바닥 원 전체가 아니라 둘레의 좁은 띠다. 넓이는 $\pi D^2/4$가 아니라 $\pi D h$다. 압력이 작용하는 면적($\pi D^2/4$)과 공기가 나가는 면적($\pi Dh$)을 구분한다.</p>
+<p><b>점 ①의 속도.</b> 차체 아래는 넓어서 공기가 거의 멈춰 있다. 탱크 수면처럼 $V_1 \approx 0$으로 둔다.</p></div>
+</div>

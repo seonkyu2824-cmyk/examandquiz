@@ -1,0 +1,82 @@
+<!-- P1.45 · White P1.45 · 점성 — 기름막 위 경사면 블록 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>무게 $W$인 블록이 얇은 기름막으로 윤활된 경사면을 미끄러져 내려간다(그림 P1.45). 기름막이 블록에 닿는 면적은 $A$, 막의 두께는 $h$다. 막 속의 속도 분포가 직선이라고 가정하고, 블록의 종단 속도 $V$(가속도가 0일 때의 속도)를 나타내는 식을 유도하라. 또 블록의 질량이 6 kg, $A$ = 35 cm², $\theta$ = 15°, 막이 20 °C의 SAE 30 오일이고 두께가 1 mm일 때 종단 속도를 구하라.</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>20 °C SAE 30 오일의 점성계수 $\mu$ = 0.29 kg/(m·s) (White 표 1.4). 중력가속도 $g$ = 9.81 m/s².</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>질량 $m$ = 6 kg, 접촉 면적 $A$ = 35 cm², 경사각 $\theta$ = 15°, 막 두께 $h$ = 1 mm, 기름은 20 °C의 SAE 30 오일</td></tr>
+<tr><td>구할 것</td><td>종단 속도 $V$의 식, 그리고 그 값</td></tr>
+<tr><td>쓰는 식</td><td>뉴턴의 점성 법칙 $\tau = \mu\,du/dy$, 힘의 균형</td></tr>
+<tr><td>찾아야 하는 값</td><td>기름의 점성계수 $\mu$. 문제에 숫자가 없으므로 교재(White) 표 1.4에서 읽는다. 20 °C SAE 30 오일은 $\mu$ = 0.29 kg/(m·s)다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<text x="20" y="22" font-weight="700" fill="#1f2430">(가) 블록이 받는 힘 (경사면 방향)</text>
+<line x1="30" y1="226" x2="440" y2="226" stroke="#8a93a3"/>
+<path d="M112,226 A44,44 0 0 0 110.5,214.6" fill="none" stroke="#1f2430"/>
+<text x="118" y="222" fill="#1f2430">θ</text>
+<g transform="translate(240,180) rotate(-15)">
+<line x1="-178" y1="0" x2="200" y2="0" stroke="#1f2430" stroke-width="2"/>
+<rect x="-70" y="-9" width="140" height="9" fill="#f3d67a" stroke="#b58a1a"/>
+<rect x="-70" y="-69" width="140" height="60" fill="#d9dee7" stroke="#1f2430"/>
+<text x="0" y="-48" text-anchor="middle" fill="#1f2430">블록</text>
+<line x1="34" y1="-28" x2="-34" y2="-28" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="0" y="-14" text-anchor="middle" fill="#2563a8" font-size="12">W sinθ</text>
+<line x1="78" y1="-4" x2="140" y2="-4" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="84" y="-14" fill="#c0392b" font-size="12">τA (기름이 붙잡는 힘)</text>
+<line x1="-84" y1="-40" x2="-146" y2="-40" stroke="#1f2430" stroke-width="2" marker-end="url(#mk-k)"/>
+<text x="-138" y="-50" fill="#1f2430" font-size="12">속도 V</text>
+<text x="-60" y="22" fill="#b58a1a" font-size="12">기름막 (두께 h)</text>
+</g>
+
+<line x1="470" y1="14" x2="470" y2="244" stroke="#d9dee7"/>
+
+<text x="488" y="22" font-weight="700" fill="#1f2430">(나) 기름막 안의 속도</text>
+<rect x="500" y="62" width="190" height="26" fill="#d9dee7" stroke="#1f2430"/>
+<text x="508" y="80" fill="#1f2430" font-size="12">블록 밑면: 속도 V</text>
+<rect x="500" y="88" width="190" height="90" fill="#fbf1cf" stroke="none"/>
+<line x1="500" y1="178" x2="690" y2="178" stroke="#1f2430" stroke-width="2"/>
+<text x="508" y="196" fill="#1f2430" font-size="12">경사면: 속도 0</text>
+<line x1="540" y1="96" x2="640" y2="96" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="540" y1="116" x2="616" y2="116" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="540" y1="136" x2="592" y2="136" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="540" y1="156" x2="568" y2="156" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="540" y1="88" x2="540" y2="178" stroke="#1f2430"/>
+<line x1="540" y1="178" x2="650" y2="88" stroke="#2563a8" stroke-dasharray="4 3"/>
+<line x1="672" y1="90" x2="672" y2="176" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="678" y="138" fill="#1f2430">h</text>
+<text x="488" y="226" fill="#5b6472" font-size="12">속도가 0에서 V까지 직선으로 변한다</text>
+</svg>
+<figcaption>(가) 경사면 방향으로는 무게의 성분 W sinθ가 끌어내리고 기름의 전단력 τA가 붙잡는다. (나) 기름막 속의 속도 기울기는 V/h다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>기름막 양쪽 면의 속도.</b> 고체에 닿은 유체는 그 고체와 같은 속도로 움직인다(no-slip 조건). 경사면은 멈춰 있으므로 경사면에 닿은 기름은 속도가 0이다. 블록 밑면에 닿은 기름은 블록과 같은 속도 $V$로 움직인다.</li>
+<li><b>속도 기울기.</b> 문제에서 속도 분포가 직선이라고 했다. 두께 $h$ 사이에서 속도가 0에서 $V$까지 변하므로 기울기는 어디서나 같다. 막 안의 유체 속도를 $u$, 경사면에서 막 두께 방향으로 잰 거리를 $y$라 하면 기울기는 $du/dy$다.
+$$\frac{du}{dy} = \frac{V - 0}{h} = \frac{V}{h}$$</li>
+<li><b>전단 응력과 전단력.</b> 뉴턴의 점성 법칙에 기울기를 넣는다. 전단 응력은 단위 면적당 힘이므로 면적 $A$를 곱하면 힘이 된다. 이 힘은 블록의 운동을 막는 방향, 곧 경사면 위쪽을 향한다.
+$$\tau = \mu \frac{du}{dy} = \frac{\mu V}{h}, \qquad F_{\text{기름}} = \tau A = \frac{\mu V A}{h}$$</li>
+<li><b>힘의 균형.</b> 종단 속도는 더 빨라지지 않는 속도다. 가속도가 0이므로 경사면 방향의 힘이 서로 같다. 끌어내리는 힘은 무게의 경사면 방향 성분 $W\sin\theta$다.
+$$W \sin\theta = \frac{\mu V A}{h}$$</li>
+<li><b>$V$에 대해 푼다.</b> 양변에 $h$를 곱하고 $\mu A$로 나눈다.
+$$V = \frac{W h \sin\theta}{\mu A}$$</li>
+<li><b>단위를 맞춘다.</b> SI 기본 단위로 바꾼다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>양</th><th>주어진 값</th><th>바꾼 값</th></tr></thead>
+<tbody><tr><td>무게 $W$</td><td>$mg$ = 6 kg × 9.81 m/s²</td><td>58.86 N</td></tr>
+<tr><td>면적 $A$</td><td>35 cm²</td><td>0.0035 m²</td></tr>
+<tr><td>두께 $h$</td><td>1 mm</td><td>0.001 m</td></tr>
+<tr><td>$\sin 15^\circ$</td><td></td><td>0.2588</td></tr></tbody></table></div></li>
+<li><b>숫자를 넣는다.</b>
+$$V = \frac{58.86 \times 0.001 \times 0.2588}{0.29 \times 0.0035} = \frac{0.01523}{0.001015} = 15.0\ \text{m/s}$$</li>
+</ol>
+<p class="ans"><b>답</b> $V = \dfrac{W h \sin\theta}{\mu A}$, 약 15 m/s</p>
+<div class="box note"><span class="bl">점검</span>
+<p><b>단위.</b> 분자는 N·m, 분모는 (kg/(m·s))(m²) = kg·m/s다. N = kg·m/s²이므로 N·m ÷ (kg·m/s) = m/s가 된다.</p>
+<p><b>경향.</b> 기름이 끈적할수록($\mu$가 클수록), 닿는 면이 넓을수록 느려진다. 막이 두꺼울수록, 경사가 급할수록 빨라진다. 식과 맞다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>$\mu$를 어디서 찾나.</b> 문제는 “20 °C의 SAE 30 오일”이라고만 한다. 이런 문제는 교재 뒤의 물성표에서 값을 찾아 쓰라는 뜻이다.</p>
+<p><b>cm²를 m²로.</b> 1 cm² = 10⁻⁴ m²다. 35 cm² = 0.0035 m². 100으로 한 번만 나누면 틀린다.</p>
+<p><b>질량과 무게.</b> 6 kg은 질량이다. 식에 들어가는 $W$는 무게(힘)이므로 9.81을 곱한다.</p></div>
+</div>

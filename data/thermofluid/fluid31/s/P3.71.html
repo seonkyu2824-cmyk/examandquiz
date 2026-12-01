@@ -1,0 +1,80 @@
+<!-- P3.71 · White P3.71 · 선운동량 — 역추진 편향판 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>문제 P3.50의 제트 엔진 출구에 그림 P3.71처럼 편향판(deflector)을 펼쳤다고 하자. 이때 시험대의 반력 $R_x$는 얼마가 되는가? 이 반력은 비행기가 착륙할 때 제동력으로 쓰기에 충분한가?</p>
+<p>(P3.50의 조건) 시험대 위의 제트 엔진이 단면 1에서 20 °C, 1 atm의 공기를 받아들인다. $A_1$ = 0.5 m², $V_1$ = 250 m/s다. 연료와 공기의 질량비는 1 : 30이다. 공기는 단면 2에서 대기압으로, 더 높은 온도로 나가며, $V_2$ = 900 m/s, $A_2$ = 0.4 m²다.</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>입구 공기(20 °C, 1 atm)의 밀도 $\rho_1$ = 1.205 kg/m³ ($p$ = 101,350 Pa, 공기의 기체상수 $R$ = 287 m²/(s²·K)로 $\rho = p/(RT)$). 편향판에서 꺾인 뒤의 속력은 문제에 없다. 마찰이 없다고 보고 꺾인 뒤에도 900 m/s로 둔다.</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>P3.50의 엔진: 입구 공기 20 °C, 1 atm, $A_1$ = 0.5 m², $V_1$ = 250 m/s. 연료 : 공기 = 1 : 30(질량). 출구 $V_2$ = 900 m/s, 대기압. 편향판이 배기를 위아래로 갈라 앞쪽으로 되돌린다.</td></tr>
+<tr><td>구할 것</td><td>편향판을 펼쳤을 때 시험대 반력 $R_x$, 그리고 제동력으로 충분한지</td></tr>
+<tr><td>쓰는 식</td><td>완전기체 식 $p = \rho RT$(§11), 질량 보존(§28), $x$ 방향 운동량 식(§31), 꺾이는 분류의 성분 나누기(§34 예제 3.8)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>편향판에서 나가는 두 분류는 연직선과 45°를 이루며 앞쪽(엔진 입구 쪽)으로 비스듬히 나간다. 그래서 흐름 축과도 45°를 이룬다. 위아래 대칭이다. 꺾인 뒤의 속력은 그림과 문제에 없다.</td></tr>
+<tr><td>찾아야 하는 값</td><td>입구 공기의 밀도. 1 atm = 101,350 Pa(교재 표 A.6의 해면 값), 공기의 기체상수 $R$ = 287 m²/(s²·K)(표 A.4), $T$ = 293.15 K로 $\rho_1 = p/(RT)$ = 1.205 kg/m³. 표 A.2의 20 °C 값 1.20 kg/m³와 맞는다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<rect x="150" y="40" width="420" height="200" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="156" y="58" fill="#c0392b" font-size="12">검사체적 (엔진 + 편향판)</text>
+<path d="M190,110 L420,100 L470,118 L470,162 L420,180 L190,170 z" fill="#d9dee7" stroke="#1f2430"/>
+<text x="280" y="145" fill="#1f2430" font-size="12">엔진</text>
+<path d="M500,60 L540,100 L540,180 L500,220" fill="none" stroke="#8a93a3" stroke-width="8"/>
+<text x="548" y="134" fill="#5b6472" font-size="12">편향판</text>
+<line x1="60" y1="140" x2="186" y2="140" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="40" y="128" fill="#2563a8">① V<tspan dy="4" font-size="10">1</tspan><tspan dy="-4"> = 250 m/s</tspan></text>
+<text x="40" y="166" fill="#2563a8" font-size="12">공기 ṁ<tspan dy="4" font-size="9">1</tspan></text>
+<line x1="474" y1="140" x2="520" y2="140" stroke="#2563a8" stroke-width="2" stroke-dasharray="4 3"/>
+<line x1="500" y1="78" x2="440" y2="18" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<line x1="500" y1="202" x2="440" y2="262" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="334" y="24" fill="#2563a8">② 900 m/s, ṁ<tspan dy="4" font-size="9">2</tspan><tspan dy="-4">/2</tspan></text>
+<text x="334" y="276" fill="#2563a8">② 900 m/s, ṁ<tspan dy="4" font-size="9">2</tspan><tspan dy="-4">/2</tspan></text>
+<line x1="500" y1="78" x2="500" y2="18" stroke="#8a93a3" stroke-dasharray="3 3"/>
+<path d="M500,48 A30,30 0 0 0 478.8,56.8" fill="none" stroke="#1f2430"/>
+<text x="476" y="44" fill="#1f2430" font-size="12">45°</text>
+<line x1="260" y1="208" x2="320" y2="208" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="170" y="230" fill="#c0392b" font-size="12">R<tspan dy="4" font-size="9">x</tspan><tspan dy="-4"> (+x로 가정, 결과가 음수라 실제는 −x)</tspan></text>
+<line x1="590" y1="270" x2="630" y2="270" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="634" y="274" fill="#1f2430" font-size="12">x</text>
+</svg>
+<figcaption>편향판을 펼친 엔진. 공기는 왼쪽에서 들어오고, 배기는 편향판에 부딪혀 위아래로 갈라진 뒤 흐름 축과 45°를 이루며 앞쪽으로 되돌아 나간다. 그림의 Rₓ 화살표는 가정한 방향(+x)이다. 풀이 결과가 음수이므로 실제로 시험대가 엔진에 주는 힘은 반대(−x, 앞쪽)다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적과 좌표.</b> 엔진과 편향판을 함께 감싼다(그림의 빨간 점선). 입구는 단면 1, 출구는 편향판에서 꺾여 나가는 위아래 두 분류다. 연료도 들어오지만 엔진에 실려 있어 $x$ 방향 운동량을 가지고 들어오지 않는다. 흐름 방향(오른쪽, 엔진 뒤쪽)을 $+x$로 잡는다. 시험대가 엔진에 주는 힘 $R_x$는 $+x$로 두고 부호로 방향을 읽는다.</li>
+<li><b>입구 공기의 밀도.</b> 공기를 완전기체로 본다(§11).
+$$\rho_1 = \frac{p}{RT} = \frac{101\,350}{287 \times 293.15} = 1.205\ \text{kg/m}^3$$</li>
+<li><b>질량 보존.</b> 정상 유동이다(§28). 들어오는 것은 공기와 연료, 나가는 것은 배기다.
+$$\dot m_1 = \rho_1A_1V_1 = 1.205 \times 0.5 \times 250 = 150.6\ \text{kg/s}$$
+연료는 공기의 1/30이다.
+$$\dot m_f = \frac{150.6}{30} = 5.02\ \text{kg/s}$$
+$$\dot m_2 = \dot m_1 + \dot m_f = 155.6\ \text{kg/s}$$
+위아래 대칭이므로 각 분류로 $\dot m_2/2$씩 나간다.</li>
+<li><b>꺾인 뒤의 속력.</b> 문제가 주지 않았다. §34 예제 3.8과 같이, 편향판의 마찰이 없고 분류의 단면적과 밀도가 꺾이는 동안 변하지 않는다고 가정하면 질량 보존에서 속력도 변하지 않는다. 그래서 꺾인 뒤에도 900 m/s로 둔다.</li>
+<li><b>각 흐름의 $x$ 성분.</b> 나가는 분류는 흐름 축과 45°를 이루며 앞쪽($-x$)으로 간다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>$x$ 성분 $u$</th></tr></thead>
+<tbody><tr><td>입구 공기</td><td>$\dot m_1$ = 150.6 kg/s</td><td>$+V_1$ = +250 m/s</td></tr>
+<tr><td>위 분류</td><td>$\dot m_2/2$</td><td>$-V_2\cos45^\circ$ = −636.4 m/s</td></tr>
+<tr><td>아래 분류</td><td>$\dot m_2/2$</td><td>$-V_2\cos45^\circ$ = −636.4 m/s</td></tr></tbody></table></div>
+$y$ 성분은 위아래가 크기는 같고 방향이 반대라 지워진다.</li>
+<li><b>$x$ 방향 힘.</b> 입구와 출구가 모두 대기압이라 압력 힘은 상쇄된다(§33). 남는 바깥 힘은 $R_x$뿐이다.</li>
+<li><b>$x$ 방향 운동량 식.</b>
+$$R_x = \sum(\dot m\,u)_{out} - \sum(\dot m\,u)_{in}$$
+$$R_x = 2 \times \frac{\dot m_2}{2}\left(-V_2\cos45^\circ\right) - \dot m_1V_1$$
+숫자를 넣는다.
+$$R_x = 155.6 \times (-636.4) - 150.6 \times 250$$
+$$R_x = -99\,050 - 37\,660 = -136\,700\ \text{N} \approx -137\ \text{kN}$$</li>
+<li><b>편향판이 없을 때와 비교.</b> P3.50처럼 배기가 그대로 $+V_2$로 나가면
+$$R_x = 155.6 \times 900 - 150.6 \times 250 = 140\,080 - 37\,660 \approx +102\ \text{kN}$$
+이다. 이때 시험대는 엔진을 $+x$(뒤쪽)로 102 kN 밀어 붙잡는다. 곧 엔진은 앞쪽으로 102 kN의 추력을 낸다.</li>
+<li><b>답을 읽는다.</b> 편향판을 펼치면 $R_x$가 음수가 된다. 시험대가 엔진을 앞쪽($-x$)으로 137 kN 당겨야 붙잡을 수 있다는 뜻이다. 반작용으로 흐름은 엔진을 뒤쪽($+x$)으로 137 kN 민다. 비행기로 보면 진행 방향과 반대로 137 kN의 힘, 곧 제동력이다.</li>
+</ol>
+<p class="ans"><b>답</b> $R_x \approx -137$ kN. 시험대는 엔진을 앞쪽으로 137 kN 당겨야 한다(편향판이 없을 때 +102 kN과 방향이 반대). 엔진은 진행 반대 방향으로 약 137 kN을 받으므로, 원래 추력보다 큰 이 힘은 착륙할 때 제동력으로 충분하다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>크기.</b> 되돌아 나가는 분류의 $x$ 운동량(약 99 kN)과 들어오는 공기의 운동량(약 38 kN)이 같은 쪽으로 더해진다. 그래서 원래 추력 102 kN보다 커진다. 말이 된다.</p>
+<p><b>각도의 극한.</b> 편향판이 배기를 수직으로만 꺾으면($\cos 90^\circ = 0$) $R_x = -\dot m_1V_1 \approx -38$ kN이다. 앞쪽으로 완전히 되돌리면($\cos 0^\circ = 1$) $-178$ kN이다. 45°의 −137 kN은 그 사이에 있다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>꺾인 분류의 부호.</b> 편향판을 지난 배기는 앞쪽으로 돌아 나가므로 $x$ 성분이 음수다. P3.50의 $+V_2$를 그대로 쓰면 편향판이 없을 때의 답이 나온다.</p>
+<p><b>질량 유량에 연료를 빠뜨린다.</b> 나가는 배기는 공기와 연료를 합한 155.6 kg/s다. 들어오는 공기만 150.6 kg/s다.</p>
+<p><b>꺾인 뒤의 속력은 가정이다.</b> 문제가 주지 않았으므로 900 m/s 그대로라는 가정을 답에 밝힌다.</p></div>
+</div>

@@ -1,0 +1,95 @@
+<!-- P3.96 · White P3.96 · 선운동량 — U자관 액주 진동 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>문제 P3.90을 확장한다. 마찰이 없는 U자관 속 액체 기둥을 그림 P3.96처럼 거리 $Z$만큼 위로 밀어 올렸다가 놓는다. 짧은 수평 부분은 무시하고, 왼쪽 다리와 오른쪽 다리에 대한 검사체적 해석을 합쳐서 액체 기둥의 속도 $V(t)$에 대한 미분방정식 하나를 유도하라.</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>중력가속도는 $g$로 둔다.</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>마찰 없는 U자관, 단면적 $A$는 일정(그림에서 굵기가 같다). 액체 기둥의 전체 길이 $L = h_1 + h_2 + h_3$, 수평 부분 $h_2 \approx 0$. 왼쪽 액면이 평형 위치보다 $Z$만큼 높고 오른쪽 액면은 $Z$만큼 낮다. 액체의 밀도 $\rho$(비압축성). 두 액면은 대기압 $p_a$.</td></tr>
+<tr><td>구할 것</td><td>액체 기둥의 속도 $V(t)$에 대한 미분방정식</td></tr>
+<tr><td>쓰는 식</td><td>질량 보존(§28), 검사체적의 운동량 식 $\sum F_z = \frac{d}{dt}(m w)_{CV} + \sum(\dot m\,w)_{out} - \sum(\dot m\,w)_{in}$($w$는 속도의 $z$ 성분. §31, 식 31.2의 $z$ 성분), 게이지 압력 힘 $(p - p_a)A$(§33)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>그림의 속도 화살표 $V(t)$는 왼쪽 다리에서 아래, 오른쪽 다리에서 위를 향한다. 그래서 $V(t)$는 “왼쪽 액체가 내려가는 빠르기”로 정한다. 왼쪽 액주 높이 $h_1$, 오른쪽 $h_3$.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<path d="M150,40 L150,240 Q150,270 180,270 L250,270 Q280,270 280,240 L280,40" fill="none" stroke="#1f2430" stroke-width="2"/>
+<path d="M180,40 L180,236 Q180,240 184,240 L246,240 Q250,240 250,236 L250,40" fill="none" stroke="#1f2430" stroke-width="2"/>
+<path d="M151,80 L179,80 L179,238 Q179,241 184,241 L246,241 Q251,241 251,238 L251,140 L279,140 L279,240 Q279,269 250,269 L180,269 Q151,269 151,240 z" fill="#cfe0f3"/>
+<line x1="120" y1="110" x2="320" y2="110" stroke="#8a93a3" stroke-dasharray="4 3"/>
+<text x="326" y="114" fill="#5b6472" font-size="12">평형 위치</text>
+<line x1="136" y1="82" x2="136" y2="108" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="122" y="100" fill="#1f2430" font-size="12">Z</text>
+<line x1="294" y1="112" x2="294" y2="138" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="300" y="130" fill="#1f2430" font-size="12">Z</text>
+<rect x="144" y="64" width="42" height="186" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<rect x="244" y="64" width="42" height="186" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="60" y="60" fill="#c0392b" font-size="12">검사체적 ①</text>
+<text x="292" y="60" fill="#c0392b" font-size="12">검사체적 ②</text>
+<line x1="165" y1="140" x2="165" y2="200" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="112" y="176" fill="#2563a8">V(t)</text>
+<line x1="265" y1="220" x2="265" y2="160" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="292" y="196" fill="#2563a8">V(t)</text>
+<text x="140" y="292" fill="#1f2430" font-size="12">바닥 단면 압력 p<tspan dy="4" font-size="9">b</tspan><tspan dy="-4"> (양쪽 같음)</tspan></text>
+<line x1="40" y1="250" x2="40" y2="210" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="46" y="214" fill="#1f2430" font-size="12">z (위)</text>
+
+<line x1="400" y1="14" x2="400" y2="292" stroke="#d9dee7"/>
+
+<text x="420" y="34" font-weight="700" fill="#1f2430">왼쪽 다리 ①의 힘 (위가 +)</text>
+<rect x="500" y="60" width="44" height="150" fill="#cfe0f3" stroke="#1f2430"/>
+<text x="552" y="140" fill="#1f2430" font-size="12">높이 h<tspan dy="4" font-size="9">1</tspan></text>
+<line x1="522" y1="256" x2="522" y2="214" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="436" y="270" fill="#c0392b" font-size="12">(p<tspan dy="4" font-size="9">b</tspan><tspan dy="-4"> − p</tspan><tspan dy="4" font-size="9">a</tspan><tspan dy="-4">)A (바닥에서 위로)</tspan></text>
+<line x1="522" y1="120" x2="522" y2="176" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="552" y="174" fill="#c0392b" font-size="12">무게 ρgAh<tspan dy="4" font-size="9">1</tspan></text>
+<text x="552" y="66" fill="#5b6472" font-size="12">액면: 대기압 (게이지 0)</text>
+<line x1="590" y1="210" x2="590" y2="246" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<text x="600" y="236" fill="#2563a8" font-size="12">바닥으로 나감</text>
+</svg>
+<figcaption>왼쪽 다리와 오른쪽 다리를 따로 검사체적으로 잡는다(빨간 점선). 바닥 단면의 압력 $p_b$는 두 다리가 같다. 오른쪽 그림은 왼쪽 다리의 액체가 받는 연직 힘이다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>기호와 기하.</b> 위쪽을 $+z$로 잡는다. $V(t)$는 왼쪽 액체가 내려가는 빠르기다(그림의 화살표). 관 굵기가 일정하고 액체가 비압축성이므로(§28) 왼쪽이 $V(t)$로 내려가는 동안 오른쪽은 같은 $V(t)$로 올라간다. 평형일 때 두 액주는 각각 $L/2$이고, 지금은 왼쪽이 $Z$ 높고 오른쪽이 $Z$ 낮다. $V(t)$의 시간 변화율은 $dV/dt$로 쓴다.
+$$h_1 = \frac{L}{2} + Z, \qquad h_3 = \frac{L}{2} - Z, \qquad h_1 + h_3 = L, \qquad h_1 - h_3 = 2Z$$
+왼쪽 액면이 $V(t)$로 내려가므로 $Z$와 $h_1$은 줄고 $h_3$는 는다.
+$$\frac{dZ}{dt} = -V(t), \qquad \frac{dh_1}{dt} = -V(t), \qquad \frac{dh_3}{dt} = +V(t)$$</li>
+<li><b>검사체적.</b> 그림처럼 왼쪽 다리 전체(①)와 오른쪽 다리 전체(②)를 각각 고정된 검사체적으로 잡는다. 아래 끝은 다리 바닥의 단면이고, 위 끝은 액면보다 위에 둔다. 액체는 바닥 단면으로만 드나든다. 수평 부분은 짧아서 무시하므로, 두 다리 바닥 단면의 압력은 같은 $p_b$다.</li>
+<li><b>검사체적 ①의 힘.</b> 바닥 단면에서 아래쪽 액체가 위로 민다. 액면은 대기압이므로 게이지 압력으로 쓰면 0이다(§33). 무게는 아래로 $\rho g A h_1$이다. 관 벽의 압력은 수평이라 $z$ 방향 힘이 없고, 마찰은 없다.
+$$\sum F_z = (p_b - p_a)A - \rho g A h_1$$</li>
+<li><b>검사체적 ①의 운동량 변화.</b> 식 (31.2)의 $z$ 성분을 쓴다. 이번에는 검사체적 안의 운동량이 시간에 따라 변하므로 첫 항이 남는다.
+$$\sum F_z = \frac{d}{dt}\left(m\,w\right)_{CV} + (\dot m\,w)_{out} - (\dot m\,w)_{in}$$
+안의 질량은 $\rho A h_1$이고 속도는 아래로 $V(t)$이므로 $w = -V(t)$다. 바닥으로 나가는 흐름은 $\dot m = \rho A V(t)$, $w = -V(t)$다. 들어오는 것은 없다.
+$$\frac{d}{dt}\left(m\,w\right)_{CV} = \frac{d}{dt}\left(-\rho A h_1 V(t)\right) = -\rho A\frac{dh_1}{dt}V(t) - \rho A h_1\frac{dV}{dt}$$
+1단계의 $dh_1/dt = -V(t)$를 넣는다.
+$$\frac{d}{dt}\left(m\,w\right)_{CV} = \rho A V(t)^2 - \rho A h_1\frac{dV}{dt}$$
+나가는 운동량을 더한다.
+$$(\dot m\,w)_{out} = \rho A V(t) \times (-V(t)) = -\rho A V(t)^2$$
+두 $\rho AV(t)^2$이 지워진다.
+$$\text{우변} = -\rho A h_1\frac{dV}{dt}$$</li>
+<li><b>검사체적 ①의 식.</b> 3~4단계를 같게 놓는다.
+$$(p_b - p_a)A - \rho g A h_1 = -\rho A h_1\frac{dV}{dt} \qquad \text{(가)}$$</li>
+<li><b>검사체적 ②도 같은 방법으로.</b> 오른쪽 액체는 위로 $V(t)$로 움직이므로 $w = +V(t)$, 안의 질량은 $\rho A h_3$이다. 바닥 단면으로 $\dot m = \rho AV(t)$가 $w = +V(t)$로 들어온다. 힘은 ①과 같은 꼴이다.
+$$\frac{d}{dt}\left(\rho A h_3 V(t)\right) = \rho A\frac{dh_3}{dt}V(t) + \rho A h_3\frac{dV}{dt} = \rho A V(t)^2 + \rho A h_3\frac{dV}{dt}$$
+들어오는 운동량 $(\dot m\,w)_{in} = \rho A V(t) \times V(t) = \rho AV(t)^2$을 빼면 다시 $\rho AV(t)^2$이 지워진다.
+$$(p_b - p_a)A - \rho g A h_3 = \rho A h_3\frac{dV}{dt} \qquad \text{(나)}$$</li>
+<li><b>두 식을 합쳐 $p_b$를 없앤다.</b> 모르는 $p_b$는 두 식에 똑같이 들어 있다. (나)에서 (가)를 뺀다.
+$$-\rho g A h_3 + \rho g A h_1 = \rho A h_3\frac{dV}{dt} + \rho A h_1\frac{dV}{dt}$$
+$\rho A$로 나누고 묶는다.
+$$g\,(h_1 - h_3) = (h_1 + h_3)\frac{dV}{dt}$$
+1단계의 $h_1 - h_3 = 2Z$, $h_1 + h_3 = L$을 넣는다.
+$$\frac{dV}{dt} = \frac{2g}{L}Z$$</li>
+<li><b>$V(t)$만의 식으로.</b> 양변을 시간으로 한 번 더 미분하고, 1단계의 $dZ/dt = -V(t)$를 넣는다.
+$$\frac{d^2V}{dt^2} = \frac{2g}{L}\frac{dZ}{dt} = -\frac{2g}{L}V(t)$$
+$$\frac{d^2V}{dt^2} + \frac{2g}{L}V(t) = 0$$</li>
+</ol>
+<p class="ans"><b>답</b> $\dfrac{d^2V}{dt^2} + \dfrac{2g}{L}V(t) = 0$ (같은 내용으로 $\dfrac{dV}{dt} = \dfrac{2g}{L}Z$, $\dfrac{d^2Z}{dt^2} + \dfrac{2g}{L}Z = 0$). 마찰이 없으므로 액체 기둥은 각진동수 $\sqrt{2g/L}$로 끝없이 출렁인다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>방향.</b> 놓는 순간 $Z$ &gt; 0이면 $dV/dt$ &gt; 0이라 왼쪽 액체가 내려가기 시작한다. 높이 올라간 쪽이 내려오니 맞다.</p>
+<p><b>평형.</b> $Z = 0$이면 $dV/dt = 0$이다. 두 액면이 같은 높이면 액체를 미는 힘이 없다.</p>
+<p><b>단위.</b> $2g/L$은 (m/s²)/m = 1/s²이다. $d^2V/dt^2$와 $(2g/L)V(t)$가 모두 m/s³이다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>검사체적 안의 운동량 변화 항을 빠뜨린다.</b> 지금까지의 문제는 정상 유동이라 $\frac{d}{dt}(mV)_{CV} = 0$이었다. 이 문제는 액체가 가속하므로 이 항이 답을 만든다. 오히려 드나드는 운동량($\rho AV(t)^2$)은 서로 지워진다.</p>
+<p><b>$V(t)$의 방향을 그림과 다르게 잡는다.</b> 그림의 $V(t)$는 왼쪽에서 아래를 향한다. 위를 향하게 잡으면 $dV/dt = -\frac{2g}{L}Z$로 부호가 바뀐다. 어느 쪽이든 $V(t)$에 대한 2계 식은 같다.</p>
+<p><b>$p_b$를 구하려 한다.</b> $p_b$는 모르지만 두 다리에서 같다. 두 식을 빼서 없애는 것이 이 문제의 요령이다.</p></div>
+</div>

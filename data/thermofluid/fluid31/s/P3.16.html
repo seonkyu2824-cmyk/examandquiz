@@ -1,0 +1,78 @@
+<!-- P3.16 · White P3.16 · 질량 보존 — 평판 위 유동의 윗면 유량 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>비압축성 유체가 그림 P3.16처럼 유체가 스며들지 못하는 평판 위를 지나간다. 입구에서는 속도 분포가 $u = U_0$로 고르고, 출구에서는 다음과 같은 3차 다항식 분포다.</p>
+$$u \approx U_0\left(\frac{3\eta - \eta^3}{2}\right), \qquad \eta = \frac{y}{\delta}$$
+<p>검사체적의 윗면을 지나는 체적 유량 $Q$를 계산하라.</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>비압축성 유체. 입구(왼쪽 면) 속도 $u = U_0$(고름). 출구(오른쪽 면) 속도 $u = U_0(3\eta - \eta^3)/2$, $\eta = y/\delta$. 검사체적의 높이 $\delta$. 평판의 폭 $b$(종이면에 수직)</td></tr>
+<tr><td>구할 것</td><td>검사체적 윗면($y = \delta$)을 지나는 체적 유량 $Q$와 그 방향</td></tr>
+<tr><td>쓰는 식</td><td>질량 보존(§28), 비압축성이면 $\sum Q_{out} = \sum Q_{in}$. 속도가 고르지 않은 단면의 유량 $Q = \int u\,dA$(§29)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>검사체적은 왼쪽 면, 오른쪽 면, 평판(바닥, $y = 0$), 윗면($y = \delta$)으로 둘러싸인다. 왼쪽 면과 오른쪽 면의 높이는 둘 다 $\delta$다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<rect x="120" y="60" width="350" height="140" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="300" y="120" fill="#c0392b" font-size="12">검사체적</text>
+<line x1="30" y1="74" x2="118" y2="74" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="30" y1="102" x2="118" y2="102" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="30" y1="130" x2="118" y2="130" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="30" y1="158" x2="118" y2="158" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="30" y1="186" x2="118" y2="186" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<text x="30" y="56" fill="#2563a8">입구: u = U<tspan dy="4" font-size="10">0</tspan><tspan dy="-4"> (고름)</tspan></text>
+<path d="M470.0,200.0 L479.6,190.0 L489.2,180.0 L498.5,170.0 L507.5,160.0 L516.2,150.0 L524.3,140.0 L531.9,130.0 L538.7,120.0 L544.8,110.0 L550.0,100.0 L554.2,90.0 L557.4,80.0 L559.3,70.0 L560.0,60.0" fill="none" stroke="#2563a8" stroke-dasharray="4 3"/>
+<line x1="470" y1="81" x2="555" y2="81" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="470" y1="102" x2="547" y2="102" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="470" y1="123" x2="535" y2="123" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="470" y1="144" x2="519" y2="144" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="470" y1="165" x2="501" y2="165" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<text x="566" y="132" fill="#2563a8" font-size="12">출구: 3차 분포</text>
+<text x="566" y="148" fill="#2563a8" font-size="12">벽에서 0, 위에서 U<tspan dy="4" font-size="9">0</tspan></text>
+<line x1="300" y1="58" x2="300" y2="18" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="310" y="34" fill="#2563a8">윗면으로 나가는 Q = ?</text>
+<text x="128" y="76" fill="#1f2430" font-size="12">y = δ</text>
+<rect x="100" y="200" width="520" height="12" fill="#8a93a3" stroke="#1f2430"/>
+<text x="250" y="230" fill="#1f2430" font-size="12">평판 (y = 0, 유체가 통과하지 못함), 폭 b</text>
+<line x1="30" y1="254" x2="70" y2="254" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="74" y="258" fill="#1f2430" font-size="12">x</text>
+<line x1="30" y1="254" x2="30" y2="222" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="36" y="226" fill="#1f2430" font-size="12">y</text>
+</svg>
+<figcaption>검사체적(빨간 점선)으로 왼쪽에서 고른 속도 U₀로 들어오고, 오른쪽으로는 평판 근처가 느린 3차 분포로 나간다. 남는 양이 윗면으로 나간다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적과 면.</b> 그림의 빨간 점선이 검사체적이다. 면은 넷이다. 왼쪽 면(입구), 오른쪽 면(출구), 바닥(평판), 윗면이다. 평판은 유체가 통과하지 못하므로 바닥으로는 흐름이 없다. 윗면으로 지나는 양 $Q$를 바깥으로 나가는 쪽을 양수로 두고 구한다.</li>
+<li><b>질량 보존.</b> 비압축성 유체가 검사체적을 꽉 채우고 있으므로 검사체적 안의 질량은 변할 수 없다. 그래서 $\rho$가 약분되어 체적 유량끼리 맞춘다(§28, 비압축성 유동).
+$$\sum Q_{out} = \sum Q_{in}$$
+나가는 곳은 오른쪽 면과 윗면, 들어오는 곳은 왼쪽 면이다.
+$$Q_{\text{오른쪽}} + Q = Q_{\text{왼쪽}}$$
+그러므로
+$$Q = Q_{\text{왼쪽}} - Q_{\text{오른쪽}}$$</li>
+<li><b>왼쪽 면의 유량.</b> 속도 $U_0$가 높이 $\delta$, 폭 $b$인 면 전체에 고르므로 (속도) × (넓이)다.
+$$Q_{\text{왼쪽}} = U_0\,(b\delta) = U_0 b\delta$$</li>
+<li><b>오른쪽 면의 유량을 적분으로.</b> 오른쪽 면은 속도가 높이에 따라 다르다. §29처럼 단면을 얇은 띠로 나눈다. 높이 $y$에서 두께 $dy$인 띠는 넓이가 $b\,dy$이고, 그 띠를 1초에 지나는 부피는 $u\,b\,dy$다. 바닥부터 꼭대기까지 더한다.
+$$Q_{\text{오른쪽}} = \int_0^\delta u\,b\,dy$$</li>
+<li><b>변수를 $\eta$로 바꾼다.</b> $\eta = y/\delta$이므로 $y = \delta\eta$, $dy = \delta\,d\eta$다. $y = 0$이면 $\eta = 0$, $y = \delta$이면 $\eta = 1$이다.
+$$Q_{\text{오른쪽}} = \int_0^1 U_0\frac{3\eta - \eta^3}{2}\,b\,\delta\,d\eta$$
+상수 $U_0 b\delta$를 적분 밖으로 꺼낸다.
+$$Q_{\text{오른쪽}} = U_0 b\delta \int_0^1 \frac{3\eta - \eta^3}{2}\,d\eta$$</li>
+<li><b>적분을 계산한다.</b> 항마다 적분한다. $\int_0^1 \eta\,d\eta = 1/2$, $\int_0^1 \eta^3\,d\eta = 1/4$이다.
+$$\int_0^1 \frac{3\eta - \eta^3}{2}\,d\eta = \frac12\left(3\times\frac12 - \frac14\right) = \frac12 \times \frac54 = \frac58$$
+그러므로
+$$Q_{\text{오른쪽}} = \frac58\,U_0 b\delta$$</li>
+<li><b>윗면의 유량.</b> 2단계의 식에 넣는다.
+$$Q = U_0 b\delta - \frac58\,U_0 b\delta = \frac38\,U_0 b\delta$$
+양수이므로 윗면을 지나 검사체적 바깥(위쪽)으로 나간다.</li>
+</ol>
+<p class="ans"><b>답</b> $Q = \dfrac38\,U_0 b\delta$, 윗면을 지나 바깥(위)으로 나간다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>출구 분포의 양 끝.</b> $\eta = 0$(벽)이면 $u = 0$이라 no-slip(§19)을 만족한다. $\eta = 1$(윗면)이면 $u = U_0(3 - 1)/2 = U_0$이라 바깥 흐름과 이어진다. 분포를 제대로 읽었다.</p>
+<p><b>크기.</b> 출구의 평균 속도는 $\frac58U_0$로 $U_0$보다 작다. 벽 근처가 느려졌으니 같은 높이 $\delta$로는 들어온 만큼 다 나갈 수 없다. 모자란 $\frac38$이 위로 밀려난다. 0과 1 사이의 비율이라 말이 된다.</p>
+<p><b>단위.</b> $U_0 b\delta$는 (m/s)(m)(m) = m³/s로 체적 유량이다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>$dy$를 $d\eta$로 바꿀 때 $\delta$를 빠뜨린다.</b> $dy = \delta\,d\eta$다. $\delta$가 빠지면 답의 차원이 m²/s가 되어 체적 유량이 아니다.</p>
+<p><b>폭 $b$.</b> 그림은 단면이라 폭이 안 보인다. 문제의 “width b into paper”가 넓이에 들어간다. 답에 $b$가 있어야 한다.</p>
+<p><b>윗면을 빠뜨린다.</b> 검사체적의 윗면은 벽이 아니라 유체 속에 그은 가상의 선이다. 그래서 유체가 지나갈 수 있다. 바닥(평판)만 막혀 있다.</p></div>
+</div>

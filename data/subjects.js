@@ -2,7 +2,11 @@
 // examDate는 확인된 것만 "YYYY-MM-DD"로 적는다. 확인 전이면 null.
 window.EXAM_SUBJECTS = [
   { id: "physchem", name: "공업물리화학입문", examDate: null, sets: [] },
-  { id: "thermofluid", name: "열유체역학개론", examDate: null, sets: [] },
+  { id: "thermofluid", name: "열유체역학개론", examDate: null, sets: [
+    { id: "fluid31", title: "유체 31문항 (기출 11 + 교재 지정 20)", group: "기말 대비",
+      count: 31, verified: true,
+      note: "White 유체역학 1장 7문항, 3장 24문항. 2023~2025 기말 기출 11문항 포함. 문제는 영어 원문이고, 한국어 번역은 풀이를 열면 보입니다. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." }
+  ] },
   { id: "materials", name: "재료첨단분석법", examDate: "2026-12-14", sets: [
     { id: "quiz-05", title: "5장 퀴즈 (주사 탐침 현미경)", group: "장별 퀴즈",
       count: 12, verified: true, note: "" },

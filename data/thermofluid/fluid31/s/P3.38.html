@@ -1,0 +1,84 @@
+<!-- P3.38 · White P3.38 · 질량 보존 — 눌리는 두 원판 사이 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 P3.38에서 비압축성 유체가 커다란 두 원판 사이에 있다. 위 원판이 고른 속도 $V_0$로 내려오면서 유체를 바깥으로 짜낸다. 반지름 방향으로 나가는 흐름을 1차원으로 가정하고, 그림의 검사체적을 써서 $V(r)$의 식을 유도하라.</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>비압축성 유체. 위 원판이 내려오는 속도 $V_0$(고름). 아래 원판은 고정. 두 원판 사이 간격 $h(t)$. 반지름 방향 흐름은 1차원(높이 방향으로 속도가 고름)</td></tr>
+<tr><td>구할 것</td><td>반지름 $r$인 곳에서 바깥으로 나가는 속도 $V(r)$의 식</td></tr>
+<tr><td>쓰는 식</td><td>질량 보존 $\dfrac{dm_{CV}}{dt} = \sum\dot m_{in} - \sum\dot m_{out}$(§28). 검사체적 안 질량이 변하는 경우는 §30 예제 3.5와 같은 방법</td></tr>
+<tr><td>그림에서 읽는 값</td><td>검사체적은 두 원판 사이에서 중심축으로부터 반지름 $r$까지의 원기둥이다. 위아래 면은 두 원판이고, 옆면(반지름 $r$)으로 유체가 나간다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<text x="20" y="22" font-weight="700" fill="#1f2430">(가) 옆에서 본 단면</text>
+<rect x="40" y="70" width="300" height="12" fill="#8a93a3" stroke="#1f2430"/>
+<rect x="40" y="190" width="300" height="12" fill="#8a93a3" stroke="#1f2430"/>
+<text x="230" y="222" fill="#1f2430" font-size="12">아래 원판 (고정)</text>
+<line x1="110" y1="44" x2="110" y2="66" stroke="#1f2430" stroke-width="2" marker-end="url(#mk-k)"/>
+<line x1="190" y1="44" x2="190" y2="66" stroke="#1f2430" stroke-width="2" marker-end="url(#mk-k)"/>
+<line x1="270" y1="44" x2="270" y2="66" stroke="#1f2430" stroke-width="2" marker-end="url(#mk-k)"/>
+<text x="200" y="36" fill="#1f2430">V<tspan dy="4" font-size="10">0</tspan><tspan dy="-4"> (위 원판이 내려옴)</tspan></text>
+<line x1="190" y1="60" x2="190" y2="240" stroke="#8a93a3" stroke-dasharray="3 3"/>
+<text x="176" y="254" fill="#5b6472" font-size="12">중심축</text>
+<rect x="120" y="82" width="140" height="108" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="126" y="100" fill="#c0392b" font-size="12">검사체적</text>
+<line x1="262" y1="136" x2="322" y2="136" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="268" y="128" fill="#2563a8">V(r)</text>
+<line x1="118" y1="136" x2="58" y2="136" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="64" y="128" fill="#2563a8">V(r)</text>
+<line x1="190" y1="166" x2="258" y2="166" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="216" y="160" fill="#1f2430">r</text>
+<line x1="350" y1="84" x2="350" y2="188" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="318" y="172" fill="#1f2430">h(t)</text>
+<line x1="30" y1="264" x2="70" y2="264" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="74" y="268" fill="#1f2430" font-size="12">r</text>
+<line x1="30" y1="264" x2="30" y2="234" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="36" y="238" fill="#1f2430" font-size="12">z</text>
+
+<line x1="380" y1="14" x2="380" y2="272" stroke="#d9dee7"/>
+
+<text x="400" y="22" font-weight="700" fill="#1f2430">(나) 검사체적의 모양</text>
+<ellipse cx="550" cy="90" rx="110" ry="28" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<ellipse cx="550" cy="190" rx="110" ry="28" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<line x1="440" y1="90" x2="440" y2="190" stroke="#c0392b" stroke-dasharray="6 4"/>
+<line x1="660" y1="90" x2="660" y2="190" stroke="#c0392b" stroke-dasharray="6 4"/>
+<line x1="550" y1="90" x2="660" y2="90" stroke="#1f2430"/>
+<text x="596" y="84" fill="#1f2430">r</text>
+<text x="420" y="248" fill="#1f2430" font-size="12">윗면·아랫면 넓이: πr²</text>
+<text x="420" y="266" fill="#1f2430" font-size="12">옆면 넓이: 2πr × h(t) (여기로 나간다)</text>
+<line x1="662" y1="140" x2="706" y2="140" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="664" y="130" fill="#2563a8" font-size="12">V(r)</text>
+</svg>
+<figcaption>(가) 위 원판이 V₀로 내려와 간격 h(t)가 줄어든다. 검사체적(빨간 점선)은 반지름 r까지의 원기둥이다. (나) 유체는 원기둥의 옆면으로만 나간다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적을 잡는다.</b> 그림처럼 중심축에서 반지름 $r$까지, 두 원판 사이의 원기둥을 검사체적으로 잡는다. 위아래 면은 원판이라 유체가 지나가지 못한다. 유체는 옆면으로만 나가고, 들어오는 곳은 없다.</li>
+<li><b>검사체적 안의 질량.</b> 원기둥의 부피는 (밑넓이 $\pi r^2$) × (높이 $h(t)$)다. 비압축성이라 밀도 $\rho$가 일정하다.
+$$m_{CV} = \rho\,\pi r^2 h(t)$$
+위 원판이 내려오므로 $h(t)$는 시간에 따라 줄어든다. 줄어드는 빠르기가 $V_0$다.
+$$\frac{dh}{dt} = -V_0$$</li>
+<li><b>질량 보존을 쓴다.</b> §30처럼 검사체적 안 질량이 시간에 따라 변하는 경우다(§28의 식).
+$$\frac{dm_{CV}}{dt} = \sum\dot m_{in} - \sum\dot m_{out}$$
+들어오는 것은 없다. 나가는 것은 옆면을 지나는 흐름이다. 옆면의 넓이는 (둘레 $2\pi r$) × (높이 $h(t)$)이고, 거기서 속도 $V(r)$가 고르므로 $\dot m_{out} = \rho\,(2\pi r\,h(t))\,V(r)$다.
+$$\frac{d}{dt}\left(\rho\pi r^2 h(t)\right) = 0 - \rho\,(2\pi r\,h(t))\,V(r)$$</li>
+<li><b>좌변을 미분한다.</b> 검사체적의 반지름 $r$은 우리가 정한 고정된 값이라 시간에 따라 변하지 않는다. 변하는 것은 $h(t)$뿐이다.
+$$\rho\pi r^2\frac{dh}{dt} = -\rho\,2\pi r\,h(t)\,V(r)$$
+2단계의 $dh/dt = -V_0$를 넣는다.
+$$-\rho\pi r^2 V_0 = -\rho\,2\pi r\,h(t)\,V(r)$$</li>
+<li><b>$V(r)$에 대해 푼다.</b> 양변의 $-\rho\pi r$을 지운다.
+$$r V_0 = 2h(t)\,V(r)$$
+양변을 $2h(t)$로 나눈다.
+$$V(r) = \frac{V_0\,r}{2h(t)}$$</li>
+</ol>
+<p class="ans"><b>답</b> $V(r) = \dfrac{V_0\,r}{2h(t)}$ (반지름 방향 바깥쪽)</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>중심.</b> $r = 0$이면 $V(0) = 0$이다. 대칭이라 중심에서는 어느 쪽으로도 흐를 이유가 없다. 맞다.</p>
+<p><b>경향.</b> 바깥으로 갈수록 빨라진다. 반지름 $r$ 안쪽에서 줄어드는 부피($\pi r^2V_0$, $r^2$에 비례)를 옆면 넓이($2\pi r\,h(t)$, $r$에 비례)로 내보내야 하므로 속도는 $r$에 비례한다. 간격 $h(t)$가 좁아질수록 같은 부피를 더 좁은 틈으로 내보내야 해서 빨라진다.</p>
+<p><b>단위.</b> $V_0 r/h(t)$는 (m/s)(m)/(m) = m/s다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>정상 유동으로 보고 $dm_{CV}/dt = 0$으로 둔다.</b> 위 원판이 내려와 검사체적의 부피가 줄어든다. 그래서 검사체적 안의 질량이 줄고, 그 줄어든 만큼이 옆면으로 나간다. 이 문제의 핵심이 좌변 항이다.</p>
+<p><b>$dh/dt$의 부호.</b> $h(t)$가 줄어들므로 $dh/dt = -V_0$다. $+V_0$로 쓰면 $V(r)$가 음수로 나와 유체가 안으로 들어오는 것처럼 된다.</p>
+<p><b>옆면 넓이를 $\pi r^2$로 쓴다.</b> 유체가 나가는 면은 원기둥의 옆면 $2\pi r\,h(t)$다. 윗면과 아랫면($\pi r^2$)은 원판이라 막혀 있다.</p></div>
+</div>

@@ -1,0 +1,69 @@
+<!-- P3.66 · 2025 기말 #3 (25점) · 선운동량 — 저울 위 탱크 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 3의 탱크는 비었을 때 무게가 500 N이고, 20 °C의 물 600 L가 들어 있다. 관 1과 관 2는 지름이 6 cm로 같고, 체적 유량도 300 m³/h로 같으며 정상 상태다. 저울의 눈금 $W$는 몇 N이어야 하는가?</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>20 °C 물의 밀도 $\rho$ = 998 kg/m³ (White 표 A.1). 중력가속도 $g$ = 9.81 m/s².</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>빈 탱크 무게 500 N, 물 600 L(20 °C), 관 1 · 2의 지름 6 cm, 두 관의 체적 유량 300 m³/h(같음, 정상)</td></tr>
+<tr><td>구할 것</td><td>저울 눈금 $W$[N]</td></tr>
+<tr><td>쓰는 식</td><td>질량 보존(§28), $y$ 방향(연직) 운동량 식(§31), 검사면이 고체를 자른 곳의 힘(§31의 표면력), 압력 상쇄(§33)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>관 1의 물은 위에서 연직으로 아래를 향해 탱크에 떨어진다. 관 2의 물은 탱크 옆면에서 수평(왼쪽)으로 나간다. 탱크는 저울 위에 놓여 있다.</td></tr>
+<tr><td>찾아야 하는 값</td><td>20 °C 물의 밀도. 교재(White) 표 A.1에서 $\rho$ = 998 kg/m³</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<rect x="210" y="66" width="250" height="168" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="400" y="60" fill="#c0392b" font-size="12">검사체적</text>
+<path d="M300,30 L560,30 L560,44 L314,44 L314,60 L300,60 z" fill="#d9dee7" stroke="#1f2430"/>
+<line x1="307" y1="62" x2="307" y2="118" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="234" y="96" fill="#2563a8">① V</text>
+<rect x="230" y="110" width="210" height="110" fill="#cfe0f3"/>
+<path d="M230,90 L230,220 L440,220 L440,90" fill="none" stroke="#1f2430" stroke-width="2"/>
+<text x="300" y="186" fill="#1f2430" font-size="12">물 600 L</text>
+<rect x="200" y="150" width="30" height="14" fill="#d9dee7" stroke="#1f2430"/>
+<line x1="200" y1="157" x2="110" y2="157" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="110" y="146" fill="#2563a8">② V (수평)</text>
+<rect x="250" y="222" width="170" height="24" fill="#8a93a3" stroke="#1f2430"/>
+<text x="310" y="262" fill="#1f2430" font-size="12">저울</text>
+<line x1="390" y1="270" x2="390" y2="226" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="398" y="262" fill="#c0392b">W (저울이 탱크를 받치는 힘)</text>
+<line x1="500" y1="110" x2="500" y2="166" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="508" y="132" fill="#c0392b" font-size="12">탱크 500 N</text>
+<text x="508" y="150" fill="#c0392b" font-size="12">+ 물의 무게</text>
+<line x1="640" y1="230" x2="640" y2="190" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="646" y="194" fill="#1f2430" font-size="12">y (위)</text>
+</svg>
+<figcaption>검사체적(빨간 점선)은 탱크와 물 전체를 감싸고, 저울과 맞닿은 곳을 자른다. 관 1의 물은 아래로 들어오고 관 2의 물은 수평으로 나간다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적과 좌표.</b> 탱크와 그 안의 물을 감싸고, 탱크가 저울에 닿은 면을 자르도록 잡는다(그림의 빨간 점선). 입구는 관 1의 출구 바로 아래, 출구는 관 2의 끝이다. 위쪽을 $+y$로 잡는다. 저울이 탱크를 위로 받치는 힘이 저울 눈금 $W$다.</li>
+<li><b>질량 보존.</b> 두 관의 체적 유량이 같으므로 탱크 안 물의 양(600 L)은 변하지 않는다(§28). 질량 유량은
+$$Q = \frac{300\ \text{m}^3/\text{h}}{3600\ \text{s/h}} = 0.08333\ \text{m}^3/\text{s}$$
+$$\dot m = \rho Q = 998 \times 0.08333 = 83.17\ \text{kg/s}$$</li>
+<li><b>관 속 속도.</b> 두 관의 지름이 같아 속도도 같다.
+$$A = \frac{\pi (0.06)^2}{4} = 2.827\times10^{-3}\ \text{m}^2, \qquad V = \frac{Q}{A} = \frac{0.08333}{2.827\times10^{-3}} = 29.47\ \text{m/s}$$</li>
+<li><b>$y$ 방향 힘.</b> 압력은 모두 대기압이라 상쇄된다(§33). 연직 힘은 셋이다. 저울이 위로 받치는 힘 $W$, 탱크의 무게 500 N(아래), 물의 무게(아래)다. 물의 부피 $\mathcal{V}$ = 600 L = 0.600 m³다. 물의 무게는
+$$W_{\text{물}} = \rho g\,\mathcal{V} = 998 \times 9.81 \times 0.600 = 5874\ \text{N}$$
+$$\sum F_y = W - 500 - 5874$$</li>
+<li><b>각 흐름의 $y$ 성분.</b>
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>$y$ 성분 $v$</th><th>이유</th></tr></thead>
+<tbody><tr><td>입구(관 1)</td><td>83.17 kg/s</td><td>$-V$ = −29.47 m/s</td><td>아래로 들어온다</td></tr>
+<tr><td>출구(관 2)</td><td>83.17 kg/s</td><td>0</td><td>수평으로 나간다</td></tr></tbody></table></div></li>
+<li><b>$y$ 방향 운동량 식.</b> 정상 유동이다(§31).
+$$\sum F_y = \sum(\dot m\,v)_{out} - \sum(\dot m\,v)_{in}$$
+$$W - 500 - 5874 = 83.17 \times 0 - 83.17 \times (-29.47) = +2451\ \text{N}$$</li>
+<li><b>$W$를 구한다.</b>
+$$W = 500 + 5874 + 2451 = 8825\ \text{N}$$</li>
+</ol>
+<p class="ans"><b>답</b> 저울 눈금 $W \approx 8825$ N (약 8.83 kN). 탱크와 물의 무게 6374 N보다 떨어지는 물줄기의 운동량 2451 N만큼 더 크다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>왜 더 무거운가.</b> 관 1의 물은 아래로 29.5 m/s의 운동량을 가지고 들어와 탱크 안에서 연직 운동량을 잃는다. 그 운동량을 멈추는 힘을 결국 저울이 대 주므로 눈금이 커진다. 관 2의 물은 수평으로 나가 연직 방향에는 영향이 없다.</p>
+<p><b>단위.</b> $\dot mV$는 (kg/s)(m/s) = N이다. $\rho g\mathcal{V}$는 (kg/m³)(m/s²)(m³) = N이다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>m³/h와 L.</b> 300 m³/h는 3600으로 나눠 m³/s로, 600 L는 0.600 m³로 바꾼다.</p>
+<p><b>입구 속도의 부호.</b> 위를 $+y$로 잡았으므로 아래로 들어오는 물의 $v$는 음수다. “나가는 것 − 들어오는 것”에서 음수를 빼므로 $+\dot mV$가 된다.</p>
+<p><b>출구도 연직 성분이 있다고 본다.</b> 그림에서 관 2의 물줄기는 나간 뒤 아래로 휘지만, 검사면을 지나는 순간의 방향은 수평이다. 검사면 밖에서 휘는 것은 계산에 들어가지 않는다.</p></div>
+</div>

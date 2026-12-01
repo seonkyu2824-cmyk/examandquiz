@@ -1,0 +1,57 @@
+<!-- P3.34 · 2024 기말 #1 (25점) · 질량 보존 — 로켓 모터 · 완전기체 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 1의 로켓 모터가 정상 상태로 작동하고 있다. 배기 노즐로 흘러나가는 연소 생성물은 분자량이 28인 완전기체(perfect gas)로 근사할 수 있다. 주어진 조건에서 $V_2$를 m/s로 계산하라.</p>
+<p>* 일반 기체 상수 $\bar R$ = 8.314 J·K⁻¹·mol⁻¹</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>정상 작동. 배기는 분자량 $M$ = 28인 완전기체. 일반 기체 상수 $\bar R$ = 8.314 J/(mol·K)</td></tr>
+<tr><td>구할 것</td><td>노즐 출구의 속도 $V_2$[m/s]</td></tr>
+<tr><td>쓰는 식</td><td>질량 보존 $\sum\dot m_{out} = \sum\dot m_{in}$, $\dot m = \rho AV$(§28), 완전기체 식 $p = \rho RT$(§11)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>입구 1: 액체 산소 7.5 kg/s. 입구 3: 액체 연료 1.5 kg/s. 연소실: 2,200 K, 2,800 kPa. 출구 2: 103 kPa, 900 K, 지름 $D_2$ = 14 cm</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<rect x="150" y="40" width="380" height="190" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="156" y="58" fill="#c0392b" font-size="12">검사체적</text>
+<path d="M180,90 L320,90 Q380,90 410,112 Q440,98 500,96 L500,174 Q440,172 410,158 Q380,180 320,180 L180,180 z" fill="#d9dee7" stroke="#1f2430"/>
+<text x="200" y="130" fill="#1f2430" font-size="12">연소실</text>
+<text x="200" y="148" fill="#1f2430" font-size="12">2200 K, 2800 kPa</text>
+<line x1="240" y1="10" x2="240" y2="86" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="250" y="24" fill="#2563a8">① 액체 산소 7.5 kg/s</text>
+<line x1="240" y1="262" x2="240" y2="184" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="250" y="256" fill="#2563a8">③ 액체 연료 1.5 kg/s</text>
+<line x1="504" y1="135" x2="640" y2="135" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="548" y="124" fill="#2563a8">② V<tspan dy="4" font-size="10">2</tspan><tspan dy="-4"> = ?</tspan></text>
+<text x="548" y="160" fill="#1f2430" font-size="12">103 kPa, 900 K</text>
+<text x="548" y="178" fill="#1f2430" font-size="12">D<tspan dy="4" font-size="9">2</tspan><tspan dy="-4"> = 14 cm</tspan></text>
+<text x="548" y="196" fill="#1f2430" font-size="12">분자량 28</text>
+</svg>
+<figcaption>로켓 모터 전체를 감싼 검사체적(빨간 점선). 입구는 액체 산소(①)와 액체 연료(③) 둘, 출구는 배기 노즐(②) 하나다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적.</b> 로켓 모터 전체를 감싼다(그림의 빨간 점선). 입구는 ①과 ③ 둘, 출구는 ② 하나다. 이 문제는 속도만 물으므로 질량 보존만 쓴다.</li>
+<li><b>질량 보존.</b> 정상 상태이므로 검사체적 안의 질량이 변하지 않고, 들어온 만큼 나간다(§28).
+$$\dot m_2 = \dot m_1 + \dot m_3 = 7.5 + 1.5 = 9.0\ \text{kg/s}$$</li>
+<li><b>배기의 기체 상수.</b> 일반 기체 상수를 분자량으로 나눈다. 분자량 28은 1 mol에 28 g = 0.028 kg이라는 뜻이다.
+$$R = \frac{\bar R}{M} = \frac{8.314\ \text{J/(mol·K)}}{0.028\ \text{kg/mol}} = 296.9\ \text{J/(kg·K)}$$</li>
+<li><b>출구의 밀도.</b> 완전기체 식 $p = \rho RT$(§11)를 출구 상태에 쓴다. 압력은 Pa로 바꾼다(103 kPa = 103,000 Pa).
+$$\rho_2 = \frac{p_2}{RT_2} = \frac{103\,000}{296.9 \times 900} = 0.3854\ \text{kg/m}^3$$</li>
+<li><b>출구의 넓이.</b>
+$$A_2 = \frac{\pi D_2^2}{4} = \frac{\pi(0.14)^2}{4} = 0.01539\ \text{m}^2$$</li>
+<li><b>출구 속도.</b> $\dot m_2 = \rho_2A_2V_2$를 $V_2$에 대해 푼다.
+$$V_2 = \frac{\dot m_2}{\rho_2A_2} = \frac{9.0}{0.3854 \times 0.01539} = \frac{9.0}{0.005933} = 1517\ \text{m/s}$$</li>
+</ol>
+<p class="ans"><b>답</b> $V_2 \approx 1517$ m/s (약 1.52 km/s)</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>크기.</b> 배기는 뜨겁고 압력이 낮아 밀도가 0.39 kg/m³로 작다. 9 kg/s를 지름 14 cm로 내보내려면 매우 빨라야 한다. 로켓 배기 속도로 말이 된다.</p>
+<p><b>쓰지 않은 값.</b> 연소실의 2,200 K와 2,800 kPa는 질량 보존에 필요 없다. 출구 상태만 쓴다.</p>
+<p><b>단위.</b> $p/(RT)$는 Pa ÷ (J/(kg·K) × K) = (N/m²)/(N·m/kg) = kg/m³이다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>분자량의 단위.</b> 8.314를 28로 나누면 0.297이 나온다. 분자량은 g/mol이므로 0.028 kg/mol로 나누어야 J/(kg·K)가 된다.</p>
+<p><b>연소실 상태로 밀도를 구한다.</b> 질량 유량 $\rho AV$는 그 단면의 밀도로 계산한다. 출구 속도를 구하려면 출구의 압력과 온도로 구한 밀도를 쓴다.</p>
+<p><b>입구를 하나만 센다.</b> 산소와 연료가 모두 들어오고, 둘 다 배기로 나간다.</p></div>
+</div>

@@ -39,15 +39,45 @@
     } catch (e) {}
   };
 
-  var CIRCLED = ["①", "②", "③", "④", "⑤", "⑥", "⑦", "⑧", "⑨", "⑩"];
+  // ---------- 수식 (KaTeX auto-render, quiz.html에서 defer로 불러옴) ----------
+  // KaTeX가 아직 안 왔으면 DOMContentLoaded까지 미뤘다가 그린다(defer 스크립트는 그 전에 실행된다).
+  // 끝내 못 불러오면 $…$ 글자가 그대로 남는다.
+  var mathQueue = [];
+  var domReady = document.readyState !== "loading";
+  var MATH_OPTS = {
+    delimiters: [
+      { left: "$$", right: "$$", display: true },
+      { left: "$", right: "$", display: false }
+    ],
+    throwOnError: false,
+    ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code", "option", "svg"]
+  };
+  function renderMath(node) {
+    if (typeof window.renderMathInElement !== "function") return;
+    try {
+      window.renderMathInElement(node, MATH_OPTS);
+    } catch (e) {}
+  }
+  EQ.math = function (node) {
+    if (!node) return;
+    if (domReady) renderMath(node);
+    else mathQueue.push(node);
+  };
+  if (!domReady) {
+    document.addEventListener("DOMContentLoaded", function () {
+      domReady = true;
+      mathQueue.splice(0).forEach(renderMath);
+    });
+  }
+
+  var CIRCLED =["①", "②", "③", "④", "⑤", "⑥", "⑦", "⑧", "⑨", "⑩"];
   EQ.circled = function (n) {
     return CIRCLED[n - 1] || "(" + n + ")";
   };
 
   // ---------- 본문 글 렌더러 (문항형식.md "본문 글 규칙") ----------
 
-  // 수식 자리. 지금은 수식을 쓰는 세트가 없어 글자 그대로 둔다.
-  // 수식 라이브러리를 붙일 때 이 두 함수만 고친다.
+  // 수식 자리. 글은 글자 그대로 넣고, $…$·$$…$$는 quiz.js가 다 그린 뒤 EQ.math로 KaTeX를 입힌다.
   function renderTextSegment(text, parent) {
     parent.appendChild(document.createTextNode(text));
   }

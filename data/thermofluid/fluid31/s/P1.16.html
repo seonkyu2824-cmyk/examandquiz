@@ -1,0 +1,72 @@
+<!-- P1.16 · White P1.16 · 차원 동차성 — 경계층 운동량 방정식 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>베르누이 관계식(예제 1.3의 식 (1))과 같은 대수식은 차원이 일관된다(dimensionally consistent). 그러면 미분방정식은 어떨까? 예를 들어 루트비히 프란틀(Ludwig Prandtl)이 1904년에 처음 유도한 경계층의 $x$ 방향 운동량 식을 생각하자.</p>
+$$\rho u\frac{\partial u}{\partial x} + \rho v\frac{\partial u}{\partial y} = -\frac{\partial p}{\partial x} + \rho g_x + \frac{\partial \tau}{\partial y}$$
+<p>여기서 $\tau$는 경계층의 전단 응력이고 $g_x$는 중력가속도의 $x$ 방향 성분이다. 이 식은 차원이 일관되는가? 일반적인 결론을 이끌어 낼 수 있는가?</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>프란틀의 경계층 운동량 식. $\rho$는 밀도, $u$와 $v$는 속도의 $x$ · $y$ 성분, $p$는 압력, $g_x$는 중력가속도의 $x$ 성분, $\tau$는 전단 응력, $x$와 $y$는 위치</td></tr>
+<tr><td>구할 것</td><td>다섯 항의 차원이 모두 같은지, 그리고 미분방정식의 차원에 관한 일반적인 결론</td></tr>
+<tr><td>쓰는 식</td><td>차원 동차성의 원리(§10). 미분 $\partial A/\partial B$의 차원은 $\{A\}$ ÷ $\{B\}$</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<text x="20" y="22" font-weight="700" fill="#1f2430">(가) 미분은 나눗셈처럼 다룬다</text>
+<line x1="40" y1="190" x2="290" y2="190" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="296" y="194" fill="#1f2430">x</text>
+<line x1="40" y1="190" x2="40" y2="44" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="30" y="40" fill="#1f2430">p</text>
+<path d="M50,170 Q140,150 270,70" fill="none" stroke="#2563a8" stroke-width="2"/>
+<line x1="150" y1="140" x2="230" y2="140" stroke="#8a93a3" stroke-dasharray="3 3"/>
+<line x1="230" y1="140" x2="230" y2="96" stroke="#8a93a3" stroke-dasharray="3 3"/>
+<text x="176" y="158" fill="#5b6472" font-size="12">작은 Δx</text>
+<text x="236" y="124" fill="#5b6472" font-size="12">작은 Δp</text>
+<text x="40" y="226" fill="#1f2430" font-size="12">∂p/∂x ≈ Δp ÷ Δx 이므로 차원은 {p} ÷ {x}</text>
+
+<line x1="340" y1="14" x2="340" y2="244" stroke="#d9dee7"/>
+
+<text x="360" y="22" font-weight="700" fill="#1f2430">(나) 다섯 항의 차원</text>
+<text x="360" y="56" fill="#1f2430">ρu ∂u/∂x</text><text x="560" y="56" fill="#c0392b">{ML⁻²T⁻²}</text>
+<text x="360" y="88" fill="#1f2430">ρv ∂u/∂y</text><text x="560" y="88" fill="#c0392b">{ML⁻²T⁻²}</text>
+<text x="360" y="120" fill="#1f2430">∂p/∂x</text><text x="560" y="120" fill="#c0392b">{ML⁻²T⁻²}</text>
+<text x="360" y="152" fill="#1f2430">ρg<tspan dy="4" font-size="10">x</tspan></text><text x="560" y="152" fill="#c0392b">{ML⁻²T⁻²}</text>
+<text x="360" y="184" fill="#1f2430">∂τ/∂y</text><text x="560" y="184" fill="#c0392b">{ML⁻²T⁻²}</text>
+<line x1="470" y1="40" x2="470" y2="194" stroke="#8a93a3" stroke-dasharray="3 3"/>
+<text x="360" y="226" fill="#5b6472" font-size="12">모두 단위 부피당 힘(N/m³)이다</text>
+</svg>
+<figcaption>(가) 편미분 ∂p/∂x는 작은 압력 변화를 작은 거리로 나눈 것이므로 차원도 나눗셈으로 구한다. (나) 그렇게 구한 다섯 항의 차원.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>미분의 차원을 정한다.</b> $\partial A/\partial B$는 $A$의 아주 작은 변화를 $B$의 아주 작은 변화로 나눈 것이다. 작은 변화라도 $A$와 같은 차원을 가지므로, 미분의 차원은 $\{A\}$를 $\{B\}$로 나눈 것이다. 그러니 미분방정식도 대수식처럼 항마다 차원을 계산할 수 있다.</li>
+<li><b>기호마다 차원을 적는다.</b>
+<div class="tbl-wrap"><table>
+<thead><tr><th>기호</th><th>뜻</th><th>SI 단위</th><th>차원</th></tr></thead>
+<tbody><tr><td>$\rho$</td><td>밀도</td><td>kg/m³</td><td>$\{ML^{-3}\}$</td></tr>
+<tr><td>$u$, $v$</td><td>속도 성분</td><td>m/s</td><td>$\{LT^{-1}\}$</td></tr>
+<tr><td>$x$, $y$</td><td>위치</td><td>m</td><td>$\{L\}$</td></tr>
+<tr><td>$p$, $\tau$</td><td>압력, 전단 응력</td><td>N/m² = kg/(m·s²)</td><td>$\{ML^{-1}T^{-2}\}$</td></tr>
+<tr><td>$g_x$</td><td>가속도</td><td>m/s²</td><td>$\{LT^{-2}\}$</td></tr></tbody></table></div></li>
+<li><b>좌변 첫째 항.</b> $\partial u/\partial x$의 차원은 $\{LT^{-1}\}$ ÷ $\{L\}$ = $\{T^{-1}\}$이다. 여기에 $\rho$와 $u$를 곱한다.
+$$\left\{\rho u\frac{\partial u}{\partial x}\right\} = \{ML^{-3}\}\{LT^{-1}\}\{T^{-1}\} = \{ML^{-2}T^{-2}\}$$</li>
+<li><b>좌변 둘째 항.</b> $v$와 $y$의 차원이 $u$와 $x$의 차원과 같으므로 첫째 항과 똑같다.
+$$\left\{\rho v\frac{\partial u}{\partial y}\right\} = \{ML^{-3}\}\{LT^{-1}\}\{T^{-1}\} = \{ML^{-2}T^{-2}\}$$</li>
+<li><b>우변 압력 항.</b> 압력을 길이로 나눈다.
+$$\left\{\frac{\partial p}{\partial x}\right\} = \frac{\{ML^{-1}T^{-2}\}}{\{L\}} = \{ML^{-2}T^{-2}\}$$</li>
+<li><b>우변 중력 항.</b> 밀도에 가속도를 곱한다.
+$$\{\rho g_x\} = \{ML^{-3}\}\{LT^{-2}\} = \{ML^{-2}T^{-2}\}$$</li>
+<li><b>우변 전단 응력 항.</b> 응력을 길이로 나눈다.
+$$\left\{\frac{\partial \tau}{\partial y}\right\} = \frac{\{ML^{-1}T^{-2}\}}{\{L\}} = \{ML^{-2}T^{-2}\}$$</li>
+<li><b>비교하고 뜻을 읽는다.</b> 다섯 항이 모두 $\{ML^{-2}T^{-2}\}$이므로 차원이 일관된다. 단위로는 kg/(m²·s²)이고, 분자와 분모에 m을 곱하면 (kg·m/s²)/m³ = N/m³, 곧 단위 부피당 힘이다. 좌변은 단위 부피당 (질량 × 가속도), 우변은 단위 부피당 압력 힘 · 중력 · 점성력이다. 이 식은 §2의 $F = ma$를 단위 부피에 대해 쓴 것이다.</li>
+</ol>
+<p class="ans"><b>답</b> 차원이 일관된다. 다섯 항이 모두 $\{ML^{-2}T^{-2}\}$(단위 부피당 힘, N/m³)이다. 일반적인 결론: 물리 법칙에서 유도한 식은 미분방정식이라도 차원 동차이고, 미분은 분자의 차원을 분모의 차원으로 나누는 것으로 다루면 대수식과 같은 방법으로 확인할 수 있다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>단위로 다시 본다.</b> $\partial p/\partial x$는 Pa/m = (N/m²)/m = N/m³이다. $\rho g_x$는 (kg/m³)(m/s²) = N/m³이다. 차원으로 구한 결과와 같다.</p>
+<p><b>정수압과 비교.</b> 흐름이 없으면($u = v = 0$, $\tau = 0$) 식이 $\partial p/\partial x = \rho g_x$로 줄어든다. 깊이에 따라 압력이 $\rho g$의 비율로 변한다는 정수압의 꼴과 같아서 말이 된다. [보충]</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>$\partial$를 차원이 있는 것으로 본다.</b> $\partial$ 기호 자체에는 차원이 없다. 차원은 $\partial$ 뒤에 붙은 양에서 나온다. $\partial u$는 $u$와 같은 차원, $\partial x$는 $x$와 같은 차원이다.</p>
+<p><b>$\tau$를 힘으로 본다.</b> $\tau$는 전단 “응력”, 곧 단위 면적당 힘이라 압력과 차원이 같다. 힘 $\{MLT^{-2}\}$으로 두면 이 항만 차원이 어긋나 보인다.</p></div>
+</div>

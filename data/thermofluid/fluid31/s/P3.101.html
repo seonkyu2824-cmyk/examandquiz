@@ -1,0 +1,82 @@
+<!-- P3.101 · 2024 기말 #4 (25점) · 질량 보존 · 선운동량 — 수위가 변하는 탱크 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>20 °C의 물이 그림 4의 탱크를 정상적으로(일정한 유량으로) 지나간다. 알려진 조건은 $D_1$ = 8 cm, $V_1$ = 6 m/s, $D_2$ = 4 cm다. 탱크를 고정하려면 오른쪽으로 힘 $F$ = 70 N이 필요하다. (a) 단면 2에서 나가는 속도는 얼마인가? (b) 탱크의 단면적이 1.2 m²이면, 수면 $h(t)$는 얼마나 빨리 올라가거나 내려가는가?</p>
+<p>* 힌트: 20 °C 물의 밀도 $\rho_w$ = 998 kg/m³</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>물 20 °C, $\rho_w$ = 998 kg/m³. 입구 1: $D_1$ = 8 cm, $V_1$ = 6 m/s. 출구 2: $D_2$ = 4 cm. 탱크를 붙잡는 힘 $F$ = 70 N(오른쪽). 탱크 단면적 $A_t$ = 1.2 m²</td></tr>
+<tr><td>구할 것</td><td>(a) 출구 속도 $V_2$ (b) 수면 높이의 변화율 $dh/dt$와 그 방향</td></tr>
+<tr><td>쓰는 식</td><td>$x$ 방향 운동량 식(§31), 게이지 압력 힘 $(p - p_a)A$(§33. 두 단면의 압력이 주어지지 않아 게이지 0으로 가정), 질량 보존으로 수위 변화율 $dh/dt = (Q_1 - Q_2)/A_t$(§30 예제 3.5)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>입구 1은 탱크 오른쪽에 있고 물이 왼쪽으로 들어온다. 출구 2는 탱크 왼쪽에 있고 물이 왼쪽으로 나간다. 두 관은 수평이다. 힘 $F$는 탱크 왼쪽 아래에서 오른쪽을 향한다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<rect x="180" y="40" width="360" height="190" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="460" y="34" fill="#c0392b" font-size="12">검사체적</text>
+<rect x="240" y="90" width="240" height="130" fill="#cfe0f3"/>
+<path d="M240,60 L240,220 L480,220 L480,60" fill="none" stroke="#1f2430" stroke-width="2"/>
+<line x1="240" y1="90" x2="480" y2="90" stroke="#2563a8" stroke-width="2"/>
+<line x1="360" y1="88" x2="360" y2="64" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<text x="370" y="74" fill="#2563a8" font-size="12">dh/dt = ?</text>
+<line x1="300" y1="94" x2="300" y2="216" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="306" y="160" fill="#1f2430">h(t)</text>
+<text x="380" y="160" fill="#1f2430" font-size="12">A<tspan dy="4" font-size="9">t</tspan><tspan dy="-4"> = 1.2 m²</tspan></text>
+<rect x="480" y="160" width="80" height="24" fill="#cfe0f3" stroke="#1f2430"/>
+<line x1="640" y1="172" x2="566" y2="172" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="580" y="152" fill="#2563a8">① V<tspan dy="4" font-size="10">1</tspan><tspan dy="-4"> = 6 m/s</tspan></text>
+<text x="580" y="204" fill="#1f2430" font-size="12">D<tspan dy="4" font-size="9">1</tspan><tspan dy="-4"> = 8 cm</tspan></text>
+<rect x="170" y="164" width="70" height="16" fill="#cfe0f3" stroke="#1f2430"/>
+<line x1="168" y1="172" x2="90" y2="172" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="70" y="152" fill="#2563a8">② V<tspan dy="4" font-size="10">2</tspan><tspan dy="-4"> = ?</tspan></text>
+<text x="70" y="204" fill="#1f2430" font-size="12">D<tspan dy="4" font-size="9">2</tspan><tspan dy="-4"> = 4 cm</tspan></text>
+<line x1="150" y1="216" x2="236" y2="216" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="70" y="240" fill="#c0392b">F = 70 N (붙잡는 힘)</text>
+<line x1="600" y1="250" x2="640" y2="250" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="644" y="254" fill="#1f2430" font-size="12">x</text>
+</svg>
+<figcaption>탱크 전체를 감싼 검사체적(빨간 점선). 물은 오른쪽 관 1로 왼쪽을 향해 들어와 왼쪽 관 2로 왼쪽을 향해 나간다. 들어오는 양과 나가는 양의 차이가 탱크에 쌓여 수면이 움직인다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적과 좌표.</b> 탱크 전체를 감싸고, 탱크를 붙잡는 지지대를 자르도록 잡는다(그림의 빨간 점선). 오른쪽을 $+x$로 잡는다. 수면이 움직이므로 검사체적 안의 물은 늘거나 줄지만, 수면은 연직으로만 움직여 $x$ 방향 운동량이 없다. 탱크 안 물의 $x$ 방향 속도는 0으로 본다. 그래서 $x$ 방향 운동량 식에서 검사체적 안의 운동량 변화 항은 0이다.</li>
+<li><b>입구의 질량 유량.</b>
+$$A_1 = \frac{\pi (0.08)^2}{4} = 5.027\times10^{-3}\ \text{m}^2$$
+$$\dot m_1 = \rho_w A_1V_1 = 998 \times 5.027\times10^{-3} \times 6 = 30.10\ \text{kg/s}$$</li>
+<li><b>각 흐름의 $x$ 성분.</b> 두 흐름 모두 왼쪽($-x$)으로 움직인다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>$x$ 성분 $u$</th></tr></thead>
+<tbody><tr><td>입구 1</td><td>$\rho_w A_1V_1$</td><td>$-V_1$</td></tr>
+<tr><td>출구 2</td><td>$\rho_w A_2V_2$</td><td>$-V_2$</td></tr></tbody></table></div>
+입구와 출구의 유량은 같지 않을 수 있다(수면이 움직이므로). 그래서 각각 따로 적는다.</li>
+<li><b>$x$ 방향 힘.</b> 문제에 두 단면 ①, ②의 압력이 주어지지 않았으므로, 두 단면의 게이지 압력을 0(대기압)으로 가정한다. 그러면 검사면 전체에 대기압만 고르게 걸리므로 압력 힘은 상쇄된다(§33). $x$ 방향 바깥 힘은 탱크를 붙잡는 힘 $F$ 하나이고 오른쪽($+x$)이다.</li>
+<li><b>$x$ 방향 운동량 식.</b>
+$$\sum F_x = (\dot m\,u)_{out} - (\dot m\,u)_{in}$$
+$$F = \rho_w A_2V_2(-V_2) - \rho_w A_1V_1(-V_1)$$
+$$F = \rho_w A_1V_1^2 - \rho_w A_2V_2^2$$</li>
+<li><b>(a) $V_2$를 구한다.</b> 들어오는 운동량 항을 먼저 계산한다.
+$$\rho_w A_1V_1^2 = 30.10 \times 6 = 180.6\ \text{N}$$
+5단계 식을 $\rho_w A_2V_2^2$에 대해 정리한다.
+$$\rho_w A_2V_2^2 = 180.6 - 70 = 110.6\ \text{N}$$
+$$A_2 = \frac{\pi (0.04)^2}{4} = 1.257\times10^{-3}\ \text{m}^2$$
+$$V_2^2 = \frac{110.6}{998 \times 1.257\times10^{-3}} = 88.19\ \text{m}^2/\text{s}^2, \qquad V_2 = 9.39\ \text{m/s}$$</li>
+<li><b>(b) 체적 유량 비교.</b>
+$$Q_1 = A_1V_1 = 5.027\times10^{-3} \times 6 = 0.03016\ \text{m}^3/\text{s}$$
+$$Q_2 = A_2V_2 = 1.257\times10^{-3} \times 9.39 = 0.01180\ \text{m}^3/\text{s}$$
+들어오는 양이 더 많다.</li>
+<li><b>(b) 수위 변화율.</b> §30 예제 3.5처럼 탱크 안에 쌓이는 체적 유량을 탱크 단면적으로 나눈다. 물은 비압축성이라 $\rho_w$가 약분된다.
+$$\frac{dh}{dt} = \frac{Q_1 - Q_2}{A_t} = \frac{0.03016 - 0.01180}{1.2} = \frac{0.01836}{1.2} = 0.0153\ \text{m/s}$$
+양수이므로 수면이 올라간다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $V_2 \approx 9.39$ m/s (왼쪽으로 나감)   (b) $dh/dt \approx 0.0153$ m/s = 15.3 mm/s, 수면이 올라간다</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>힘의 방향.</b> 1초마다 들어오는 왼쪽 운동량(180.6 N)이 나가는 왼쪽 운동량(110.6 N)보다 크다. 남는 70 N만큼을 멈추려면 탱크를 오른쪽으로 붙잡아야 한다. 문제의 “오른쪽 70 N”과 맞다.</p>
+<p><b>수위.</b> 나가는 관이 가늘어 들어오는 양을 다 내보내지 못하므로 물이 쌓인다. 올라가는 것이 맞다.</p>
+<p><b>단위.</b> $\rho_w A_1V_1^2$은 N, $Q/A_t$는 (m³/s)/m² = m/s다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>$\dot m_1 = \dot m_2$로 둔다.</b> 문제의 “steadily”는 두 관의 유량이 시간에 따라 일정하다는 뜻일 뿐, 들어온 만큼 나간다는 뜻이 아니다. (b)가 수면 변화를 묻는 것이 그 증거다. 입구와 출구의 질량 유량을 따로 쓴다.</p>
+<p><b>부호.</b> 두 흐름이 모두 왼쪽이라 $u$가 둘 다 음수다. 표로 먼저 적으면 $F = \rho_w A_1V_1^2 - \rho_w A_2V_2^2$의 부호가 바로 보인다.</p>
+<p><b>(a)에서 $V_2 = V_1(D_1/D_2)^2$ = 24 m/s로 계산한다.</b> 그것은 들어온 만큼 나갈 때의 값이다. 이 문제는 그 가정이 맞지 않으므로 운동량 식으로 구한다.</p>
+<p><b>관 단면의 압력을 늘 0으로 둔다.</b> ①, ②는 대기로 나가는 분류가 아니라 탱크에 붙은 관의 단면이라, 실제 압력은 대기압과 다를 수 있다. 이 풀이는 압력이 주어지지 않아 게이지 0으로 가정했을 뿐이다. 압력이 주어지면 게이지 압력 힘을 넣는다. 압력은 검사면을 안쪽으로 민다. 단면 ①은 검사체적의 오른쪽 끝이라 $(p_1 - p_a)A_1$이 $-x$로, 단면 ②는 왼쪽 끝이라 $(p_2 - p_a)A_2$가 $+x$로 걸린다(§33). 그러면 5단계의 식이 $F - (p_1 - p_a)A_1 + (p_2 - p_a)A_2 = \rho_w A_1V_1^2 - \rho_w A_2V_2^2$가 된다.</p></div>
+</div>

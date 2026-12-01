@@ -1,0 +1,71 @@
+<!-- P3.46 · 2024 기말 #2 (25점) · 선운동량 — 경사 평판에서 갈라지는 분류 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 2처럼 분류(jet)가 기울어진 고정 평판을 때리면, 두 분류 2와 3으로 갈라진다. 두 분류의 속도는 같아서 $V = V_{jet}$이지만, 유량은 서로 달라서 2로 $\alpha Q$, 3으로 $(1 - \alpha)Q$가 나간다. $\alpha$는 1보다 작은 분수다. 이렇게 되는 이유는, 마찰이 없는 흐름에서는 유체가 평판에 접선 방향 힘 $F_t$를 줄 수 없기 때문이다. 조건 $F_t = 0$을 쓰면 $\alpha$를 구할 수 있다. 이 해석을 수행하여 $\alpha$를 평판 각 $\theta$의 함수로 구하라.</p>
+<p>(교재 P3.46에는 다음 질문이 더 있다.) 답이 분류의 물성(밀도, 속도 등)에 관계없는 이유는 무엇인가?</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>입구 ①: 밀도 $\rho$, 유량 $Q$, 단면적 $A$, 속도 $V$(수평). 출구 ②: 유량 $\alpha Q$, 속도 $V$. 출구 ③: 유량 $(1 - \alpha)Q$, 속도 $V$. 평판은 고정, 마찰 없음이라 $F_t = 0$. 세 분류의 속도가 같다는 것은 문제가 준 조건이다.</td></tr>
+<tr><td>구할 것</td><td>$\alpha$를 $\theta$로 나타낸 식. (교재) 답이 분류의 물성에 관계없는 이유</td></tr>
+<tr><td>쓰는 식</td><td>질량 보존(§28), 평판 방향($t$) 운동량 식 $\sum F_t = \sum(\dot m\,V_t)_{out} - \sum(\dot m\,V_t)_{in}$(§31, §34 예제 3.8과 같은 가정)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>$\theta$는 평판(출구 ② 쪽 방향)과 수평선 사이의 각이다. 출구 ②는 평판을 따라 위로, ③은 평판을 따라 아래로 나간다. $F_n$은 평판에 수직이다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<circle cx="400" cy="160" r="108" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="250" y="70" fill="#c0392b" font-size="12">검사체적</text>
+<line x1="493.7" y1="56" x2="306.3" y2="264" stroke="#8a93a3" stroke-width="8"/>
+<line x1="90" y1="160" x2="392" y2="160" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="90" y="148" fill="#2563a8">① ρ, Q, A, V</text>
+<line x1="419.3" y1="123.6" x2="479.6" y2="56.7" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="440" y="36" fill="#2563a8">② αQ, V</text>
+<line x1="365.8" y1="183" x2="305.6" y2="249.9" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="170" y="286" fill="#2563a8">③ (1 − α)Q, V</text>
+<line x1="466.9" y1="85.7" x2="560" y2="85.7" stroke="#8a93a3" stroke-dasharray="4 3"/>
+<path d="M501,85.7 A34,34 0 0 0 489.7,60.7" fill="none" stroke="#1f2430"/>
+<text x="508" y="74" fill="#1f2430">θ</text>
+<line x1="411.9" y1="251.4" x2="368.8" y2="212.6" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="420" y="292" fill="#c0392b" font-size="12">F<tspan dy="4" font-size="9">n</tspan><tspan dy="-4">: 평판이 유체를 미는 힘 (F</tspan><tspan dy="4" font-size="9">t</tspan><tspan dy="-4"> = 0)</tspan></text>
+<line x1="640" y1="180" x2="673.5" y2="142.8" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="678" y="140" fill="#1f2430">t</text>
+<line x1="640" y1="180" x2="602.8" y2="146.5" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="588" y="142" fill="#1f2430">n</text>
+<text x="590" y="206" fill="#5b6472" font-size="12">t: 평판 방향(② 쪽)</text>
+</svg>
+<figcaption>검사체적(빨간 점선)은 분류가 평판에 닿아 갈라지는 곳을 감싼다. 좌표는 평판 방향 t와 평판에 수직인 n으로 잡는다. 마찰이 없으므로 평판은 t 방향으로 힘을 줄 수 없다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적과 좌표.</b> 분류가 평판에 닿아 갈라지는 부분을 감싼다(그림의 빨간 점선). 이 문제에서는 $x$ · $y$ 대신 평판을 따라 ② 쪽을 향하는 $t$축과 평판에 수직인 $n$축을 쓴다. 운동량 식은 벡터 식이라 어느 방향으로 성분을 잡아도 성립한다(§31). 평판 방향으로 잡으면 모르는 힘 $F_n$이 그 식에 나타나지 않는다.</li>
+<li><b>질량 보존.</b> 정상 유동이고 밀도가 일정하다(§28). 들어오는 유량 $Q$가 둘로 나뉘므로 문제의 $\alpha Q$와 $(1 - \alpha)Q$를 더하면 $Q$가 되어 질량 보존을 이미 만족한다. 질량 유량은 ①이 $\rho Q$, ②가 $\rho\alpha Q$, ③이 $\rho(1 - \alpha)Q$다.</li>
+<li><b>$t$ 방향 힘.</b> 압력은 모두 대기압이라 상쇄되고(§33), 무게는 무시한다(§34와 같은 가정). 평판이 유체에 주는 힘은 마찰이 없으므로 평판에 수직한 $F_n$뿐이다. 따라서 $t$ 방향 힘은 0이다.
+$$\sum F_t = 0$$</li>
+<li><b>각 흐름의 $t$ 성분.</b> 입구 분류는 수평이고 평판(② 쪽)은 수평과 각 $\theta$를 이루므로, 입구 속도의 $t$ 성분은 $V\cos\theta$다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>$t$ 성분</th><th>이유</th></tr></thead>
+<tbody><tr><td>입구 ①</td><td>$\rho Q$</td><td>$+V\cos\theta$</td><td>수평 분류를 평판 방향으로 나눈 성분</td></tr>
+<tr><td>출구 ②</td><td>$\rho\alpha Q$</td><td>$+V$</td><td>평판을 따라 ② 쪽으로 나간다</td></tr>
+<tr><td>출구 ③</td><td>$\rho(1 - \alpha)Q$</td><td>$-V$</td><td>평판을 따라 반대쪽으로 나간다</td></tr></tbody></table></div></li>
+<li><b>$t$ 방향 운동량 식.</b> 정상 유동이다(§31).
+$$\sum F_t = \sum(\dot m\,V_t)_{out} - \sum(\dot m\,V_t)_{in}$$
+표의 값을 넣는다.
+$$0 = \rho\alpha Q\,(V) + \rho(1 - \alpha)Q\,(-V) - \rho Q\,(V\cos\theta)$$</li>
+<li><b>$\alpha$에 대해 푼다.</b> 모든 항에 있는 $\rho QV$로 나눈다.
+$$0 = \alpha - (1 - \alpha) - \cos\theta$$
+괄호를 풀고 정리한다.
+$$2\alpha - 1 = \cos\theta$$
+$$\alpha = \frac{1 + \cos\theta}{2}$$</li>
+<li><b>왜 물성과 관계없나.</b> 6단계에서 $\rho$, $Q$, $V$가 모든 항에 똑같이 곱해져 있어서 나누면 사라졌다. 세 분류의 속도가 같다는 조건 때문이다. 그래서 $\alpha$는 기하(각 $\theta$)만으로 정해진다.</li>
+</ol>
+<p class="ans"><b>답</b> $\alpha = \dfrac{1 + \cos\theta}{2}$. (교재) $F_t = 0$ 식에서 $\rho QV$가 모든 항에 공통으로 곱해져 약분되므로 분류의 밀도 · 유량 · 속도와 관계없다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>θ = 90°</b>(평판이 연직, 분류가 수직으로 때림): $\alpha = 1/2$로 위아래 반씩 갈라진다. 위아래가 대칭이니 맞다.</p>
+<p><b>$\theta$가 0에 가까우면</b>(평판이 분류와 거의 나란함): $\alpha \to 1$로 거의 다 ② 쪽으로 그대로 지나간다. 맞다.</p>
+<p><b>범위.</b> $0 \le 1 + \cos\theta \le 2$이므로 $0 \le \alpha \le 1$이다. 분수라는 문제의 말과 맞다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>$x$ · $y$ 방향으로 풀려고 한다.</b> 그러면 두 식 모두에 모르는 $F_n$의 성분이 들어간다. 힘이 0인 방향($t$)으로 운동량 식을 쓰면 식 하나로 끝난다.</p>
+<p><b>입구 성분을 $V\sin\theta$로 쓴다.</b> $\theta$는 평판과 수평선 사이의 각이다. 수평 분류를 평판 방향으로 나눈 성분은 $V\cos\theta$다. θ = 0일 때 성분이 $V$ 전체가 되는지로 확인한다.</p>
+<p><b>③의 부호.</b> ③은 $t$의 반대쪽으로 나가므로 $-V$다. 질량 유량에는 부호를 붙이지 않는다(§31).</p></div>
+</div>

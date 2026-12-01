@@ -42,6 +42,18 @@
     return it.type === "multi" || it.type === "single" || it.type === "ox";
   }
 
+  // HTML 조각 세트(v2): 채점 대신 풀이를 본 뒤 "맞음 / 틀림"을 스스로 표시한다.
+  function isHtml() {
+    return !!data && data.format === "html";
+  }
+  // 점수에 들어가는 문항: 객관식(자동 채점) 또는 HTML 세트의 문항(스스로 채점)
+  function isScored(it) {
+    return isHtml() || isObjective(it);
+  }
+  function isMarked(no) {
+    return state.graded[no] === true || state.graded[no] === false;
+  }
+
   function visibleItems() {
     if (!state.only) return items;
     return items.filter(function (it) {
@@ -66,6 +78,13 @@
   // ---------- 문항 그리기 ----------
 
   function renderItem(it) {
+    if (isHtml()) return renderHtmlItem(it);
+    var li = renderTextItem(it);
+    EQ.math(li);
+    return li;
+  }
+
+  function renderTextItem(it) {
     var li = el("li", "q");
     li.id = "q-" + it.no;
     var head = el("div", "q-head");
@@ -214,12 +233,239 @@
       sol.appendChild(c);
     }
     li.appendChild(sol);
+    EQ.math(sol);
+  }
+
+  // ---------- HTML 조각 세트 (문항형식.md "HTML 조각 세트 (v2)") ----------
+
+  var fragCache = {};
+  function fetchText(path) {
+    if (!fragCache[path]) {
+      fragCache[path] = fetch(path, { cache: "no-cache" }).then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.text();
+      });
+      fragCache[path].catch(function () {
+        delete fragCache[path];
+      });
+    }
+    return fragCache[path];
+  }
+
+  // 조각을 <template>로 읽어(그 사이에는 그림을 내려받지 않는다) 상대 경로를 base 기준으로 고치고,
+  // 그림에 loading="lazy"를 붙인 뒤 문서에 넣는다. 조각 파일 자체는 고치지 않는다.
+  function fragment(html) {
+    var tpl = document.createElement("template");
+    tpl.innerHTML = html;
+    var base = data.base || "";
+    tpl.content.querySelectorAll("[src]").forEach(function (n) {
+      var src = n.getAttribute("src");
+      if (src && !/^(?:[a-z][a-z0-9+.-]*:|\/|#)/i.test(src)) n.setAttribute("src", base + src);
+    });
+    tpl.content.querySelectorAll("img").forEach(function (img) {
+      if (!/^data:/i.test(img.getAttribute("src") || "")) img.setAttribute("loading", "lazy");
+      img.setAttribute("decoding", "async");
+    });
+    return tpl.content;
+  }
+
+  var preambleDone = null;
+  function ensurePreamble() {
+    if (!data.preamble) return Promise.resolve();
+    if (!preambleDone) {
+      preambleDone = fetchText((data.base || "") + data.preamble)
+        .then(function (html) {
+          var box = el("div", "frag-preamble");
+          box.setAttribute("aria-hidden", "true");
+          box.appendChild(fragment(html));
+          document.body.appendChild(box);
+        })
+        .catch(function () {
+          preambleDone = null; // 다음 풀이를 열 때 다시 시도
+        });
+    }
+    return preambleDone;
+  }
+
+  function examLabel(ex) {
+    if (!ex) return null;
+    var s = ex.year + " 기말";
+    if (ex.no != null) s += " " + ex.no + "번";
+    if (ex.points != null) s += " · " + ex.points + "점";
+    return s;
+  }
+
+  function renderHtmlItem(it) {
+    var li = el("li", "q q-html");
+    li.id = "q-" + it.no;
+    var head = el("div", "q-head");
+    head.appendChild(el("span", "q-no", String(it.no)));
+    if (it.label) head.appendChild(el("span", "q-label", it.label));
+    var ex = examLabel(it.exam);
+    if (ex) head.appendChild(el("span", "badge exam-badge", ex));
+    if (it.topic) head.appendChild(el("span", "q-topic", it.topic));
+    li.appendChild(head);
+
+    var body = el("div", "frag q-frag");
+    body.appendChild(el("p", "hint", "문제를 불러오는 중…"));
+    li.appendChild(body);
+    fetchText((data.base || "") + it.bodyFile)
+      .then(function (html) {
+        body.innerHTML = "";
+        body.appendChild(fragment(html));
+        EQ.math(body);
+      })
+      .catch(function (e) {
+        body.innerHTML = "";
+        body.appendChild(el("p", "notice", "문제 파일을 불러오지 못했습니다 (" + e.message + ")."));
+      });
+
+    var sol = el("div", "sol frag s-frag");
+    sol.hidden = true;
+    li.appendChild(sol);
+
+    var row = el("div", "q-actions");
+    var btn = el("button", "btn", "풀이 보기");
+    btn.type = "button";
+    btn.setAttribute("aria-expanded", "false");
+    btn.addEventListener("click", function () {
+      if (!sol.hidden) {
+        sol.hidden = true;
+        btn.textContent = "풀이 보기";
+        btn.setAttribute("aria-expanded", "false");
+        return;
+      }
+      openSolution(it, li);
+      save();
+      updateSummary();
+    });
+    row.appendChild(btn);
+
+    var mark = el("div", "self-mark");
+    mark.appendChild(el("span", "hint", "스스로 채점"));
+    [
+      [true, "맞음", "ok"],
+      [false, "틀림", "ng"]
+    ].forEach(function (m) {
+      var b = el("button", "btn small mark-" + m[2], m[1]);
+      b.type = "button";
+      b.addEventListener("click", function () {
+        state.graded[it.no] = state.graded[it.no] === m[0] ? "shown" : m[0];
+        save();
+        paintMark(it, li);
+        updateSummary();
+      });
+      mark.appendChild(b);
+    });
+    row.appendChild(mark);
+    li.appendChild(row);
+
+    paintMark(it, li);
+    return li;
+  }
+
+  // 풀이는 이때 처음 요청한다.
+  function openSolution(it, li) {
+    var sol = li.querySelector(".s-frag");
+    var btn = li.querySelector(".q-actions > .btn");
+    if (state.graded[it.no] == null) state.graded[it.no] = "shown";
+    sol.hidden = false;
+    btn.textContent = "풀이 접기";
+    btn.setAttribute("aria-expanded", "true");
+    paintMark(it, li);
+    if (sol.dataset.loaded) return;
+    sol.dataset.loaded = "1";
+    sol.innerHTML = "";
+    sol.appendChild(el("p", "hint", "풀이를 불러오는 중…"));
+    Promise.all([fetchText((data.base || "") + it.solutionFile), ensurePreamble()])
+      .then(function (r) {
+        sol.innerHTML = "";
+        sol.appendChild(fragment(r[0]));
+        EQ.math(sol);
+      })
+      .catch(function (e) {
+        delete sol.dataset.loaded;
+        sol.innerHTML = "";
+        sol.appendChild(el("p", "notice", "풀이 파일을 불러오지 못했습니다 (" + e.message + "). 다시 눌러 보세요."));
+      });
+  }
+
+  function paintMark(it, li) {
+    var g = state.graded[it.no];
+    var markBox = li.querySelector(".self-mark");
+    if (markBox) markBox.hidden = g == null; // 풀이를 한 번 연 뒤에 채점한다
+    li.classList.toggle("done", g != null);
+    li.classList.toggle("right", g === true);
+    li.classList.toggle("wrong", g === false);
+    li.querySelectorAll(".self-mark .btn").forEach(function (b) {
+      var on = (b.classList.contains("mark-ok") && g === true) || (b.classList.contains("mark-ng") && g === false);
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    var a = document.querySelector('#jump a[data-no="' + it.no + '"]');
+    if (a) {
+      a.classList.toggle("right", g === true);
+      a.classList.toggle("wrong", g === false);
+      a.classList.toggle("seen", g === "shown");
+    }
+  }
+
+  function renderJump() {
+    var nav = document.getElementById("jump");
+    nav.innerHTML = "";
+    var vis = visibleItems();
+    if (!isHtml() || vis.length < 2) {
+      nav.hidden = true;
+      return;
+    }
+    vis.forEach(function (it) {
+      var a = el("a", null, it.label || String(it.no));
+      a.href = "#q-" + it.no;
+      a.dataset.no = it.no;
+      a.title = it.no + ". " + (it.topic || "");
+      var g = state.graded[it.no];
+      if (g === true) a.classList.add("right");
+      else if (g === false) a.classList.add("wrong");
+      else if (g === "shown") a.classList.add("seen");
+      nav.appendChild(a);
+    });
+    nav.hidden = false;
   }
 
   // ---------- 점수와 단추 ----------
 
+  function updateHtmlSummary() {
+    var vis = visibleItems();
+    var marked = vis.filter(function (it) {
+      return isMarked(it.no);
+    });
+    var right = marked.filter(function (it) {
+      return state.graded[it.no] === true;
+    }).length;
+    var opened = vis.filter(function (it) {
+      return state.graded[it.no] != null;
+    }).length;
+    summary.appendChild(el("p", null, "풀이 본 문항 " + opened + " / " + vis.length + " · 스스로 채점 " + marked.length + " / " + vis.length));
+    if (marked.length < vis.length) {
+      if (marked.length) summary.appendChild(el("p", "hint", "지금까지 맞음 " + right + " / " + marked.length));
+      return;
+    }
+    // 보이는 문항을 모두 스스로 채점했다. 점수는 세트 전체 기준.
+    var allRight = items.filter(function (it) {
+      return state.graded[it.no] === true;
+    }).length;
+    var allMarked = items.filter(function (it) {
+      return isMarked(it.no);
+    }).length;
+    state.score = { correct: allRight, total: allMarked, date: new Date().toISOString() };
+    save();
+    summary.appendChild(el("p", "score", "맞음 " + allRight + " / " + allMarked));
+    if (state.only) summary.appendChild(el("p", "hint", "이번에 다시 푼 " + vis.length + "문항 중 " + right + "문항 맞음"));
+  }
+
   function updateSummary() {
     summary.innerHTML = "";
+    if (isHtml()) return updateHtmlSummary();
     var vis = visibleItems();
     var done = vis.filter(function (it) {
       return state.graded[it.no] != null;
@@ -271,13 +517,16 @@
       list.appendChild(renderItem(it));
     });
     renderMode();
+    renderJump();
     updateSummary();
   }
 
   document.getElementById("grade-all").addEventListener("click", function () {
     visibleItems().forEach(function (it) {
       var li = document.getElementById("q-" + it.no);
-      if (li) reveal(it, li);
+      if (!li) return;
+      if (isHtml()) openSolution(it, li);
+      else reveal(it, li);
     });
     save();
     updateSummary();
@@ -287,14 +536,14 @@
   document.getElementById("retry-wrong").addEventListener("click", function () {
     var wrong = items
       .filter(function (it) {
-        return isObjective(it) && state.graded[it.no] === false;
+        return isScored(it) && state.graded[it.no] === false;
       })
       .map(function (it) {
         return it.no;
       });
     if (!wrong.length) {
       summary.innerHTML = "";
-      summary.appendChild(el("p", "hint", "채점해서 틀린 객관식 문항이 없습니다."));
+      summary.appendChild(el("p", "hint", isHtml() ? "'틀림'으로 표시한 문항이 없습니다." : "채점해서 틀린 객관식 문항이 없습니다."));
       return;
     }
     wrong.forEach(function (no) {
@@ -336,6 +585,9 @@
         state.graded = rec.graded || {};
         state.only = Array.isArray(rec.only) && rec.only.length ? rec.only : null;
         state.score = rec.score || null;
+      }
+      if (isHtml()) {
+        document.getElementById("grade-all").textContent = "풀이 모두 보기";
       }
       footer.hidden = false;
       renderAll();

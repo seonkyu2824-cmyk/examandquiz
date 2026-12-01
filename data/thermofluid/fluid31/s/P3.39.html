@@ -1,0 +1,74 @@
+<!-- P3.39 · White P3.39 · 선운동량 — 물막을 가르는 쐐기 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 P3.39처럼 쐐기(wedge)가 20 °C 물의 얇은 막(sheet)을 둘로 가른다. 쐐기와 물막은 모두 종이면에 수직인 방향으로 아주 길다. 쐐기를 제자리에 붙잡는 데 필요한 힘이 종이면 깊이 1 m당 $F$ = 124 N이라면, 쐐기의 각 $\theta$는 얼마인가?</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>20 °C 물의 밀도 $\rho$ = 998 kg/m³ (White 표 A.1).</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>20 °C 물. 들어오는 물막의 두께 4 cm, 속도 6 m/s. 갈라져 나가는 두 물막의 속도 6 m/s. 쐐기를 붙잡는 힘 $F$ = 124 N(깊이 1 m당). 정상 유동</td></tr>
+<tr><td>구할 것</td><td>쐐기의 꼭지각 $\theta$</td></tr>
+<tr><td>쓰는 식</td><td>질량 보존(§28), $x$ 방향 운동량 식(§31), 꺾이는 분류의 성분 나누기(§34 예제 3.8)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>들어오는 물막의 두께 4 cm, 속도 6 m/s(수평). 나가는 두 물막은 쐐기의 위아래 면을 따라 6 m/s로 나간다. $\theta$는 쐐기 꼭지의 전체 각이라, 각 물막은 수평에서 $\theta/2$만큼 꺾인다. 힘 $F$는 왼쪽을 향한다.</td></tr>
+<tr><td>찾아야 하는 값</td><td>20 °C 물의 밀도. 교재(White) 표 A.1에서 $\rho$ = 998 kg/m³</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<rect x="250" y="40" width="300" height="200" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="470" y="258" fill="#c0392b" font-size="12">검사체적</text>
+<path d="M330,140 L500,64 L500,216 z" fill="#d9dee7" stroke="#1f2430"/>
+<text x="440" y="146" fill="#1f2430" font-size="12">쐐기</text>
+<line x1="60" y1="140" x2="322" y2="140" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="60" y="128" fill="#2563a8">들어옴: 6 m/s, 두께 4 cm</text>
+<line x1="420" y1="96" x2="600" y2="16" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="560" y="44" fill="#2563a8">6 m/s</text>
+<line x1="420" y1="184" x2="600" y2="264" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="600" y="246" fill="#2563a8">6 m/s</text>
+<line x1="330" y1="140" x2="420" y2="140" stroke="#8a93a3" stroke-dasharray="3 3"/>
+<path d="M380,140 A50,50 0 0 0 375.7,119.7" fill="none" stroke="#1f2430"/>
+<text x="386" y="130" fill="#1f2430" font-size="12">θ/2</text>
+<path d="M380,140 A50,50 0 0 1 375.7,160.3" fill="none" stroke="#1f2430"/>
+<text x="386" y="160" fill="#1f2430" font-size="12">θ/2</text>
+<line x1="630" y1="140" x2="560" y2="140" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="572" y="128" fill="#c0392b">F = 124 N/m</text>
+<line x1="40" y1="250" x2="80" y2="250" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="84" y="254" fill="#1f2430" font-size="12">x</text>
+<line x1="40" y1="250" x2="40" y2="214" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="46" y="218" fill="#1f2430" font-size="12">y</text>
+</svg>
+<figcaption>검사체적(빨간 점선)은 쐐기와 그 주변의 물을 함께 감싼다. 물막은 수평으로 들어와 위아래로 θ/2씩 꺾여 나간다. 검사체적이 받는 x 방향 바깥 힘은 쐐기를 붙잡는 힘 F 하나다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적과 좌표.</b> 쐐기와 쐐기 주변의 물을 함께 감싼다(그림의 빨간 점선). 입구는 왼쪽의 물막 하나, 출구는 위아래 물막 둘이다. 흐름 방향(오른쪽)을 $+x$, 위를 $+y$로 잡는다. 모든 양은 종이면 깊이 1 m당으로 계산한다.</li>
+<li><b>질량 보존.</b> 정상 유동이다(§28). 들어오는 질량 유량은 (밀도) × (속도) × (넓이)이고, 넓이는 두께 0.04 m × 깊이 1 m다. 물막의 속도를 $V$ = 6 m/s, 넓이를 $A$ = 0.04 m × 1 m라 하자.
+$$\dot m = \rho V A = 998 \times 6 \times (0.04 \times 1) = 239.52\ \text{kg/s}$$
+위아래는 대칭이므로 각 출구로 $\dot m/2$씩 나간다.</li>
+<li><b>각 흐름의 $x$ 성분.</b> 나가는 물막은 수평에서 $\theta/2$만큼 꺾이고 빠르기는 6 m/s 그대로다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>$x$ 성분 $u$</th></tr></thead>
+<tbody><tr><td>입구</td><td>$\dot m$</td><td>$V$</td></tr>
+<tr><td>위 출구</td><td>$\dot m/2$</td><td>$V\cos(\theta/2)$</td></tr>
+<tr><td>아래 출구</td><td>$\dot m/2$</td><td>$V\cos(\theta/2)$</td></tr></tbody></table></div>
+$y$ 성분은 위 출구가 $+V\sin(\theta/2)$, 아래 출구가 $-V\sin(\theta/2)$라 서로 지워진다. 그래서 $y$ 방향 힘은 0이고 $x$ 방향만 풀면 된다.</li>
+<li><b>$x$ 방향 힘.</b> 모든 면의 압력은 대기압이라 상쇄된다(§33). 무게는 $x$ 방향 힘이 아니다. 남는 바깥 힘은 쐐기를 붙잡는 힘이고, 그림처럼 왼쪽을 향하므로 $-F$로 쓴다.</li>
+<li><b>$x$ 방향 운동량 식.</b>
+$$\sum F_x = \sum(\dot m\,u)_{out} - \sum(\dot m\,u)_{in}$$
+$$-F = 2 \times \frac{\dot m}{2}V\cos\frac{\theta}{2} - \dot m V$$
+오른쪽을 $\dot mV$로 묶는다.
+$$-F = -\dot m V\left(1 - \cos\frac{\theta}{2}\right)$$
+$$F = \dot m V\left(1 - \cos\frac{\theta}{2}\right)$$</li>
+<li><b>숫자를 넣는다.</b> $\dot mV = 239.52 \times 6 = 1437.1$ N이다.
+$$124 = 1437.1\left(1 - \cos\frac{\theta}{2}\right)$$
+양변을 1437.1로 나눈다.
+$$1 - \cos\frac{\theta}{2} = \frac{124}{1437.1} = 0.08628$$
+$$\cos\frac{\theta}{2} = 0.91372$$
+$$\frac{\theta}{2} = \cos^{-1}(0.91372) = 23.98^\circ$$
+$$\theta = 47.95^\circ \approx 48^\circ$$</li>
+</ol>
+<p class="ans"><b>답</b> $\theta \approx 48^\circ$ (각 물막은 수평에서 약 24°씩 꺾인다)</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>극한.</b> $\theta = 0$이면 물막이 꺾이지 않으므로 $F = 0$이다. $\theta = 180^\circ$(쐐기가 평판)이면 $\cos 90^\circ = 0$이라 $F = \dot mV$ = 1437 N이다. 124 N은 그 사이의 작은 값이라 각도 작게 나온 것이 맞다.</p>
+<p><b>단위.</b> $\dot mV$는 (kg/s)(m/s) = N이다. 깊이 1 m당이므로 N/m로 읽는다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>꺾인 각을 $\theta$로 쓴다.</b> $\theta$는 쐐기 꼭지의 전체 각이다. 물막 하나가 꺾이는 각은 그 절반 $\theta/2$다. $\theta$를 그대로 쓰면 답이 24°로 절반이 된다.</p>
+<p><b>넓이에 깊이를 빠뜨린다.</b> 힘이 “깊이 1 m당”으로 주어졌으므로 넓이도 두께 × 1 m로 잡는다. 두께 4 cm = 0.04 m로 바꾼다.</p></div>
+</div>

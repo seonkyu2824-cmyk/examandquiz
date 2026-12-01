@@ -173,3 +173,109 @@ textarea.essay {
 .quiz-footer { padding: 8px 0 56px; }
 .summary .score { margin: 0 0 4px; font-size: 1.2rem; font-weight: 700; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+
+/* ---------- 수식 (KaTeX) ---------- */
+.katex { font-size: 1.05em; }
+.katex-display { margin: 0.6em 0; overflow-x: auto; overflow-y: hidden; padding: 2px 0; -webkit-overflow-scrolling: touch; }
+
+/* ---------- HTML 조각 세트 (v2) ---------- */
+/* 문항 바로 가기 */
+.jump { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 14px; }
+.jump a {
+  padding: 2px 7px; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--surface); font-size: 0.8rem; text-decoration: none; color: var(--text);
+}
+.jump a:hover, .jump a:focus-visible { border-color: var(--accent); outline: none; }
+.jump a.seen { border-color: var(--accent); }
+.jump a.right { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
+.jump a.wrong { background: var(--ng-bg); border-color: var(--ng); color: var(--ng); }
+
+.q-html { scroll-margin-top: 8px; }
+.q-label { font-weight: 700; color: var(--accent); }
+.q-topic { color: var(--muted); font-size: 0.9rem; }
+.badge.exam-badge { margin-left: 0; color: var(--ng); background: var(--ng-bg); }
+.q-html .q-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+.self-mark { display: flex; gap: 6px; align-items: center; }
+.self-mark[hidden] { display: none; }
+.self-mark .hint { margin: 0 4px 0 0; }
+.self-mark .mark-ok.on { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); font-weight: 700; }
+.self-mark .mark-ng.on { background: var(--ng-bg); border-color: var(--ng); color: var(--ng); font-weight: 700; }
+.q.q-html.done:not(.right):not(.wrong) { border-left: 4px solid var(--accent); }
+.frag-preamble { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* 조각 안: 범위를 .frag 아래로 좁힌다 */
+.frag { min-width: 0; overflow-wrap: break-word; line-height: 1.65; }
+.frag p { margin: 0.45em 0; }
+.frag img { max-width: 100%; height: auto; }
+.frag .c { text-align: center; }
+.frag .bl {
+  display: inline-block; margin: 0 6px 2px 0;
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 0.03em; color: var(--muted);
+}
+
+/* 원문(교재 스캔, 시험지): 밝은 종이색을 고정해 어두운 모드에서도 그대로 읽힌다 */
+.frag .q-orig {
+  background: #f7f7f3; color: #1f2430;
+  border: 1px solid #d9d7cc; border-radius: 8px; padding: 10px 14px;
+  overflow-x: auto;
+}
+.frag .q-orig.crop { padding: 8px; text-align: center; }
+.frag .q-orig.exam { border-left: 4px solid #8a93a3; }
+.frag .q-orig.exam p { margin: 0.5em 0; }
+.frag .q-orig img.jeq { vertical-align: middle; max-width: none; }
+.frag .q-orig.exam img.jfig { max-width: 100%; }
+
+/* 추가로 주어지는 값(원문에 없음) */
+.frag .q-extra {
+  margin: 10px 0; padding: 6px 12px;
+  background: var(--warn-bg); border: 1px dashed var(--warn); border-radius: 8px;
+}
+.frag .q-extra .bl { color: var(--warn); }
+.frag .q-extra p { margin: 4px 0; }
+
+/* 번역 */
+.frag .kr {
+  margin: 0 0 12px; padding: 8px 12px;
+  background: var(--soft); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0;
+}
+.frag .kr .bl { color: var(--accent); }
+
+/* 표 */
+.frag .tbl-wrap { overflow-x: auto; margin: 10px 0; -webkit-overflow-scrolling: touch; }
+.frag table { border-collapse: collapse; font-size: 0.92rem; }
+.frag table.gv { width: 100%; }
+.frag th, .frag td { border: 1px solid var(--line); padding: 5px 8px; vertical-align: top; text-align: left; }
+.frag th { background: var(--soft); }
+.frag table.gv td:first-child { white-space: nowrap; font-weight: 600; color: var(--muted); background: var(--soft); }
+
+/* 풀이 */
+.s-frag { border-top: 1px dashed var(--line); }
+.frag .psol { margin-top: 12px; }
+.frag .sl { margin: 14px 0 4px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; color: var(--accent); }
+.frag figure.sv {
+  margin: 8px 0; padding: 6px; background: #fff; border-radius: 8px;
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+}
+.frag figure.sv svg { display: block; width: 100%; min-width: 480px; max-width: 720px; height: auto; margin: 0 auto; }
+.frag figure.sv figcaption { font-size: 0.8rem; color: #5a6270; margin-top: 4px; }
+.frag ol.steps { margin: 0.4em 0 0; padding: 0; list-style: none; counter-reset: s; }
+.frag ol.steps > li { position: relative; padding: 0.15em 0 0.15em 30px; margin: 0.35em 0; counter-increment: s; }
+.frag ol.steps > li::before {
+  content: counter(s); position: absolute; left: 0; top: 0.2em;
+  width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center;
+  font-size: 0.72rem; font-weight: 600; color: var(--accent); border: 1px solid var(--accent);
+}
+.frag .ans {
+  margin: 12px 0; padding: 8px 12px;
+  background: var(--ok-bg); border-left: 4px solid var(--ok); border-radius: 0 8px 8px 0;
+}
+.frag .ans b:first-child { color: var(--ok); margin-right: 6px; }
+.frag .box { margin: 12px 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; }
+.frag .box.note { background: var(--soft); }
+.frag .box p { margin: 0.35em 0; }
+
+@media (max-width: 480px) {
+  .q { padding: 12px; }
+  .frag .q-orig { padding: 8px; }
+  .frag ol.steps > li { padding-left: 26px; }
+}

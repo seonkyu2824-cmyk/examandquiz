@@ -1,0 +1,94 @@
+<!-- P1.52 · White P1.52 · 점성 — 기름 위 벨트의 구동 동력 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 P1.52의 벨트는 일정한 속도 $V$로 움직이며, 그림처럼 점성계수 $\mu$인 기름이 담긴 탱크의 윗면을 스치고 지나간다. 기름 속의 속도 분포가 직선이라고 가정하고, 벨트를 움직이는 데 필요한 동력 $P$를 $(h, L, V, b, \mu)$의 함수로 나타내는 간단한 식을 세워라. 벨트가 20 °C의 SAE 30W 오일 위를 2.5 m/s로 움직이고 $L$ = 2 m, $b$ = 60 cm, $h$ = 3 cm일 때 필요한 벨트 구동 동력 $P$는 몇 W인가?</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>20 °C SAE 30W 오일의 점성계수 $\mu$ = 0.29 kg/(m·s) (White 표 A.3).</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>벨트 속도 $V$ = 2.5 m/s, 기름에 닿는 길이 $L$ = 2 m, 벨트 폭 $b$ = 60 cm, 기름 깊이 $h$ = 3 cm, 기름은 20 °C의 SAE 30W 오일</td></tr>
+<tr><td>구할 것</td><td>동력 $P$를 $h$, $L$, $V$, $b$, $\mu$로 나타낸 식, 그리고 그 값[W]</td></tr>
+<tr><td>쓰는 식</td><td>뉴턴의 점성 법칙 $\tau = \mu\,du/dy$(§13), 얇은 막의 전단력 $F = \mu VA/h$(§15), 동력 = 힘 × 속도</td></tr>
+<tr><td>찾아야 하는 값</td><td>기름의 점성계수 $\mu$. 교재(White) 표 A.3(20 °C, 1 atm의 액체)의 SAE 30W oil 값 $\mu$ = 0.29 kg/(m·s). 표 1.4의 SAE 30 oil 값도 0.29 kg/(m·s)로 같다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<text x="20" y="22" font-weight="700" fill="#1f2430">(가) 벨트가 받는 힘</text>
+<circle cx="50" cy="80" r="16" fill="#fff" stroke="#1f2430"/>
+<circle cx="320" cy="80" r="16" fill="#fff" stroke="#1f2430"/>
+<line x1="50" y1="64" x2="320" y2="64" stroke="#1f2430" stroke-width="2"/>
+<line x1="50" y1="96" x2="320" y2="96" stroke="#1f2430" stroke-width="3"/>
+<line x1="220" y1="54" x2="160" y2="54" stroke="#1f2430" stroke-width="2" marker-end="url(#mk-k)"/>
+<text x="226" y="58" fill="#5b6472" font-size="12">윗벨트</text>
+<line x1="110" y1="84" x2="180" y2="84" stroke="#1f2430" stroke-width="2" marker-end="url(#mk-k)"/>
+<text x="186" y="88" fill="#1f2430" font-size="12">V (아랫벨트)</text>
+<rect x="80" y="98" width="210" height="76" fill="#fbf1cf"/>
+<line x1="76" y1="96" x2="76" y2="178" stroke="#1f2430" stroke-width="2"/>
+<line x1="294" y1="96" x2="294" y2="178" stroke="#1f2430" stroke-width="2"/>
+<line x1="76" y1="178" x2="294" y2="178" stroke="#1f2430" stroke-width="2"/>
+<text x="100" y="152" fill="#1f2430" font-size="12">기름 (μ)</text>
+<line x1="270" y1="100" x2="270" y2="174" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="250" y="142" fill="#1f2430">h</text>
+<line x1="80" y1="196" x2="290" y2="196" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="180" y="214" fill="#1f2430">L</text>
+<line x1="230" y1="112" x2="160" y2="112" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="120" y="126" fill="#c0392b" font-size="12">τ·bL (붙잡는 힘)</text>
+<text x="20" y="244" fill="#5b6472" font-size="12">벨트 폭 b는 종이면에 수직인 방향의 길이다</text>
+
+<line x1="360" y1="14" x2="360" y2="252" stroke="#d9dee7"/>
+
+<text x="380" y="22" font-weight="700" fill="#1f2430">(나) 기름 속의 속도</text>
+<rect x="400" y="56" width="280" height="12" fill="#1f2430"/>
+<text x="560" y="50" fill="#1f2430" font-size="12">벨트: 속도 V</text>
+<rect x="400" y="68" width="280" height="110" fill="#fbf1cf"/>
+<line x1="400" y1="178" x2="680" y2="178" stroke="#1f2430" stroke-width="2"/>
+<text x="560" y="198" fill="#1f2430" font-size="12">탱크 바닥: 속도 0</text>
+<line x1="440" y1="68" x2="440" y2="178" stroke="#1f2430"/>
+<line x1="440" y1="76" x2="536" y2="76" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="440" y1="104" x2="510" y2="104" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="440" y1="132" x2="483" y2="132" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="440" y1="160" x2="457" y2="160" stroke="#2563a8" stroke-width="2" marker-end="url(#mk-b)"/>
+<line x1="440" y1="178" x2="544" y2="68" stroke="#2563a8" stroke-dasharray="4 3"/>
+<line x1="660" y1="70" x2="660" y2="176" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="640" y="128" fill="#1f2430">h</text>
+<text x="380" y="232" fill="#5b6472" font-size="12">속도가 0에서 V까지 직선으로 변한다. 기울기는 V/h</text>
+</svg>
+<figcaption>(가) 기름에 닿는 아랫벨트는 오른쪽으로 V로 움직이고, 기름은 그 아랫면 전체(넓이 bL)에서 벨트를 왼쪽으로 붙잡는다. (나) 깊이 h 사이에서 기름의 속도는 0에서 V까지 직선으로 변한다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>면에 닿은 기름의 속도.</b> no-slip 조건에 따라(§15) 탱크 바닥에 닿은 기름은 속도가 0이고, 벨트 아랫면에 닿은 기름은 벨트와 같은 $V$로 움직인다.</li>
+<li><b>속도 구배.</b> 속도 분포가 직선이므로 깊이 $h$ 사이 어디서나 기울기가 같다. 기름 속 속도를 $u$, 탱크 바닥에서 위로 잰 거리를 $y$라 하면 기울기는 $du/dy$다.
+$$\frac{du}{dy} = \frac{V - 0}{h} = \frac{V}{h}$$</li>
+<li><b>전단 응력.</b> 뉴턴의 점성 법칙(§13)에 넣는다.
+$$\tau = \mu\frac{du}{dy} = \frac{\mu V}{h}$$</li>
+<li><b>전단력.</b> 벨트가 기름에 닿는 면은 길이 $L$, 폭 $b$인 직사각형이므로 넓이가 $bL$이다. 응력에 넓이를 곱하면 힘이 된다. 이 힘은 벨트의 운동을 막는 방향을 향한다.
+$$F = \tau\,(bL) = \frac{\mu V b L}{h}$$
+벨트가 일정한 속도로 움직이려면 구동 장치가 이 힘만큼 벨트를 끌어야 한다.</li>
+<li><b>동력.</b> 일은 힘 × 거리이고(열역학 강의), 동력은 단위 시간당 일이다. 단위 시간당 움직인 거리가 속도이므로 동력은 힘 × 속도다.
+$$P = F V$$
+4단계의 $F$를 넣는다.
+$$P = \frac{\mu V b L}{h}\times V = \frac{\mu V^2 b L}{h}$$</li>
+<li><b>단위를 맞춘다.</b>
+<div class="tbl-wrap"><table>
+<thead><tr><th>양</th><th>주어진 값</th><th>바꾼 값</th></tr></thead>
+<tbody><tr><td>점성계수 $\mu$</td><td>20 °C SAE 30W (표 A.3)</td><td>0.29 kg/(m·s)</td></tr>
+<tr><td>속도 $V$</td><td>2.5 m/s</td><td>2.5 m/s</td></tr>
+<tr><td>폭 $b$</td><td>60 cm</td><td>0.60 m</td></tr>
+<tr><td>길이 $L$</td><td>2 m</td><td>2 m</td></tr>
+<tr><td>깊이 $h$</td><td>3 cm</td><td>0.03 m</td></tr></tbody></table></div></li>
+<li><b>숫자를 넣는다.</b> 분자부터 계산한다. $V^2 = 6.25$ m²/s²이다.
+$$\mu V^2 b L = 0.29 \times 6.25 \times 0.60 \times 2 = 2.175\ \text{kg·m}^2/\text{s}^3$$
+$h$로 나눈다.
+$$P = \frac{2.175}{0.03} = 72.5\ \text{W}$$
+참고로 끄는 힘은 $F = P/V = 72.5/2.5 = 29.0$ N이다.</li>
+</ol>
+<p class="ans"><b>답</b> $P = \dfrac{\mu V^2 b L}{h}$, 약 72.5 W (끄는 힘은 약 29 N)</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>단위.</b> $\mu V^2 bL/h$는 kg/(m·s) × m²/s² × m × m ÷ m = kg·m²/s³이다. W = J/s = N·m/s = kg·m²/s³이므로 동력의 단위가 맞다.</p>
+<p><b>경향.</b> 동력은 $V^2$에 비례한다. 속도를 두 배로 하면 힘이 두 배, 그 힘으로 두 배 빨리 움직이므로 동력은 네 배다. 기름이 깊을수록($h$가 클수록) 속도 구배가 작아져 동력이 줄어든다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>넓이에 $b$를 빼먹는다.</b> 그림은 옆에서 본 단면이라 폭 $b$가 보이지 않는다. 접촉 면적은 $L$이 아니라 $bL$이다.</p>
+<p><b>단위를 섞어 넣는다.</b> 3 cm = 0.03 m, 60 cm = 0.60 m로 모두 바꾼 뒤 넣는다. 다른 값은 m로 넣고 $h$만 3(cm)으로 넣으면 $h$가 분모에 있어 답이 100배 작게 나온다. $b$와 $h$를 둘 다 cm로 넣으면 우연히 상쇄되지만, 단위가 섞인 식은 믿을 수 없으니 처음부터 SI 단위로 맞춘다.</p>
+<p><b>힘과 동력을 헷갈린다.</b> 문제가 묻는 것은 동력[W]이다. $F$를 구한 뒤 $V$를 한 번 더 곱해야 한다.</p></div>
+</div>

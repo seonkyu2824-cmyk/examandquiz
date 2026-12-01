@@ -1,0 +1,67 @@
+<!-- P3.64 · 2025 기말 #1 (25점) · 선운동량 — 구멍 난 평판 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 1에서 지름 6 cm인 20 °C의 물 분류가 지름 4 cm인 구멍이 뚫린 평판을 때린다. 분류의 일부는 구멍을 지나가고, 나머지는 평판을 따라 꺾인다. 평판을 붙잡는 데 필요한 수평 힘을 구하라.</p>
+<p>* 20 °C 물의 밀도 $\rho_w$ = 998 kg/m³</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>들어오는 분류: $D_1$ = 6 cm, 25 m/s. 구멍을 지나는 분류: $D_2$ = 4 cm, 25 m/s. 물 20 °C, $\rho_w$ = 998 kg/m³. 평판은 고정</td></tr>
+<tr><td>구할 것</td><td>평판을 붙잡는 수평 힘 $F$[N]</td></tr>
+<tr><td>쓰는 식</td><td>질량 보존(§28), $x$ 방향 운동량 식(§31), 압력 상쇄(§33). 평판에 수직으로 부딪히는 분류(§34 예제 3.8의 90° 경우)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>들어오는 분류는 수평으로 오른쪽을 향한다. 구멍을 지난 분류도 수평으로 25 m/s다. 꺾인 물은 평판을 따라 위아래(연직)로 나간다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<rect x="240" y="40" width="280" height="190" fill="none" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="246" y="58" fill="#c0392b" font-size="12">검사체적</text>
+<line x1="60" y1="135" x2="390" y2="135" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="60" y="118" fill="#2563a8">① D<tspan dy="4" font-size="10">1</tspan><tspan dy="-4"> = 6 cm, 25 m/s</tspan></text>
+<rect x="400" y="60" width="14" height="60" fill="#8a93a3" stroke="#1f2430"/>
+<rect x="400" y="150" width="14" height="60" fill="#8a93a3" stroke="#1f2430"/>
+<text x="420" y="76" fill="#1f2430" font-size="12">평판</text>
+<text x="420" y="146" fill="#5b6472" font-size="11">구멍</text>
+<line x1="414" y1="135" x2="640" y2="135" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="540" y="124" fill="#2563a8">② D<tspan dy="4" font-size="10">2</tspan><tspan dy="-4"> = 4 cm, 25 m/s</tspan></text>
+<line x1="392" y1="124" x2="392" y2="26" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<line x1="392" y1="146" x2="392" y2="246" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="290" y="30" fill="#2563a8" font-size="12">③ 꺾인 물</text>
+<text x="290" y="250" fill="#2563a8" font-size="12">③ 꺾인 물</text>
+<line x1="500" y1="190" x2="420" y2="190" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="430" y="214" fill="#c0392b">F (붙잡는 힘)</text>
+<line x1="40" y1="250" x2="80" y2="250" stroke="#1f2430" marker-end="url(#mk-k)"/><text x="84" y="254" fill="#1f2430" font-size="12">x</text>
+</svg>
+<figcaption>평판과 그 앞의 물을 감싼 검사체적(빨간 점선). 분류 ①이 들어와 일부(②)는 구멍을 그대로 지나가고, 나머지(③)는 평판을 따라 위아래로 나간다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>검사체적과 좌표.</b> 평판과 그 앞의 물을 감싸고, 평판을 붙잡는 지지대를 자르도록 잡는다(그림의 빨간 점선). 입구는 분류 ①, 출구는 구멍을 지난 분류 ②와 꺾여 나가는 물 ③이다. 오른쪽을 $+x$로 잡고, 붙잡는 힘을 $-F$로 둔다.</li>
+<li><b>구멍을 지나는 분류의 속도.</b> 그림이 25 m/s로 준다. 이 속도를 $V$ = 25 m/s로 쓴다. 구멍을 지나는 물은 평판에 닿지 않아 힘을 받지 않으므로, 대기 중에서 속도가 그대로라는 것과도 맞다(§2: 힘이 없으면 운동량이 변하지 않는다).</li>
+<li><b>질량 유량.</b>
+$$A_1 = \frac{\pi(0.06)^2}{4} = 2.827\times10^{-3}\ \text{m}^2, \qquad A_2 = \frac{\pi(0.04)^2}{4} = 1.257\times10^{-3}\ \text{m}^2$$
+$$\dot m_1 = \rho_w A_1V = 998 \times 2.827\times10^{-3} \times 25 = 70.54\ \text{kg/s}$$
+$$\dot m_2 = \rho_w A_2V = 998 \times 1.257\times10^{-3} \times 25 = 31.35\ \text{kg/s}$$
+정상 유동이므로(§28) 나머지가 ③으로 나간다.
+$$\dot m_3 = \dot m_1 - \dot m_2 = 39.19\ \text{kg/s}$$</li>
+<li><b>각 흐름의 $x$ 성분.</b>
+<div class="tbl-wrap"><table>
+<thead><tr><th>흐름</th><th>질량 유량</th><th>$x$ 성분 $u$</th></tr></thead>
+<tbody><tr><td>입구 ①</td><td>70.54 kg/s</td><td>+25 m/s</td></tr>
+<tr><td>출구 ②(구멍)</td><td>31.35 kg/s</td><td>+25 m/s</td></tr>
+<tr><td>출구 ③(꺾인 물)</td><td>39.19 kg/s</td><td>0</td></tr></tbody></table></div></li>
+<li><b>$x$ 방향 운동량 식.</b> 압력은 모두 대기압이라 상쇄된다(§33). $x$ 방향 바깥 힘은 $-F$뿐이다.
+$$\sum F_x = \sum(\dot m\,u)_{out} - \sum(\dot m\,u)_{in}$$
+$$-F = \dot m_2 V + \dot m_3 \times 0 - \dot m_1 V$$
+$$F = (\dot m_1 - \dot m_2)V = \rho_w(A_1 - A_2)V^2$$</li>
+<li><b>숫자를 넣는다.</b>
+$$F = (70.54 - 31.35) \times 25 = 39.19 \times 25 = 979.8\ \text{N}$$</li>
+</ol>
+<p class="ans"><b>답</b> $F = \rho_w(A_1 - A_2)V^2 \approx 980$ N, 분류를 거스르는 방향(왼쪽)으로 평판을 붙잡는다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>극한.</b> 구멍이 없으면($A_2 = 0$) $F = \rho_w A_1V^2$ = 1764 N으로 J2023-2와 같은 꼴이다. 구멍이 분류만큼 크면($A_2 = A_1$) 물이 그냥 지나가 $F = 0$이다. 980 N은 그 사이다.</p>
+<p><b>단위.</b> (kg/s)(m/s) = N이다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>구멍을 지나는 분류를 빠뜨린다.</b> 구멍을 지나는 물은 운동량을 그대로 가지고 나가므로 평판에 힘을 주지 않는다. 평판에 힘을 주는 것은 꺾인 물 ③뿐이다. 그래서 넓이가 $A_1 - A_2$로 들어간다.</p>
+<p><b>넓이 차를 지름 차로 계산한다.</b> $A_1 - A_2 = \frac{\pi}{4}(D_1^2 - D_2^2)$이지 $\frac{\pi}{4}(D_1 - D_2)^2$이 아니다.</p></div>
+</div>
