@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>문제 풀기 · 시험 문제 풀이</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <p class="crumb"><a id="back" href="index.html">← 과목</a></p>
+  <h1 id="title">불러오는 중…</h1>
+  <p class="sub" id="sub"></p>
+</header>
+<main>
+  <div id="mode"></div>
+  <ol id="items" class="items"></ol>
+  <section id="footer" class="quiz-footer" hidden>
+    <div id="summary" class="summary" aria-live="polite"></div>
+    <div class="actions">
+      <button type="button" id="grade-all" class="btn primary">전체 채점</button>
+      <button type="button" id="retry-wrong" class="btn">틀린 문항만 다시 풀기</button>
+      <button type="button" id="reset" class="btn">다시 풀기</button>
+    </div>
+  </section>
+  <noscript><p>이 사이트는 자바스크립트가 켜져 있어야 합니다.</p></noscript>
+</main>
+<script src="data/subjects.js"></script>
+<script src="js/common.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>

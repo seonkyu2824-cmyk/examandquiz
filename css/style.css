@@ -5,6 +5,13 @@
   --muted: #667080;
   --line: #dfe3e8;
   --accent: #1f5fbf;
+  --ok: #1d7a3e;
+  --ok-bg: #e7f5ec;
+  --ng: #b42318;
+  --ng-bg: #fdecea;
+  --warn: #8a5a00;
+  --warn-bg: #fff4d6;
+  --soft: #eef1f5;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -14,6 +21,13 @@
     --muted: #98a1ad;
     --line: #2e343c;
     --accent: #7fb0f5;
+    --ok: #6fd39a;
+    --ok-bg: #16301f;
+    --ng: #ff8a80;
+    --ng-bg: #3a1c1a;
+    --warn: #f3c969;
+    --warn-bg: #3a2f12;
+    --soft: #252a31;
   }
 }
 * { box-sizing: border-box; }
@@ -55,3 +69,107 @@ a.card:hover, a.card:focus-visible { border-color: var(--accent); outline: none;
 .meta { margin: 0; display: flex; justify-content: space-between; gap: 8px; font-size: 0.9rem; color: var(--muted); }
 a.card .count { color: var(--accent); font-weight: 600; }
 .card.empty h2 { color: var(--muted); }
+
+/* ---------- 공통 ---------- */
+a { color: var(--accent); }
+.crumb { margin: 0 0 8px; font-size: 0.95rem; }
+.crumb a { text-decoration: none; }
+.notice { color: var(--muted); list-style: none; }
+.hint { margin: 4px 0; color: var(--muted); font-size: 0.9rem; }
+.badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  vertical-align: middle;
+}
+.badge.warn { color: var(--warn); background: var(--warn-bg); }
+.btn {
+  font: inherit;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+.btn:hover, .btn:focus-visible { border-color: var(--accent); outline: none; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--surface); font-weight: 600; }
+.btn.small { padding: 4px 10px; font-size: 0.9rem; }
+
+/* ---------- 과목 화면 ---------- */
+.group { margin-bottom: 28px; }
+.group-title { font-size: 1rem; color: var(--muted); margin: 0 0 10px; }
+.sets { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.set-card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.set-card .note { margin: 0 0 8px; color: var(--muted); font-size: 0.9rem; }
+.set-card .last { color: var(--text); }
+
+/* ---------- 풀기 화면 ---------- */
+.items { list-style: none; margin: 0; padding: 0; }
+.q {
+  margin: 0 0 14px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  min-width: 0;
+}
+.q.right { border-left: 4px solid var(--ok); }
+.q.wrong { border-left: 4px solid var(--ng); }
+.q-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; margin-bottom: 8px; }
+.q-no { font-weight: 700; }
+.q-type { color: var(--muted); font-size: 0.85rem; }
+.rich p { margin: 0 0 10px; }
+.rich p:last-child { margin-bottom: 0; }
+.rich-list { margin: 0 0 10px; padding-left: 1.3em; }
+.table-wrap { overflow-x: auto; margin: 0 0 10px; -webkit-overflow-scrolling: touch; }
+.table-wrap table { border-collapse: collapse; font-size: 0.92rem; }
+.table-wrap th, .table-wrap td { border: 1px solid var(--line); padding: 5px 9px; text-align: left; vertical-align: top; }
+.table-wrap th { background: var(--soft); white-space: nowrap; }
+.q-input { margin-top: 12px; }
+.choice {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  padding: 8px 10px;
+  margin: 0 0 6px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.choice input { margin: 4px 0 0; flex: none; }
+.choice-no { flex: none; }
+.choice-text { min-width: 0; overflow-wrap: anywhere; }
+.choice.is-answer { border-color: var(--ok); background: var(--ok-bg); }
+.choice.is-wrong { border-color: var(--ng); background: var(--ng-bg); }
+.ox-row { display: flex; gap: 10px; }
+.choice.ox { flex: 1; justify-content: center; font-weight: 700; font-size: 1.1rem; }
+textarea.essay {
+  width: 100%;
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  resize: vertical;
+}
+.q-actions { margin-top: 10px; }
+.sol { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--line); }
+.verdict { margin: 0 0 6px; font-weight: 700; }
+.verdict.ok { color: var(--ok); }
+.verdict.ng { color: var(--ng); }
+.answer { margin: 0 0 10px; font-weight: 600; }
+.sol-sec { margin: 0 0 10px; }
+.sol-sec h4 { margin: 0 0 4px; font-size: 0.9rem; color: var(--muted); }
+.category { margin: 0; font-size: 0.88rem; color: var(--muted); }
+.mode-bar {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between;
+  margin: 0 0 12px; padding: 8px 12px; border-radius: 8px; background: var(--warn-bg); color: var(--warn);
+}
+.quiz-footer { padding: 8px 0 56px; }
+.summary .score { margin: 0 0 4px; font-size: 1.2rem; font-weight: 700; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
