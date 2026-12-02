@@ -30,5 +30,14 @@ window.EXAM_SUBJECTS = [
       count: 20, verified: true, note: "범위 5~10장. 11장은 들어 있지 않습니다." }
   ] },
   { id: "circuits", name: "전자전기공학실험", examDate: null, sets: [] },
-  { id: "dataai", name: "데이터분석과AI기초", examDate: "2026-12-12", sets: [] }
+  { id: "dataai", name: "데이터분석과AI기초", examDate: "2026-12-12", sets: [
+    { id: "mock-01", title: "1회 모의고사 (범위: 1~11주차)", group: "모의고사",
+      count: 24, verified: true, note: "시간 50분, 100점. T/F 12, 모두 고르기 4, 빈칸·실행 결과·계산 8문항." },
+    { id: "mock-02", title: "2회 모의고사 (범위: 1~13주차)", group: "모의고사",
+      count: 24, verified: true, note: "시간 50분, 100점. T/F 12, 모두 고르기 4, 빈칸·실행 결과·계산 8문항." },
+    { id: "calc", title: "계산 연습 18문제 (혼동행렬 10, 회귀 5, IQR 3)", group: "유형별 연습",
+      count: 18, verified: true, note: "스스로 푼 뒤 정답과 해설을 펼쳐 봅니다." },
+    { id: "output", title: "실행 결과 연습 30문제", group: "유형별 연습",
+      count: 30, verified: true, note: "코드의 출력을 스스로 적은 뒤 정답과 해설을 펼쳐 봅니다." }
+  ] }
 ];

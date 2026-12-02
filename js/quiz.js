@@ -71,9 +71,18 @@
       return true;
     }
     if (it.type === "single") return a != null && (it.answer || []).length === 1 && it.answer[0] === a;
-    if (it.type === "ox") return a != null && a === it.answer;
+    if (it.type === "ox") return a != null && a === oxAnswer(it);
     return "shown";
   }
+
+  // 형식은 "O"/"X"다. 원본이 T/F라 혹시 그대로 들어와도 같은 뜻으로 읽는다.
+  function oxAnswer(it) {
+    var v = String(it.answer == null ? "" : it.answer).trim().toUpperCase();
+    if (v === "T" || v === "TRUE") return "O";
+    if (v === "F" || v === "FALSE") return "X";
+    return v;
+  }
+  var OX_LABEL = { O: "O (참 · T)", X: "X (거짓 · F)" };
 
   // ---------- 문항 그리기 ----------
 
@@ -120,8 +129,15 @@
         });
         lab.appendChild(inp);
         lab.appendChild(el("span", "choice-no", EQ.circled(n)));
-        var t = el("span", "choice-text");
-        EQ.renderInline(text, t);
+        var t;
+        if (/\n/.test(String(text))) {
+          // 여러 줄 보기(코드 블록, 출력 결과 등)는 본문 글 규칙으로 그린다.
+          t = el("div", "choice-text rich");
+          EQ.renderRich(text, t);
+        } else {
+          t = el("span", "choice-text");
+          EQ.renderInline(text, t);
+        }
         lab.appendChild(t);
         form.appendChild(lab);
       });
@@ -140,7 +156,7 @@
           save();
         });
         lab.appendChild(inp);
-        lab.appendChild(el("span", "choice-text", v));
+        lab.appendChild(el("span", "choice-text", OX_LABEL[v]));
         row.appendChild(lab);
       });
       form.appendChild(row);
@@ -214,15 +230,17 @@
       });
       section(sol, "해설", it.explanation);
     } else if (it.type === "ox") {
-      sol.appendChild(el("p", "answer", "정답: " + it.answer));
+      var oxA = oxAnswer(it);
+      sol.appendChild(el("p", "answer", "정답: " + (OX_LABEL[oxA] || oxA)));
       li.querySelectorAll(".choice").forEach(function (lab) {
         var picked = lab.querySelector("input").checked;
-        if (lab.dataset.v === it.answer) lab.classList.add("is-answer");
+        if (lab.dataset.v === oxA) lab.classList.add("is-answer");
         else if (picked) lab.classList.add("is-wrong");
       });
       section(sol, "해설", it.explanation);
     } else {
       section(sol, "모범답안", it.modelAnswer);
+      section(sol, "해설", it.explanation); // 서술형에 해설이 따로 있으면
       section(sol, "채점 핵심", it.gradingPoints);
     }
     section(sol, "근거", it.basis);

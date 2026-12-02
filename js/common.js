@@ -91,25 +91,55 @@
     return null;
   }
 
-  // **굵게**만 해석한다. 짝이 맞지 않으면 전부 글자 그대로.
+  // 인라인 코드 `…`와 **굵게**만 해석한다.
+  // 백틱 짝이 맞지 않으면 백틱은 글자 그대로, ** 짝이 맞지 않으면 **도 글자 그대로.
+  // 코드 안의 글자(**, $ 등)는 해석하지 않는다(수식도 <code>는 건너뛴다).
   function renderInline(text, parent) {
-    var parts = String(text).split("**");
-    if (parts.length % 2 === 0) {
-      renderTextSegment(String(text), parent);
-      return;
-    }
-    for (var i = 0; i < parts.length; i++) {
-      if (!parts[i]) continue;
+    text = String(text);
+    var segs = text.split("`");
+    if (segs.length % 2 === 0) segs = [text]; // 백틱 짝이 안 맞음
+    // 코드 바깥 조각의 ** 개수가 짝수일 때만 굵게를 해석한다.
+    var stars = 0;
+    for (var s = 0; s < segs.length; s += 2) stars += segs[s].split("**").length - 1;
+    var useBold = stars % 2 === 0;
+    var bold = null; // 지금 열린 <strong>
+    for (var i = 0; i < segs.length; i++) {
+      var target = bold || parent;
       if (i % 2 === 1) {
-        var b = document.createElement("strong");
-        renderTextSegment(parts[i], b);
-        parent.appendChild(b);
-      } else {
-        renderTextSegment(parts[i], parent);
+        var code = document.createElement("code");
+        code.className = "inline-code";
+        code.textContent = segs[i];
+        target.appendChild(code);
+        continue;
+      }
+      var parts = useBold ? segs[i].split("**") : [segs[i]];
+      for (var k = 0; k < parts.length; k++) {
+        if (k > 0) {
+          if (bold) {
+            bold = null;
+          } else {
+            bold = document.createElement("strong");
+            parent.appendChild(bold);
+          }
+        }
+        if (parts[k]) renderTextSegment(parts[k], bold || parent);
       }
     }
   }
   EQ.renderInline = renderInline;
+
+  // ``` 울타리 코드 블록. 안의 글자는 공백·줄바꿈까지 그대로, 아무것도 해석하지 않는다.
+  function renderCodeBlock(lines, lang) {
+    var pre = EQ.el("pre", "code-block");
+    var code = EQ.el("code");
+    if (lang) {
+      pre.dataset.lang = lang;
+      code.className = "language-" + lang;
+    }
+    code.textContent = lines.join("\n");
+    pre.appendChild(code);
+    return pre;
+  }
 
   function splitRow(line) {
     var s = line.trim();
@@ -117,9 +147,15 @@
     if (s.slice(-1) === "|" && s.slice(-2) !== "\\|") s = s.slice(0, -1);
     var cells = [];
     var cur = "";
+    var inCode = false; // `…` 안의 |는 칸 나눔이 아니다
     for (var k = 0; k < s.length; k++) {
       var c = s.charAt(k);
-      if (c === "\\" && s.charAt(k + 1) === "|") {
+      if (c === "`") {
+        inCode = !inCode;
+        cur += c;
+      } else if (inCode) {
+        cur += c;
+      } else if (c === "\\" && s.charAt(k + 1) === "|") {
         cur += "|";
         k++;
       } else if (c === "|") {
@@ -176,6 +212,18 @@
     var para = null;
     while (i < lines.length) {
       var line = lines[i];
+      var fence = line.match(/^\s*(`{3,})\s*([\w+#.-]*)\s*$/);
+      if (fence) {
+        // 닫는 울타리(같은 길이 이상의 백틱만 있는 줄)까지. 없으면 글 끝까지.
+        var closeRe = new RegExp("^\\s*`{" + fence[1].length + ",}\\s*$");
+        var body = [];
+        i++;
+        while (i < lines.length && !closeRe.test(lines[i])) body.push(lines[i++]);
+        i++; // 닫는 줄 건너뜀
+        target.appendChild(renderCodeBlock(body, fence[2]));
+        para = null;
+        continue;
+      }
       if (/^\s*$/.test(line)) {
         para = null;
         i++;

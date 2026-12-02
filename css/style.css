@@ -310,3 +310,32 @@ textarea.essay {
   font-size: 0.9rem; font-weight: 700; color: var(--accent); background: var(--soft);
 }
 .book-size.big { color: var(--warn); background: var(--warn-bg); }
+
+/* ---------- 코드 (v1 본문 글의 ``` 블록, `인라인`) ---------- */
+.rich pre.code-block, .choice-text pre.code-block {
+  margin: 0 0 10px; padding: 10px 12px; max-width: 100%;
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+  background: var(--soft); border: 1px solid var(--line); border-radius: 8px;
+  font-size: 0.88rem; line-height: 1.5; tab-size: 4;
+}
+.rich pre.code-block code {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, "D2Coding", "Courier New", monospace;
+  white-space: pre; word-break: normal; overflow-wrap: normal; color: var(--text);
+}
+.rich code.inline-code, .choice-text code.inline-code, .table-wrap code.inline-code {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, "D2Coding", "Courier New", monospace;
+  font-size: 0.9em; padding: 0.05em 0.35em; border-radius: 4px;
+  background: var(--soft); border: 1px solid var(--line);
+  white-space: pre-wrap; overflow-wrap: anywhere;
+}
+.choice-text.rich { flex: 1; }
+.choice-text.rich p:last-child, .choice-text.rich pre:last-child { margin-bottom: 0; }
+.choice.ox .choice-text { font-size: 1rem; }
+
+/* 조각에 tbl-wrap 없이 바로 들어간 표(예: 나침반 3·13번): 표 자체를 가로 스크롤 상자로 */
+.frag > table, .frag :not(.tbl-wrap) > table {
+  display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;
+}
+/* 그래도 줄일 수 없는 것(예: 나침반 9번 풀이의 긴 줄 안 수식 (2.00 mol)(8.314 …)(273.15 K))이 있으면
+   쪽 전체가 아니라 그 문항 칸 안에서만 가로로 민다. */
+.q.q-html { overflow-x: auto; -webkit-overflow-scrolling: touch; }
