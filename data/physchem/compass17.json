@@ -3,7 +3,7 @@
   "subject": "physchem",
   "title": "나침반 17문항 (21 중간 7 · 22 퀴즈1 3 · 23 퀴즈2 1 · 21 기말 5 · 23 기말 1)",
   "verified": true,
-  "note": "나침반 5회분에서 고른 17문항입니다. 한글 문제문 아래에 영어 원문이 이어집니다. F21-3, F21-4, F21-5에는 11월 30일까지 강의하지 않은 내용이 들어 있습니다.스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "note": "나침반 5회분에서 고른 17문항입니다. 한글 문제문 아래에 영어 원문이 이어집니다. F21-3, F21-4, F21-5, F23-1에는 11월 30일까지 강의하지 않은 내용이 들어 있습니다. 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
   "format": "html",
   "base": "data/physchem/compass17/",
   "source": {
@@ -15,7 +15,7 @@
       "id": "M21-1",
       "type": "essay",
       "label": "M21-1",
-      "topic": "압축인자 Z–p 그래프(NH₃, C₂H₄, H₂)와 분자간 상호작용",
+      "topic": "압축인자 $Z$–$p$ 그래프(NH₃, C₂H₄, H₂)와 분자간 상호작용",
       "exam": {
         "year": 2021,
         "kind": "중간",
@@ -111,7 +111,7 @@
       "id": "M21-6",
       "type": "essay",
       "label": "M21-6",
-      "topic": "두 경로의 p–V 도표와 \\Delta S",
+      "topic": "두 경로의 $p$–$V$ 도표와 $\\Delta S$",
       "exam": {
         "year": 2021,
         "kind": "중간",
@@ -143,7 +143,7 @@
       "id": "Q22-4",
       "type": "essay",
       "label": "Q22-4",
-      "topic": "H₂ 2.00 mol 등온 팽창 세 가지의 q, w, \\Delta U",
+      "topic": "H₂ 2.00 mol 등온 팽창 세 가지의 $q$, $w$, $\\Delta U$",
       "exam": {
         "year": 2022,
         "kind": "퀴즈1",
@@ -175,7 +175,7 @@
       "id": "Q23-7",
       "type": "essay",
       "label": "Q23-7",
-      "topic": "Boyle 온도 위의 G_m–p 그래프",
+      "topic": "Boyle 온도 위의 $G_m$–$p$ 그래프",
       "exam": {
         "year": 2023,
         "kind": "퀴즈2",
@@ -191,7 +191,7 @@
       "id": "F21-1",
       "type": "essay",
       "label": "F21-1",
-      "topic": "Ar 21 g 세 과정의 \\Delta S, \\Delta S_{sur}, \\Delta S_{total}",
+      "topic": "Ar 21 g 세 과정의 $\\Delta S$, $\\Delta S_{sur}$, $\\Delta S_{total}$",
       "exam": {
         "year": 2021,
         "kind": "기말",
@@ -207,7 +207,7 @@
       "id": "F21-2",
       "type": "essay",
       "label": "F21-2",
-      "topic": "질산 증기압 표 — \\Delta H_{vap}와 정상 끓는점",
+      "topic": "질산 증기압 표 — $\\Delta H_{vap}$와 정상 끓는점",
       "exam": {
         "year": 2021,
         "kind": "기말",
@@ -239,7 +239,7 @@
       "id": "F21-4",
       "type": "essay",
       "label": "F21-4",
-      "topic": "\\ln K = A + B/T + C/T^2에서 400 K의 \\Delta_r S^\\circ",
+      "topic": "$\\ln K = A + B/T + C/T^2$에서 400 K의 $\\Delta_r S^\\circ$",
       "exam": {
         "year": 2021,
         "kind": "기말",
@@ -271,14 +271,14 @@
       "id": "F23-1",
       "type": "essay",
       "label": "F23-1",
-      "topic": "에탄올–물 l–g 평형: 이상 용액의 추진력, P–x 유도, 비이상 도표",
+      "topic": "에탄올–물 l–g 평형: 이상 용액의 추진력, $P$–$x$ 유도, 비이상 도표",
       "exam": {
         "year": 2023,
         "kind": "기말",
         "no": null,
         "points": null
       },
-      "lectured": true,
+      "lectured": false,
       "bodyFile": "q/F23-1.html",
       "solutionFile": "s/F23-1.html"
     }
