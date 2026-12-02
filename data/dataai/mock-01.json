@@ -87,11 +87,8 @@
       "typeLabel": "1~12. 옳으면 T, 틀리면 F를 쓰시오. (각 3점)",
       "body": "seaborn은 Matplotlib을 기반으로 한 시각화 패키지이며, `scatterplot`의 `hue` 인자는 그룹마다 점의 투명도를 달리하여 데이터 그룹을 구분한다.",
       "answer": "X",
-      "explanation": "해설 보류: 공개 여부를 확인하는 중입니다.",
-      "gradingPoints": "각 3점. T·F 또는 O·X 모두 인정",
-      "held": [
-        "explanation"
-      ]
+      "explanation": "- 바뀐 곳: `hue`는 투명도가 아니라 **색의 차이**로 데이터 그룹을 구분한다. 교안 p.16 주석: \"hue 는 색의 차이로 데이터 그룹을 구분 할 수 있음\". 투명도는 `alpha`다(8주차 강의, 카드 S52).\n- 앞 절(seaborn은 Matplotlib을 기반으로 한 시각화 패키지)은 맞다.\n- 지난 학기 함정은 \"점 크기\"였다. 크기든 투명도든 모양이든 \"색\"이 아니면 거짓이다.\n- 근거: 9주차 p.14 (카드 S27), p.16 (카드 S34)",
+      "gradingPoints": "각 3점. T·F 또는 O·X 모두 인정"
     },
     {
       "no": 10,

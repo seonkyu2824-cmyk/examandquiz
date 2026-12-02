@@ -60,11 +60,8 @@
       "typeLabel": "1~12. 옳으면 T, 틀리면 F를 쓰시오. (각 3점)",
       "body": "`sns.pairplot( iris, hue='species' )`처럼 `pairplot`에 `hue` 인자를 주면, 모든 수치형 변수 쌍의 산점도에서 종(species)이 점의 모양으로 구분된다.",
       "answer": "X",
-      "explanation": "해설 보류: 공개 여부를 확인하는 중입니다.",
-      "gradingPoints": "각 3점. T·F 또는 O·X 모두 인정",
-      "held": [
-        "explanation"
-      ]
+      "explanation": "- 바뀐 곳: \"점의 모양으로 구분\". `hue`는 **색의 차이**로 데이터 그룹을 구분하고, `pairplot`에 `hue`를 주면 **색으로** 구분된다. 지난 학기에는 \"점의 크기\", 1회에는 \"투명도\"로 바꾼 문장이 나왔다. 이번에는 \"모양\"이다. 셋 다 거짓이다.\n- 앞 절(\"모든 수치형 변수 쌍의 산점도\")은 맞다.\n- 근거: 9주차 p.16 (카드 S34), 9주차 p.21 (카드 S38), 9주차 p.20 (카드 S37)",
+      "gradingPoints": "각 3점. T·F 또는 O·X 모두 인정"
     },
     {
       "no": 7,
@@ -99,11 +96,8 @@
       "typeLabel": "1~12. 옳으면 T, 틀리면 F를 쓰시오. (각 3점)",
       "body": "`LinearRegression`의 `fit()`에 넣는 학습 데이터 X는, 독립 변수가 하나뿐이어도 `[ [163], [179], [166] ]`처럼 2차원 형식으로 넣는다.",
       "answer": "O",
-      "explanation": "해설 보류: 공개 여부를 확인하는 중입니다.",
-      "gradingPoints": "각 3점. T·F 또는 O·X 모두 인정",
-      "held": [
-        "explanation"
-      ]
+      "explanation": "- 학습 데이터 X는 **2차원 형식**이고, 다중 선형 회귀에서도 동일하다. 교안 예제가 `X = [ [163], [179], [166], [169], [171] ]`다. 교수 발언: \"2차원 형태로 넣어준다 정도만 기억해\".\n- 근거: 12주차 p.11 (카드 S37)",
+      "gradingPoints": "각 3점. T·F 또는 O·X 모두 인정"
     },
     {
       "no": 11,
@@ -201,24 +195,18 @@
       "type": "essay",
       "typeLabel": "17~18. 빈칸에 들어갈 이름을 보기에서 골라 쓰시오. (빈칸 하나당 2점)",
       "body": "타이타닉 데이터로 생존 여부를 예측하는 코드다. 오른쪽 주석이 그 줄이 하는 일이다. ( ㉠ )~( ㉣ )에 들어갈 이름을 쓰시오.\n\n```python\nimport pandas as pd\nimport seaborn as sns\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.metrics import confusion_matrix, accuracy_score\n\ntitanic = sns.load_dataset( 'titanic' )                                  # 타이타닉 데이터 불러오기\ndf_sel = titanic[ ['survived', 'pclass', 'sex', 'age', 'sibsp', 'parch', 'fare'] ].copy()   # 수치형·비중복 변수 선택\nprint( df_sel.duplicated().sum() )                                        # 중복 행 개수 확인\ndf_sel.( ㉠ )( inplace=True )                                             # unique한 1개의 행만 남기고 중복 행 제거\ndf_sel['age'] = df_sel['age'].fillna( df_sel['age'].( ㉡ )() )             # age의 결측 값을 중앙값으로 채우기\ndf_sel['sex'] = df_sel['sex'].( ㉢ )( {'male': 0, 'female': 1} )           # 딕셔너리 대응으로 성별을 0과 1로 변환\nX = df_sel.drop( 'survived', axis=1 )                                     # 독립 변수\ny = df_sel['survived']                                                    # 종속 변수\nX_train, X_test, y_train, y_test = train_test_split( X, y, test_size=0.2, random_state=42 )   # 학습 80%, 평가 20%\nmodel = LogisticRegression()\nmodel.fit( X_train, y_train )                                             # 학습용 데이터로 학습\ny_pred = model.( ㉣ )( X_test )                                           # 평가용 입력에 대한 0 또는 1 예측\ncm = confusion_matrix( y_test, y_pred )                                   # 혼동행렬\nprint( accuracy_score( y_test, y_pred ) )                                 # 정확도\n```\n\n```\n보기:  drop_duplicates   duplicated   dropna   median   mean   map   apply   predict   predict_proba   fit\n```",
-      "explanation": "해설 보류: 공개 여부를 확인하는 중입니다.",
+      "explanation": "코드는 13주차 타이타닉 흐름(p.40, p.41, p.46)과 암 진단 예시의 학습·평가(p.20)를 이은 것이다.\n\n- ㉠ `drop_duplicates`: unique한 1개의 행만 남기고 중복 행을 제거한다. 13주차 p.40 (카드 S65), 10주차 p.4 (카드 S09)\n  - `duplicated`는 중복 **여부를 확인**하는 메소드라 `inplace` 인자가 없어 오류가 난다. `dropna`는 실행은 되지만 결측 행을 지우는 것이라 주석과 맞지 않는다.\n- ㉡ `median`: age 결측 값은 **중앙값으로** 채운다. 13주차 p.40 (카드 S66, S67)\n  - `mean`도 실행은 되지만 평균값이라 주석(\"중앙값\")과 맞지 않는다. 지난 학기 17번 정답이 `fillna`, `median`이었다.\n- ㉢ `map`: 성별을 0과 1로 변환하기 위해 `map` 메소드에 딕셔너리 `{'male': 0, 'female': 1}`를 넣는다. 13주차 p.41 (카드 S68, S69)\n  - `apply`에 딕셔너리를 넣으면 함수가 아니어서 오류가 난다(`'int' object is not callable`, 실행 확인). 10주차의 `apply`는 함수를 받는다.\n- ㉣ `predict`: 학습용으로 `fit`하고, 평가용 `X_test`로 `predict`해 0 또는 1을 얻는다. 13주차 p.20 (카드 S39), 13주차 p.9 (카드 S19)\n  - `predict_proba`는 0 또는 1이 아니라 **확률**을 돌려준다(카드 S48). 그 결과를 `confusion_matrix`에 넣으면 오류가 난다. `fit(X_test)`는 정답 y가 없어 오류가 난다.",
       "modelAnswer": "㉠ `drop_duplicates` ㉡ `median` ㉢ `map` ㉣ `predict`",
-      "gradingPoints": "빈칸당 2점. 철자, 대소문자, 밑줄까지 맞아야 한다. `drop_duplicate`, `read_CSV`, `Concat`은 오답",
-      "held": [
-        "explanation"
-      ]
+      "gradingPoints": "빈칸당 2점. 철자, 대소문자, 밑줄까지 맞아야 한다. `drop_duplicate`, `read_CSV`, `Concat`은 오답"
     },
     {
       "no": 18,
       "type": "essay",
       "typeLabel": "17~18. 빈칸에 들어갈 이름을 보기에서 골라 쓰시오. (빈칸 하나당 2점)",
       "body": "두 반의 점수 CSV 파일을 정리해 하나로 합치는 코드다. 두 파일의 열은 똑같이 이름, 반, 국어, 수학이다. ( ㉠ )~( ㉢ )에 들어갈 이름을 쓰시오.\n\n```python\nimport pandas as pd\n\nclass1 = pd.( ㉠ )( 'class1.csv' )                  # CSV 파일을 읽어 데이터프레임 생성\nclass2 = pd.read_csv( 'class2.csv' )\nprint( class1.isna().sum() )                         # 열 별 결측 값 개수 확인\nclass1 = class1.( ㉡ )()                             # 결측 값이 있는 행 삭제\nclass2 = class2.fillna( 0 )                          # 결측 값을 모두 0으로 채우기\ndf = pd.( ㉢ )( [class1, class2], axis=0 )           # 공통 열 기준 결합이 아니라, 두 표를 행 방향으로 단순 연결\ndf.reset_index( inplace=True, drop=True )            # 행 인덱스 초기화\nprint( len( df ) )                                   # 합친 뒤 행 개수\nprint( df.groupby( '반' )['수학'].mean() )            # 반별 수학 평균\n```\n\n```\n보기:  read   read_csv   drop   dropna   isna   merge   concat   pivot   groupby\n```",
-      "explanation": "해설 보류: 공개 여부를 확인하는 중입니다.",
+      "explanation": "- ㉠ `read_csv`: CSV 파일을 판다스 `read_csv` 함수로 읽어 데이터프레임을 만든다. `read`라는 함수는 판다스에 없다(실행하면 `AttributeError`). 6주차 p.22 (카드 S45)\n- ㉡ `dropna`: `df.dropna()`는 결측 값이 있는 **행**을 삭제한다. 10주차 p.11 (카드 S20)\n  - `drop()`은 지울 행·열 이름을 주지 않으면 오류가 난다. `isna()`는 실행은 되지만 True/False 표를 돌려줄 뿐 행을 지우지 않는다.\n- ㉢ `concat`: `pd.concat( [df1, df2], axis=0 )`은 **행 방향**으로 **단순히** 연결한다. 7주차 p.19 (카드 S40), 7주차 p.20 (카드 S43)\n  - `merge`는 **공통 열 기준**으로 결합하는 함수라 주석과 맞지 않고, 리스트와 `axis`를 받지 않아 오류가 난다(7주차 p.21, 카드 S45). `pivot`, `groupby`도 이 자리에서는 오류가 난다.\n- 지난 학기 18번은 `read_csv`, `dropna`, `merge`였다. 이번에는 마지막 빈칸을 `concat`으로 바꿨다. 주석의 \"단순 연결\"과 \"행 방향\"이 열쇠다.",
       "modelAnswer": "㉠ `read_csv` ㉡ `dropna` ㉢ `concat`",
-      "gradingPoints": "빈칸당 2점. 철자, 대소문자, 밑줄까지 맞아야 한다. `drop_duplicate`, `read_CSV`, `Concat`은 오답",
-      "held": [
-        "explanation"
-      ]
+      "gradingPoints": "빈칸당 2점. 철자, 대소문자, 밑줄까지 맞아야 한다. `drop_duplicate`, `read_CSV`, `Concat`은 오답"
     },
     {
       "no": 19,
