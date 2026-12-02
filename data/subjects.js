@@ -26,6 +26,5 @@ window.EXAM_SUBJECTS = [
       count: 20, verified: true, note: "범위 5~10장. 11장은 들어 있지 않습니다." }
   ] },
   { id: "circuits", name: "전자전기공학실험", examDate: null, sets: [] },
-  { id: "dataai", name: "데이터분석과AI기초", examDate: "2026-12-12", sets: [] },
-  { id: "psat", name: "자료해석과상황판단", examDate: null, sets: [] }
+  { id: "dataai", name: "데이터분석과AI기초", examDate: "2026-12-12", sets: [] }
 ];
