@@ -1,9 +1,9 @@
 {
   "id": "compass17",
   "subject": "physchem",
-  "title": "나침반 17문항 (21 중간 7 · 22 퀴즈1 3 · 23 퀴즈2 1 · 21 기말 5 · 23 기말 1)",
+  "title": "나침반 — 기말 범위 6문항 (21 중간 1 · 23 퀴즈2 1 · 21 기말 3 · 23 기말 1)",
   "verified": true,
-  "note": "나침반 5회분에서 고른 17문항입니다. 한글 문제문 아래에 영어 원문이 이어집니다. F21-3, F21-4, F21-5, F23-1에는 11월 30일까지 강의하지 않은 내용이 들어 있습니다. 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "note": "나침반에서 고른 기말 범위 6문항입니다. 한글 문제문 아래에 영어 원문이 이어집니다. F21-3, F23-1에는 11월 30일까지 강의하지 않은 내용이 들어 있습니다. 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
   "format": "html",
   "base": "data/physchem/compass17/",
   "source": {
@@ -12,102 +12,6 @@
   "items": [
     {
       "no": 1,
-      "id": "M21-1",
-      "type": "essay",
-      "label": "M21-1",
-      "topic": "압축인자 $Z$–$p$ 그래프(NH₃, C₂H₄, H₂)와 분자간 상호작용",
-      "exam": {
-        "year": 2021,
-        "kind": "중간",
-        "no": "1",
-        "points": 20
-      },
-      "lectured": true,
-      "bodyFile": "q/M21-1.html",
-      "solutionFile": "s/M21-1.html"
-    },
-    {
-      "no": 2,
-      "id": "M21-2",
-      "type": "essay",
-      "label": "M21-2",
-      "topic": "새 상태방정식의 임계 압력",
-      "exam": {
-        "year": 2021,
-        "kind": "중간",
-        "no": "2",
-        "points": 20
-      },
-      "lectured": true,
-      "bodyFile": "q/M21-2.html",
-      "solutionFile": "s/M21-2.html"
-    },
-    {
-      "no": 3,
-      "id": "M21-3",
-      "type": "essay",
-      "label": "M21-3",
-      "topic": "300 K 등온선 표에서 제2 비리알 계수",
-      "exam": {
-        "year": 2021,
-        "kind": "중간",
-        "no": "3",
-        "points": 20
-      },
-      "lectured": true,
-      "bodyFile": "q/M21-3.html",
-      "solutionFile": "s/M21-3.html"
-    },
-    {
-      "no": 4,
-      "id": "M21-4a",
-      "type": "essay",
-      "label": "M21-4a",
-      "topic": "같은 열에서 정적·정압 온도 상승 비교",
-      "exam": {
-        "year": 2021,
-        "kind": "중간",
-        "no": "4a",
-        "points": 10
-      },
-      "lectured": true,
-      "bodyFile": "q/M21-4a.html",
-      "solutionFile": "s/M21-4a.html"
-    },
-    {
-      "no": 5,
-      "id": "M21-4b",
-      "type": "essay",
-      "label": "M21-4b",
-      "topic": "압축 일 — 가역 등온과 가역 단열",
-      "exam": {
-        "year": 2021,
-        "kind": "중간",
-        "no": "4b",
-        "points": 10
-      },
-      "lectured": true,
-      "bodyFile": "q/M21-4b.html",
-      "solutionFile": "s/M21-4b.html"
-    },
-    {
-      "no": 6,
-      "id": "M21-5",
-      "type": "essay",
-      "label": "M21-5",
-      "topic": "CH₄ 가역 단열 팽창의 최종 부피·온도",
-      "exam": {
-        "year": 2021,
-        "kind": "중간",
-        "no": "5",
-        "points": 20
-      },
-      "lectured": true,
-      "bodyFile": "q/M21-5.html",
-      "solutionFile": "s/M21-5.html"
-    },
-    {
-      "no": 7,
       "id": "M21-6",
       "type": "essay",
       "label": "M21-6",
@@ -123,55 +27,7 @@
       "solutionFile": "s/M21-6.html"
     },
     {
-      "no": 8,
-      "id": "Q22-1",
-      "type": "essay",
-      "label": "Q22-1",
-      "topic": "압축인자와 몰부피",
-      "exam": {
-        "year": 2022,
-        "kind": "퀴즈1",
-        "no": "1",
-        "points": 50
-      },
-      "lectured": true,
-      "bodyFile": "q/Q22-1.html",
-      "solutionFile": "s/Q22-1.html"
-    },
-    {
-      "no": 9,
-      "id": "Q22-4",
-      "type": "essay",
-      "label": "Q22-4",
-      "topic": "H₂ 2.00 mol 등온 팽창 세 가지의 $q$, $w$, $\\Delta U$",
-      "exam": {
-        "year": 2022,
-        "kind": "퀴즈1",
-        "no": "4",
-        "points": 60
-      },
-      "lectured": true,
-      "bodyFile": "q/Q22-4.html",
-      "solutionFile": "s/Q22-4.html"
-    },
-    {
-      "no": 10,
-      "id": "Q22-5",
-      "type": "essay",
-      "label": "Q22-5",
-      "topic": "Cl₂의 van der Waals 몰부피와 백분율 차이",
-      "exam": {
-        "year": 2022,
-        "kind": "퀴즈1",
-        "no": "5",
-        "points": 90
-      },
-      "lectured": true,
-      "bodyFile": "q/Q22-5.html",
-      "solutionFile": "s/Q22-5.html"
-    },
-    {
-      "no": 11,
+      "no": 2,
       "id": "Q23-7",
       "type": "essay",
       "label": "Q23-7",
@@ -187,7 +43,7 @@
       "solutionFile": "s/Q23-7.html"
     },
     {
-      "no": 12,
+      "no": 3,
       "id": "F21-1",
       "type": "essay",
       "label": "F21-1",
@@ -203,7 +59,7 @@
       "solutionFile": "s/F21-1.html"
     },
     {
-      "no": 13,
+      "no": 4,
       "id": "F21-2",
       "type": "essay",
       "label": "F21-2",
@@ -219,7 +75,7 @@
       "solutionFile": "s/F21-2.html"
     },
     {
-      "no": 14,
+      "no": 5,
       "id": "F21-3",
       "type": "essay",
       "label": "F21-3",
@@ -235,39 +91,7 @@
       "solutionFile": "s/F21-3.html"
     },
     {
-      "no": 15,
-      "id": "F21-4",
-      "type": "essay",
-      "label": "F21-4",
-      "topic": "$\\ln K = A + B/T + C/T^2$에서 400 K의 $\\Delta_r S^\\circ$",
-      "exam": {
-        "year": 2021,
-        "kind": "기말",
-        "no": "4",
-        "points": 100
-      },
-      "lectured": false,
-      "bodyFile": "q/F21-4.html",
-      "solutionFile": "s/F21-4.html"
-    },
-    {
-      "no": 16,
-      "id": "F21-5",
-      "type": "essay",
-      "label": "F21-5",
-      "topic": "2300 K 물 분해의 해리도",
-      "exam": {
-        "year": 2021,
-        "kind": "기말",
-        "no": "5",
-        "points": 100
-      },
-      "lectured": false,
-      "bodyFile": "q/F21-5.html",
-      "solutionFile": "s/F21-5.html"
-    },
-    {
-      "no": 17,
+      "no": 6,
       "id": "F23-1",
       "type": "essay",
       "label": "F23-1",
