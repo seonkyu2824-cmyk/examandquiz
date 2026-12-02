@@ -13,14 +13,18 @@
   document.title = subject.name + " · 시험 문제 풀이";
   document.getElementById("title").textContent = subject.name;
   var sets = subject.sets || [];
-  document.getElementById("sub").textContent =
-    "세트 " + sets.length + "개" + (subject.examDate
-      ? " · 시험 " + +subject.examDate.split("-")[1] + "월 " + +subject.examDate.split("-")[2] + "일"
-      : "");
+  var books = (Array.isArray(window.EXAM_TEXTBOOKS) ? window.EXAM_TEXTBOOKS : []).filter(function (b) {
+    return b && b.subject === subject.id && b.file;
+  });
+  var subParts = [];
+  if (sets.length || !books.length) subParts.push("세트 " + sets.length + "개");
+  if (books.length) subParts.push("교재 " + books.length + "권");
+  if (subject.examDate)
+    subParts.push("시험 " + +subject.examDate.split("-")[1] + "월 " + +subject.examDate.split("-")[2] + "일");
+  document.getElementById("sub").textContent = subParts.join(" · ");
 
-  if (!sets.length) {
+  if (!sets.length && !books.length) {
     main.appendChild(el("p", "notice", "아직 올라온 문제 세트가 없습니다."));
-    return;
   }
 
   // group별로 묶되, 처음 나온 순서를 지킨다.
@@ -75,4 +79,36 @@
     sec.appendChild(ul);
     main.appendChild(sec);
   });
+
+  // ---------- 교재 PDF (문항형식.md "교재 PDF") ----------
+  if (books.length) {
+    books = books.slice().sort(function (a, b) {
+      return (a.chapter || 0) - (b.chapter || 0);
+    });
+    var sec = el("section", "group books");
+    var h = el("h2", "group-title", "교재");
+    sec.appendChild(h);
+    sec.appendChild(el("p", "hint", "PDF 파일입니다. 누르면 새 탭에서 열립니다. 휴대전화 데이터로 열 때는 크기를 보세요."));
+    var ul = el("ul", "sets book-list");
+    books.forEach(function (b) {
+      var li = el("li");
+      var a = el("a", "card book-card");
+      a.href = b.file + (b.v ? "?v=" + encodeURIComponent(b.v) : "");
+      a.target = "_blank";
+      a.rel = "noopener";
+      var main_ = el("div", "book-main");
+      main_.appendChild(el("h3", null, b.title || b.file));
+      if (b.updated) main_.appendChild(el("p", "meta book-date", "고친 날 " + b.updated));
+      a.appendChild(main_);
+      if (typeof b.sizeMB === "number") {
+        var size = el("span", "book-size" + (b.sizeMB >= 10 ? " big" : ""), b.sizeMB.toFixed(1) + " MB");
+        a.appendChild(size);
+      }
+      a.setAttribute("aria-label", (b.title || "교재") + " PDF" + (typeof b.sizeMB === "number" ? ", " + b.sizeMB.toFixed(1) + "메가바이트" : "") + ", 새 탭에서 열림");
+      li.appendChild(a);
+      ul.appendChild(li);
+    });
+    sec.appendChild(ul);
+    main.appendChild(sec);
+  }
 })();

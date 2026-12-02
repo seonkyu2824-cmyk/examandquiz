@@ -287,3 +287,16 @@ textarea.essay {
   .frag .q-orig { padding: 8px; }
   .frag ol.steps > li { padding-left: 26px; }
 }
+
+/* ---------- 교재 PDF ---------- */
+.books .hint { margin: -4px 0 10px; }
+.book-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.book-main { min-width: 0; }
+.book-card h3 { margin: 0 0 4px; font-size: 1rem; overflow-wrap: anywhere; }
+.book-card h3::before { content: "PDF"; display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: 0.7rem; font-weight: 700; vertical-align: 2px; color: var(--accent); border: 1px solid var(--accent); }
+.book-date { justify-content: flex-start; }
+.book-size {
+  flex: none; padding: 3px 10px; border-radius: 999px; white-space: nowrap;
+  font-size: 0.9rem; font-weight: 700; color: var(--accent); background: var(--soft);
+}
+.book-size.big { color: var(--warn); background: var(--warn-bg); }
