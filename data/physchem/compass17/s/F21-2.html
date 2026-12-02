@@ -1,0 +1,35 @@
+<!-- F21-2 · 나침반 21 기말 #2 (100점) · nitric acid 증기압 표 — ΔvapH와 normal boiling point — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>질산(nitric acid)의 증기압 $p$를 0~100 °C의 8개 온도에서 잰 표. $R$ = 8.314 J K⁻¹ mol⁻¹, 1 atm = 1.013 × 10⁵ Pa (시험지 머리)</td></tr>
+<tr><td>구할 것</td><td>(a) 기화 엔탈피(enthalpy of vaporization) $\Delta H_\text{vap}$ (b) 1 atm에서의 정상 끓는점(normal boiling point) $T_b$</td></tr>
+<tr><td>쓰는 식</td><td>Clausius–Clapeyron 식 $\ln p = -\dfrac{\Delta H_\text{vap}}{R}\cdot\dfrac{1}{T} + $ 상수(「상변환」 §7, 1125 필기). $\ln p$–$1/T$ 직선 맞춤(linear regression)</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이</p>
+<p>질산(nitric acid)의 증기압 <i>p</i>를 여러 온도에서 잰 표가 주어졌다. 이 문제는 Atkins 심화 문제 P4B.9와 같은 자료다. 1125 강의 끝에서 교수가 설명한 방법 그대로, 끓는점·증기압을 여러 번 재어 ln <i>p</i>를 1/<i>T</i>에 대해 그리고 그 기울기에서 모르는 물질의 기화 엔탈피를 구한다[3635~3751s].</p>
+<p><b>(1) 왜 직선인가.</b> Clausius–Clapeyron 식 d ln <i>P</i>/d<i>T</i> = Δ<i>H</i><sub>vap</sub>/(<i>RT</i><sup>2</sup>)을 Δ<i>H</i><sub>vap</sub>가 일정하다고 보고 적분하면 다음과 같다(1125 필기의 ln(<i>P</i><sub>2</sub>/<i>P</i><sub>1</sub>) 식과 같은 것이다).</p>
+<div class="mdisp">$$\ln p = -\frac{\Delta H_\text{vap}}{R}\cdot\frac{1}{T} + \text{상수} \Rightarrow \text{기울기} = -\frac{\Delta H_\text{vap}}{R}$$</div>
+<p>가로축 <i>x</i> = 1/<i>T</i>(K<sup>−1</sup>), 세로축 <i>y</i> = ln(<i>p</i>/kPa)로 바꾼다. 온도는 켈빈으로(<i>T</i> = θ/°C + 273.15). 압력 단위는 기울기에 영향을 주지 않고 절편만 바꾸므로 kPa 그대로 둔다.</p>
+<div class="tbl-wrap"><table><tr><th>θ/°C</th><td>0</td><td>20</td><td>40</td><td>50</td><td>70</td><td>80</td><td>90</td><td>100</td></tr>
+<tr><th>10<sup>3</sup> K/<i>T</i></th><td>3.6610</td><td>3.4112</td><td>3.1934</td><td>3.0945</td><td>2.9142</td><td>2.8317</td><td>2.7537</td><td>2.6799</td></tr>
+<tr><th>ln(<i>p</i>/kPa)</th><td>0.6523</td><td>1.8532</td><td>2.8736</td><td>3.3214</td><td>4.1320</td><td>4.4920</td><td>4.8275</td><td>5.1411</td></tr></table></div>
+<p><b>(2) 직선 맞춤 — 8점 전체 최소제곱.</b> 문제의 힌트(“linear regression”)대로 여덟 점 모두로 최소제곱 직선(linear regression)을 구하면 (Python으로 계산)</p>
+<div class="mdisp">$$\ln(p/\text{kPa}) = -4569.7\ \text{K}\times\frac{1}{T} + 17.429,\quad r^2 = 0.9996$$</div>
+<p><b>(a) 기화 엔탈피.</b> 기울기 = −Δ<i>H</i><sub>vap</sub>/<i>R</i>, <i>R</i> = 8.314 J K<sup>−1</sup> mol<sup>−1</sup>(시험지에 주어진 값).</p>
+<div class="mdisp">$$\Delta H_\text{vap} = -R\times\text{기울기} = (8.314)(4569.7\ \text{K}) = 3.799\times10^4\ \text{J mol}^{-1} \approx 38.0\ \text{kJ/mol}$$</div>
+<p>단위 점검: 기울기의 단위는 K(ln은 단위가 없고 1/<i>T</i>가 K<sup>−1</sup>이므로), 여기에 J K<sup>−1</sup> mol<sup>−1</sup>을 곱하면 J mol<sup>−1</sup>이다. 양수이므로 기화는 흡열이다(맞다).</p>
+<p><b>(b) 정상 끓는점.</b> 끓는점은 증기압이 바깥 압력과 같아지는 온도다. <i>p</i> = 1 atm = 101.3 kPa(시험지의 1 atm = 1.013 × 10<sup>5</sup> Pa)를 직선 식에 넣는다. ln 101.3 = 4.6181.</p>
+<div class="mdisp">$$\frac{1}{T_b} = \frac{4.6181 - 17.429}{-4569.7\ \text{K}} = 2.8034\times10^{-3}\ \text{K}^{-1} \Rightarrow T_b = 356.7\ \text{K} = 83.6\ ^\circ\text{C}$$</div>
+<p>점검: 표에서 101.3 kPa는 80 °C(89.3 kPa)와 90 °C(124.9 kPa) 사이에 있고, 83.6 °C는 그 사이다.</p>
+<p><b>(3) 시험장에서 계산기로 — 두 점 방식.</b> 회귀 기능이 없으면 두 점을 골라 1125 필기의 식 ln(<i>P</i><sub>2</sub>/<i>P</i><sub>1</sub>) = −(Δ<i>H</i>/<i>R</i>)(1/<i>T</i><sub>2</sub> − 1/<i>T</i><sub>1</sub>)을 그대로 쓴다. 기울기는 범위가 가장 넓은 양 끝 점(0 °C, 100 °C)으로 잡는다.</p>
+<div class="mdisp">$$\Delta H = -R\frac{\ln(170.9/1.92)}{1/373.15 - 1/273.15} = -(8.314)\frac{4.4888}{-9.8110\times10^{-4}} = 3.804\times10^4\ \text{J/mol} \approx 38.0\ \text{kJ/mol}$$</div>
+<p>끓는점은 1 atm(101.3 kPa)에 가까운 측정점에서 출발하면 오차가 작다. 여기서는 90 °C(363.15 K, 124.9 kPa)를 <i>P</i><sub>1</sub>, <i>T</i><sub>1</sub>로 두고 위의 Δ<i>H</i>를 넣는다.</p>
+<div class="mdisp">$$\frac{1}{T_b} = \frac{1}{363.15} - \frac{8.314}{3.804\times10^4}\ln\frac{101.3}{124.9} = 2.79946\times10^{-3}\ \text{K}^{-1} \Rightarrow T_b = 357.2\ \text{K} = 84.1\ ^\circ\text{C}$$</div>
+<p>두 점 방식은 Δ<i>H</i>가 회귀와 거의 같고(38.0 kJ/mol), 끓는점은 0.5 °C 높게 나온다. 차이의 이유: 점 두 개만 쓰면 측정 오차와 직선에서 벗어난 정도가 평균되지 않는다. 실제로 이웃한 점끼리 기울기를 구하면 높은 온도 쪽(80~100 °C)이 약 36 kJ/mol로 작아지는데, 이는 Δ<i>H</i><sub>vap</sub>가 온도가 오를수록 작아진다는 1125 강의의 설명[3449~3489s]과 맞는 방향이다[해석은 보충]. 100 °C 점에서 출발하면 84.7 °C가 나와 차이가 더 커지므로, 두 점 방식에서는 1 atm에 가까운 점을 쓴다.</p>
+<p>1 atm에 가장 가까운 측정점은 80 °C(353.15 K, 89.3 kPa)다. 이 점에서 출발하면 1/<i>T</i><sub>b</sub> = 2.83166 × 10<sup>−3</sup> K<sup>−1</sup> − 2.756 × 10<sup>−5</sup> K<sup>−1</sup> = 2.80410 × 10<sup>−3</sup> K<sup>−1</sup>, 곧 <i>T</i><sub>b</sub> ≈ 356.6 K(83.5 °C)로 회귀값에 더 가깝다. (2026-11-26 검증에서 덧붙임)</p>
+<p class="ans">답 — (a) 8점 ln <i>p</i>–1/<i>T</i> 최소제곱: 기울기 −4.57 × 10<sup>3</sup> K, Δ<i>H</i><sub>vap</sub> ≈ 38.0 kJ/mol. (b) 정상 끓는점 <i>T</i><sub>b</sub> ≈ 356.7 K(83.6 °C). 계산기 두 점 방식(0·100 °C로 Δ<i>H</i>, 1 atm에 가장 가까운 80 °C에서 출발): Δ<i>H</i><sub>vap</sub> ≈ 38.0 kJ/mol, <i>T</i><sub>b</sub> ≈ 356.6 K(83.5 °C). 90 °C에서 출발하면 357.2 K(84.1 °C).</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>단위.</b> 기울기의 단위는 K, 여기에 J K⁻¹ mol⁻¹을 곱하면 J mol⁻¹. $\Delta H_\text{vap}&gt;0$(흡열)으로 맞다.</p>
+<p><b>범위.</b> 101.3 kPa는 표의 80 °C(89.3 kPa)와 90 °C(124.9 kPa) 사이이고, 답 83.6 °C도 그 사이다.</p></div>
+<p class="lect-note">관련 강의: 1123·1125 — 「상변환」 §5 클라페이롱 식, §7 클라우지우스–클라페이롱 식(1125 끝: 여러 압력에서 끓는점을 재어 $\ln P$–$1/T$ 기울기로 기화 엔탈피를 구한다 [3635~3751s]). Atkins 심화 문제 P4B.9(p. 165)와 같은 자료. (검증 반영된 '교재' 최종본을 옮김, 수치·내용 변경 없음)</p>
+</div>

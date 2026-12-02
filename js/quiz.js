@@ -296,7 +296,7 @@
 
   function examLabel(ex) {
     if (!ex) return null;
-    var s = ex.year + " 기말";
+    var s = ex.year + " " + (ex.kind || "기말");
     if (ex.no != null) s += " " + ex.no + "번";
     if (ex.points != null) s += " · " + ex.points + "점";
     return s;
@@ -310,6 +310,7 @@
     if (it.label) head.appendChild(el("span", "q-label", it.label));
     var ex = examLabel(it.exam);
     if (ex) head.appendChild(el("span", "badge exam-badge", ex));
+    if (it.lectured === false) head.appendChild(el("span", "badge", "강의하지 않은 범위 포함"));
     // topic은 쓸 식을 알려 주는 힌트라서 풀이를 열 때 풀이 위에 그린다(openSolution).
     li.appendChild(head);
 

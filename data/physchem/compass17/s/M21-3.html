@@ -1,0 +1,32 @@
+<!-- M21-3 · 나침반 21 중간 #3 (20점) · 300 K 등온선 표에서 second virial coefficient — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>기체 A, $T$ = 300 K에서 $p$(MPa)와 $V_m$(dm³ mol⁻¹)의 표 6쌍. $R$ = 8.314 J K⁻¹ mol⁻¹ (시험지 머리)</td></tr>
+<tr><td>구할 것</td><td>이차 비리알 계수(second virial coefficient) $B$, 분자간 상호작용의 성격</td></tr>
+<tr><td>쓰는 식</td><td>압축인자 $Z = \dfrac{pV_m}{RT}$(「기체의 성질」 §7). 비리알 상태방정식(virial equation of state) $Z = 1 + \dfrac{B}{V_m} + \dfrac{C}{V_m^2} + \cdots$ (Atkins 식 (1C.3b), p. 50)</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이</p>
+<ol class="steps">
+<li><b>단위.</b> $pV_m$을 J mol⁻¹로 바꾼다: 1 MPa · dm³ mol⁻¹ = (10⁶ Pa)(10⁻³ m³ mol⁻¹) = 10³ J mol⁻¹. 그리고 $RT$ = (8.314 J K⁻¹ mol⁻¹)(300 K) = 2494.2 J mol⁻¹이다.</li>
+<li><b>각 점의 $Z$.</b> $Z = pV_m/RT$. 예: 첫 점은 $(0.400)(6.231)\times10^3 / 2494.2 = 2492.4/2494.2 = 0.99928$.
+<div class="tbl-wrap"><table>
+<thead><tr><th>$p$/MPa</th><th>$V_m$/dm³ mol⁻¹</th><th>$pV_m$/J mol⁻¹</th><th>$Z$</th><th>$1/V_m$/mol dm⁻³</th></tr></thead>
+<tbody><tr><td>0.400</td><td>6.231</td><td>2492.4</td><td>0.99928</td><td>0.1605</td></tr>
+<tr><td>0.600</td><td>4.143</td><td>2485.8</td><td>0.99663</td><td>0.2414</td></tr>
+<tr><td>1.000</td><td>2.477</td><td>2477.0</td><td>0.99310</td><td>0.4037</td></tr>
+<tr><td>1.500</td><td>1.649</td><td>2473.5</td><td>0.99170</td><td>0.6064</td></tr>
+<tr><td>2.000</td><td>1.230</td><td>2460.0</td><td>0.98629</td><td>0.8130</td></tr>
+<tr><td>2.500</td><td>0.980</td><td>2450.0</td><td>0.98228</td><td>1.0204</td></tr></tbody></table></div>
+모든 점에서 $Z$가 1보다 조금(0.07~1.8 %) 작다.</li>
+<li><b>$B$를 뽑는 방법.</b> $Z-1$이 2 % 이하로 작으므로 $C/V_m^2$ 항은 무시하고 $Z = 1 + B/V_m$로 둔다. 그러면 $Z$를 $1/V_m$에 대해 그린 직선이 $(0, 1)$을 지나고 기울기가 $B$다. ($1/V_m \to 0$이면 완전기체라 $Z = 1$이어야 한다.) 여섯 점으로 $(0, 1)$을 지나는 최소제곱 직선의 기울기를 구한다($x = 1/V_m$).
+$$B = \frac{\sum x\,(Z-1)}{\sum x^2} = \frac{-0.03798\ \text{mol dm}^{-3}}{2.3170\ \text{mol}^2\,\text{dm}^{-6}} = -0.0164\ \text{dm}^3\,\text{mol}^{-1}$$</li>
+<li><b>다른 방법과 비교.</b> 절편도 자유롭게 둔 직선($Z = a + B/V_m$)으로 맞추면 기울기 −0.0188 dm³ mol⁻¹, 절편 1.0017이다. 압력이 가장 높은 점 하나로 어림하면 $B \approx (Z-1)V_m = (0.98228-1)(0.980) = -0.0174$ dm³ mol⁻¹이다. 표의 유효숫자가 네 자리라 압력이 낮은 점일수록 $Z-1$의 상대 오차가 크다. 강의에서 쓴 압력 꼴 $Z = 1 + B'p$로 (0, 1)을 지나게 맞추면 $B' = -6.66\times10^{-3}$ MPa⁻¹, $B = B'RT = -0.0166$ dm³ mol⁻¹이다. 어느 방법이든 $B \approx -0.016 \sim -0.019$ dm³ mol⁻¹, 곧 약 −16 cm³ mol⁻¹이다.</li>
+<li><b>상호작용.</b> $B&lt;0$, 곧 $Z&lt;1$이다. 같은 $T$, $p$에서 실제 몰부피가 완전기체보다 작다는 뜻이고, 이 압력 범위에서는 분자 사이의 인력(attraction)이 반발보다 우세하다(§7). 300 K가 이 기체의 Boyle 온도보다 낮다는 뜻이기도 하다($T_B$에서는 $B = 0$). 다만 $|Z-1|$이 2 % 이하로 작아 인력은 약하다. [보충: Atkins 표 1C.1의 273 K 값(Ar −21.7, N₂ −10.5 cm³ mol⁻¹, p. 50)과 비슷한 크기로, 인력이 약한 기체에 가깝다.]</li>
+</ol>
+<p class="ans"><b>답</b> $B \approx -1.6\times10^{-2}$ dm³ mol⁻¹ (약 −16 cm³ mol⁻¹; 맞춤 방법에 따라 −0.016 ~ −0.019 dm³ mol⁻¹). $B&lt;0$(모든 점에서 $Z&lt;1$)이므로 300 K에서 분자간 인력이 우세하지만, 그 정도는 작다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>단위.</b> $Z$는 무차원, $1/V_m$은 mol dm⁻³이므로 기울기 $B$는 dm³ mol⁻¹. 맞다.</p>
+<p><b>부호.</b> 압력이 오를수록 $Z$가 1에서 아래로 멀어진다(0.999 → 0.982). 인력 구간(골의 왼쪽)에 있다는 그림과 맞는다.</p>
+<p>[불확실] 채점 기준이 어느 맞춤 방법을 기대하는지 모른다.</p></div>
+<p class="lect-note">관련 강의: 포커스 1(0831~0921) — 「기체의 성질」 §7 압축인자 Z와 Boyle 온도(비리알 식은 “교안 수록”으로만 소개, 강의에서 계산하지 않음). Atkins 1C.1(b) 비리알 계수(p. 49–50).</p>
+</div>

@@ -1,0 +1,27 @@
+<!-- F21-4 · 나침반 21 기말 #4 (100점) · ln K = A + B/T + C/T²에서 400 K의 ΔrS° — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>반응 2C₃H₆(g) ⇌ C₂H₄(g) + C₄H₈(g). 300~600 K에서 $\ln K = A + B/T + C/T^2$, $A$ = −1.04, $B$ = −1088 K, $C$ = 1.51 × 10⁵ K². $T$ = 400 K. $R$ = 8.314 J K⁻¹ mol⁻¹ (시험지 머리)</td></tr>
+<tr><td>구할 것</td><td>400 K의 표준 반응 엔트로피(standard reaction entropy) $\Delta_r S^\circ$</td></tr>
+<tr><td>쓰는 식</td><td>$\Delta_r G^\circ = -RT\ln K$(Atkins 6A). 반트호프 식(van 't Hoff equation) $\dfrac{d\ln K}{d(1/T)} = -\dfrac{\Delta_r H^\circ}{R}$(Atkins 식 (6B.2) $d\ln K/dT = \Delta_r H^\circ/RT^2$를 $1/T$에 대해 바꿔 쓴 꼴, p. 244–245). $\Delta_r G^\circ = \Delta_r H^\circ - T\Delta_r S^\circ$</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이</p>
+<ol class="steps">
+<li><b>400 K의 $\ln K$.</b>
+$$\ln K = -1.04 + \frac{-1088\ \text{K}}{400\ \text{K}} + \frac{1.51\times10^5\ \text{K}^2}{(400\ \text{K})^2} = -1.04 - 2.72 + 0.94375 = -2.81625$$
+($K$ = 0.0598)</li>
+<li><b>힌트대로 $\Delta_r G^\circ$.</b>
+$$\Delta_r G^\circ = -RT\ln K = -(8.314\ \text{J K}^{-1}\text{mol}^{-1})(400\ \text{K})(-2.81625) = +9.366\times10^3\ \text{J mol}^{-1}$$</li>
+<li><b>$\Delta_r H^\circ$ — 반트호프 식.</b> $u = 1/T$로 두면 $\ln K = A + Bu + Cu^2$이므로
+$$\frac{d\ln K}{du} = B + 2Cu = B + \frac{2C}{T},\qquad \Delta_r H^\circ = -R\left(B + \frac{2C}{T}\right)$$
+$$\Delta_r H^\circ = -(8.314)\left(-1088 + \frac{2(1.51\times10^5)}{400}\right)\ \text{J mol}^{-1} = -(8.314)(-1088 + 755)\ \text{J mol}^{-1} = +2.769\times10^3\ \text{J mol}^{-1}$$
+단위: $B$와 $2C/T$는 모두 K이고, 여기에 J K⁻¹ mol⁻¹을 곱하면 J mol⁻¹이다. [보충] 식이 $1/T$에 대한 2차식이라 $\Delta_r H^\circ$가 온도에 따라 달라진다. 반드시 400 K를 넣어 계산한다.</li>
+<li><b>$\Delta_r S^\circ$.</b>
+$$\Delta_r S^\circ = \frac{\Delta_r H^\circ - \Delta_r G^\circ}{T} = \frac{2768.6 - 9365.7}{400}\ \text{J K}^{-1}\text{mol}^{-1} = -16.49\ \text{J K}^{-1}\text{mol}^{-1}$$</li>
+</ol>
+<p class="ans"><b>답</b> $\Delta_r S^\circ$(400 K) ≈ −16.5 J K⁻¹ mol⁻¹ (중간값: $\Delta_r G^\circ$ = +9.37 kJ mol⁻¹, $\Delta_r H^\circ$ = +2.77 kJ mol⁻¹)</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>다른 길.</b> $\Delta_r S^\circ = -(\partial\Delta_r G^\circ/\partial T)_p$이고 $\Delta_r G^\circ = -RT\ln K = -R(AT + B + C/T)$이므로 $\Delta_r S^\circ = R(A - C/T^2) = (8.314)(-1.04 - 0.94375) = -16.49$ J K⁻¹ mol⁻¹. 같은 값이다(Python 확인).</p>
+<p><b>부호.</b> 기체 2 mol → 기체 2 mol이라 기체 몰수가 그대로이므로 $\Delta_r S^\circ$의 크기가 작은 것이 자연스럽다. $\Delta_r G^\circ&gt;0$이므로 $K&lt;1$(0.0598)과도 맞다.</p></div>
+<p class="lect-note">관련 강의: 1130까지 강의하지 않음. Atkins 포커스 6 — 6A 반응 깁스 에너지와 평형 상수($\Delta_r G^\circ = -RT\ln K$), 6B 온도에 대한 응답(반트호프 식, p. 244). $\Delta G = \Delta H - T\Delta S$는 「제2법칙」에서 다뤘다.</p>
+</div>

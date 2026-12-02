@@ -1,0 +1,26 @@
+<!-- M21-4a · 나침반 21 중간 #4a (10점) · 같은 열을 줄 때 정적과 정압의 ΔT — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>완전기체(perfect gas). 같은 양의 열 $q$를 (가) 정적(constant $V$), (나) 정압(constant $p$)에서 준다</td></tr>
+<tr><td>구할 것</td><td>두 경우의 온도 상승 $\Delta T_V$, $\Delta T_p$의 크기 비교와 이유</td></tr>
+<tr><td>쓰는 식</td><td>열용량 $q = C\Delta T$(「일과 열」 §12), $q_V = \Delta U$, $q_p = \Delta H$, 제1법칙 $\Delta U = q + w$, $C_p - C_V = nR$(완전기체, §13·§21)</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이</p>
+<ol class="steps">
+<li><b>정적.</b> 부피가 변하지 않으므로 팽창 일이 없다: $w = -p_{ex}\Delta V = 0$. 제1법칙에서 $\Delta U = q$로, 준 열이 모두 내부에너지(분자의 운동, 곧 온도)를 올리는 데 쓰인다.
+$$\Delta T_V = \frac{q}{C_V}$$</li>
+<li><b>정압.</b> 온도가 오르면 기체가 부피를 늘려 바깥 압력에 대해 일을 한다: $w = -p\Delta V &lt; 0$. 그래서 $\Delta U = q + w = q - p\Delta V &lt; q$로, 준 열의 일부가 팽창 일로 빠져나가고 나머지만 온도를 올린다.
+$$\Delta T_p = \frac{q}{C_p}$$</li>
+<li><b>열용량 비교.</b> 같은 $\Delta T$를 만들려면 정압에서 팽창 일만큼 열이 더 들어야 하므로 $C_p &gt; C_V$이다. 완전기체에서는
+$$C_p - C_V = nR \quad(\text{몰당 } C_{p,m} - C_{V,m} = R)$$
+(유도: $H = U + pV = U + nRT$이므로 $dH/dT = dU/dT + nR$.)</li>
+<li><b>결론.</b>
+$$\frac{\Delta T_V}{\Delta T_p} = \frac{C_p}{C_V} = \gamma &gt; 1 \quad\Rightarrow\quad \Delta T_V &gt; \Delta T_p$$
+예: 단원자 완전기체는 $C_{V,m} = \tfrac32R$, $C_{p,m} = \tfrac52R$이므로 $\Delta T_V = \tfrac53\Delta T_p$. [보충 예시]</li>
+</ol>
+<p class="ans"><b>답</b> $\Delta T_V &gt; \Delta T_p$ ($\Delta T_V/\Delta T_p = C_p/C_V = \gamma$). 정적에서는 준 열이 모두 내부에너지(온도)로 가지만, 정압에서는 일부가 팽창 일($p\Delta V$)로 빠져나가 온도가 덜 오른다. 그래서 $C_p = C_V + nR &gt; C_V$이다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>부호.</b> 정압 가열에서 기체가 팽창하므로 $w&lt;0$(계가 일을 함). $\Delta U &lt; q$가 되어 온도가 덜 오른다. 맞다.</p>
+<p><b>완전기체라서 가능한 것.</b> 완전기체의 $U$는 온도만의 함수라 $\Delta U = C_V\Delta T$가 정압 과정에서도 성립한다. 그래서 두 경우의 차이는 오직 팽창 일 하나다.</p></div>
+<p class="lect-note">관련 강의: 포커스 2 앞(0923~1019) — 「일과 열」 §12 열용량, §13 $C_P &gt; C_V$ — 왜인가(“교수가 영상을 멈추게 한 곳”), §21 엔탈피. 같은 문항이 나침반 22 퀴즈1 #3에도 나왔다.</p>
+</div>

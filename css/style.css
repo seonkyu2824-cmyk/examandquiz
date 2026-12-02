@@ -225,6 +225,16 @@ textarea.essay {
 .frag .q-orig img.jeq { vertical-align: middle; max-width: none; }
 .frag .q-orig.exam img.jfig { max-width: 100%; }
 
+/* 한글 문제문(먼저 보임)과 그 아래 원문 */
+.frag .q-kr {
+  margin: 0 0 10px; padding: 8px 12px;
+  background: var(--soft); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0;
+}
+.frag .q-kr img.jfig, .frag img.jfig { max-width: min(100%, 360px); }
+.frag .const { font-size: 0.88rem; color: #555; }
+.frag .lect-note { font-size: 0.88rem; color: var(--muted); }
+.frag .mdisp { overflow-x: auto; }
+
 /* 추가로 주어지는 값(원문에 없음) */
 .frag .q-extra {
   margin: 10px 0; padding: 6px 12px;
