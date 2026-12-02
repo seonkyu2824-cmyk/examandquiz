@@ -1,0 +1,32 @@
+<!-- K20 · 5장 단순 혼합물 · open system의 깁스 에너지와 chemical potential — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>두 성분 1, 2로 된 혼합물. $G = G(T, p, n_1, n_2)$</td></tr>
+<tr><td>구할 것</td><td>(a) closed system과 open system의 차이, 밀폐 용기 안 액체상 하나는 어느 쪽인가 (b) $dG = Vdp - SdT + \mu_1dn_1 + \mu_2dn_2$의 유도와 $\mu_i$의 정의 (c) $G = \mu_1n_1 + \mu_2n_2$의 유도 (d) 순물질의 $\mu$, 두 성분 liquid–gas 평형 조건</td></tr>
+<tr><td>쓰는 식</td><td>닫힌계 $dG = Vdp - SdT$(「제2법칙」 §26). 열린계 $G(T, p, n_1, n_2)$(「단순 혼합물」 §1, 식 1.1~1.3), $\mu_i$의 정의(§2, 식 2.1·2.2), $G = \sum\mu_in_i$(§3, 식 3.1·3.2), 평형 조건(§4, 식 4.1)</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 닫힌계와 열린계.</b> 닫힌계(closed system)는 바깥과 에너지(열, 일)는 주고받지만 물질은 주고받지 않아 각 성분의 몰수 $n_i$가 일정하다. 열린계(open system)는 에너지와 물질을 모두 주고받아 $n_i$가 변한다. 액체와 기체가 공존하는 밀폐 용기 전체는 닫힌계지만, <b>액체상 하나만 따로 보면 열린계</b>다. 증발과 응축으로 분자가 계면을 넘나들어 액체상의 몰수가 변하기 때문이다.</li>
+<li><b>(b) 전미분.</b> 열린계에서는 몰수도 변수이므로 $G = G(T, p, n_1, n_2)$를 전미분하면
+$$dG = \left(\frac{\partial G}{\partial p}\right)_{T,n_1,n_2}dp + \left(\frac{\partial G}{\partial T}\right)_{p,n_1,n_2}dT + \left(\frac{\partial G}{\partial n_1}\right)_{T,p,n_2}dn_1 + \left(\frac{\partial G}{\partial n_2}\right)_{T,p,n_1}dn_2$$
+앞의 두 편미분은 몰수가 고정된(닫힌계) 경우이므로 닫힌계의 기본 방정식 $dG = Vdp - SdT$에서 각각 $V$와 $-S$다.</li>
+<li><b>(b) 화학 퍼텐셜의 정의.</b> 몰수에 대한 계수를 성분 $i$의 화학 퍼텐셜(chemical potential)로 정의한다.
+$$\mu_i = \left(\frac{\partial G}{\partial n_i}\right)_{T,\,p,\,n_{j\ne i}}$$
+온도, 압력, 다른 성분의 몰수를 고정하고 성분 $i$만 조금 넣었을 때 깁스 에너지가 늘어나는 비율이다. 따라서
+$$dG = V\,dp - S\,dT + \mu_1\,dn_1 + \mu_2\,dn_2$$</li>
+<li><b>(c) 적분.</b> 온도와 압력이 일정하면 $dp = dT = 0$이므로
+$$dG = \mu_1\,dn_1 + \mu_2\,dn_2$$
+빈 용기(아무 물질도 없음, $G = 0$)에서 출발해 두 성분을 <b>조성을 일정하게 유지하며</b> 조금씩 넣어 $n_1$, $n_2$에 이르게 한다. $\mu_i$는 $T$, $p$와 조성으로 정해지므로, 셋이 모두 일정한 이 과정에서 $\mu_1$, $\mu_2$는 변하지 않고 적분 밖으로 나온다.
+$$G = \mu_1\int_0^{n_1}dn_1 + \mu_2\int_0^{n_2}dn_2 = \mu_1n_1 + \mu_2n_2$$
+$G$는 상태함수이므로, 이렇게 특별한 방법으로 만든 상태든 다른 방법으로 만든 상태든 같은 $T$, $p$, $n_1$, $n_2$이면 이 식이 성립한다. 일반적으로 $G = \sum_i\mu_in_i$.</li>
+<li><b>(d) 순물질.</b> 성분이 하나이면 $G = \mu n$이므로 $\mu = G/n = G_m$, 곧 <b>순물질의 화학 퍼텐셜은 몰 깁스 에너지</b>다.</li>
+<li><b>(d) 두 성분 liquid–gas 평형.</b> 순물질의 상평형 조건 $\mu(\alpha) = \mu(\beta)$를 성분마다 적용한다. 각 성분이 두 상 사이를 오가므로, 평형이면 성분마다 두 상의 화학 퍼텐셜이 같다(그리고 두 상의 $T$, $p$가 같다).
+$$\mu_A(\text{l}) = \mu_A(\text{g}), \qquad \mu_B(\text{l}) = \mu_B(\text{g})$$
+어느 성분이든 화학 퍼텐셜이 높은 상에서 낮은 상으로 옮겨 가는 것이 자발적이므로, 더 이상 옮겨 가지 않는 평형에서는 둘이 같아야 한다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) 닫힌계는 에너지만, 열린계는 에너지와 물질을 주고받는다(몰수 변화). 밀폐 용기 안의 액체상 하나는 증발·응축으로 몰수가 변하므로 열린계. (b) $dG = (\partial G/\partial p)dp + (\partial G/\partial T)dT + \sum(\partial G/\partial n_i)dn_i$, 앞 두 항은 닫힌계의 $V$, $-S$ → $dG = Vdp - SdT + \mu_1dn_1 + \mu_2dn_2$, $\mu_i = (\partial G/\partial n_i)_{T,p,n_{j\ne i}}$. (c) $T$, $p$ 일정 → $dG = \mu_1dn_1 + \mu_2dn_2$. 빈 용기에서 조성을 일정하게 채우면 $\mu_i$가 일정해 적분 밖으로 나와 $G = \mu_1n_1 + \mu_2n_2$. (d) 순물질 $\mu = G_m$. 두 성분 l–g 평형: $\mu_A(\text{l}) = \mu_A(\text{g})$, $\mu_B(\text{l}) = \mu_B(\text{g})$(두 상의 $T$, $p$는 같다).</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p>$\mu_i$의 편미분에 고정하는 변수($T$, $p$, $n_{j\ne i}$)를 모두 적었는가. (c)에서 $T$, $p$ 일정 조건을 먼저 쓰고 적분했는가. [불확실] "조성을 일정하게 유지하며 넣는다"는 조건은 Atkins(p. 171~172)의 설명이고 강의에서는 "처음에는 물질이 하나도 없었는데 N몰까지 넣어주는 거에요"까지만 말했다. 조건을 적어 두면 $\mu_i$를 적분 밖으로 빼는 근거가 분명해진다.</p></div>
+<p class="lect-note">관련 강의: 1130 — 「단순 혼합물」 §1 닫힌계에서 열린계로("클로즈드 시스템은 N이 안 변해요", 식 1.1~1.3), §2 화학 퍼텐셜의 정의(식 2.1·2.2), §3 일정한 $T$, $p$에서 $G = \sum\mu_in_i$(식 3.1·3.2), §4 2성분 액체–기체 상평형(식 4.1). 「상변환」 §1 $\mu = G_m$(1118).</p>
+</div>

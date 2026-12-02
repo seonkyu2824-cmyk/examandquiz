@@ -1,0 +1,86 @@
+<!-- K22 · 5장 단순 혼합물 · benzene–toluene ideal solution의 액체–기체 평형 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>25 °C, benzene(A) + toluene(B), ideal solution, 둘 다 volatile, 밀폐 용기에서 액체상과 기체상이 평형. $p_A^*$ = 95 Torr, $p_B^*$ = 28 Torr (문제의 자료)</td></tr>
+<tr><td>구할 것</td><td>(a) 미지수 $x_A$, $y_A$, $T$, $p$의 평형 조건식과 degree of freedom (b) 전체 vapour pressure $p$와 $x_A$의 relation (c) $x_A$ = 0.40일 때 $p$, $y_A$ (d) benzene의 mole fraction이 더 큰 상</td></tr>
+<tr><td>쓰는 식</td><td>$\mu_{A}(\text{l}) = \mu_{A}(\text{g})$, $\mu_{B}(\text{l}) = \mu_{B}(\text{g})$(「단순 혼합물」 §4, 식 4.1), phase rule $F = C - P + 2$(식 4.2), Raoult's law $p_A = x_Ap_A^*$(§5, 식 5.1), Dalton $p = p_A + p_B$, $y_A = p_A/p$</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<defs><marker id="k22m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2430"/></marker></defs>
+<line x1="70.0" y1="290.0" x2="505.0" y2="290.0" stroke="#1f2430" stroke-width="1.5" marker-end="url(#k22m0)"/>
+<line x1="70.0" y1="290.0" x2="70.0" y2="18.0" stroke="#1f2430" stroke-width="1.5" marker-end="url(#k22m0)"/>
+<text x="78.0" y="24.0" fill="#1f2430">p / Torr</text>
+<text x="505.0" y="328.0" fill="#1f2430" text-anchor="end">x<tspan dy="4" font-size="9">A</tspan><tspan dy="-4">, y</tspan><tspan dy="4" font-size="9">A</tspan></text>
+<line x1="470.0" y1="290.0" x2="470.0" y2="30.0" stroke="#1f2430" stroke-width="1.5"/>
+<line x1="66.0" y1="290.0" x2="70.0" y2="290.0" stroke="#1f2430" stroke-width="1"/>
+<text x="62.0" y="294.0" fill="#1f2430" font-size="11" text-anchor="end">0</text>
+<line x1="66.0" y1="240.5" x2="70.0" y2="240.5" stroke="#1f2430" stroke-width="1"/>
+<text x="62.0" y="244.5" fill="#1f2430" font-size="11" text-anchor="end">20</text>
+<line x1="66.0" y1="191.0" x2="70.0" y2="191.0" stroke="#1f2430" stroke-width="1"/>
+<text x="62.0" y="195.0" fill="#1f2430" font-size="11" text-anchor="end">40</text>
+<line x1="66.0" y1="141.4" x2="70.0" y2="141.4" stroke="#1f2430" stroke-width="1"/>
+<text x="62.0" y="145.4" fill="#1f2430" font-size="11" text-anchor="end">60</text>
+<line x1="66.0" y1="91.9" x2="70.0" y2="91.9" stroke="#1f2430" stroke-width="1"/>
+<text x="62.0" y="95.9" fill="#1f2430" font-size="11" text-anchor="end">80</text>
+<line x1="66.0" y1="42.4" x2="70.0" y2="42.4" stroke="#1f2430" stroke-width="1"/>
+<text x="62.0" y="46.4" fill="#1f2430" font-size="11" text-anchor="end">100</text>
+<line x1="70.0" y1="290.0" x2="70.0" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="70.0" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">0.0</text>
+<line x1="150.0" y1="290.0" x2="150.0" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="150.0" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">0.2</text>
+<line x1="230.0" y1="290.0" x2="230.0" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="230.0" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">0.4</text>
+<line x1="310.0" y1="290.0" x2="310.0" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="310.0" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">0.6</text>
+<line x1="390.0" y1="290.0" x2="390.0" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="390.0" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">0.8</text>
+<line x1="470.0" y1="290.0" x2="470.0" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="470.0" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">1.0</text>
+<path d="M70.0,220.7 L470.0,54.8" fill="none" stroke="#2563a8" stroke-width="2.6"/>
+<path d="M70.0,220.7 L72.0,220.4 L74.0,220.2 L76.0,219.9 L78.0,219.7 L80.1,219.4 L82.1,219.2 L84.1,218.9 L86.1,218.6 L88.1,218.4 L90.1,218.1 L92.1,217.9 L94.1,217.6 L96.1,217.3 L98.1,217.0 L100.2,216.8 L102.2,216.5 L104.2,216.2 L106.2,215.9 L108.2,215.7 L110.2,215.4 L112.2,215.1 L114.2,214.8 L116.2,214.5 L118.2,214.2 L120.3,213.9 L122.3,213.6 L124.3,213.3 L126.3,213.0 L128.3,212.7 L130.3,212.4 L132.3,212.1 L134.3,211.8 L136.3,211.5 L138.3,211.2 L140.4,210.8 L142.4,210.5 L144.4,210.2 L146.4,209.9 L148.4,209.5 L150.4,209.2 L152.4,208.9 L154.4,208.5 L156.4,208.2 L158.4,207.9 L160.5,207.5 L162.5,207.2 L164.5,206.8 L166.5,206.5 L168.5,206.1 L170.5,205.7 L172.5,205.4 L174.5,205.0 L176.5,204.6 L178.5,204.3 L180.6,203.9 L182.6,203.5 L184.6,203.1 L186.6,202.7 L188.6,202.3 L190.6,201.9 L192.6,201.5 L194.6,201.1 L196.6,200.7 L198.6,200.3 L200.7,199.9 L202.7,199.5 L204.7,199.1 L206.7,198.7 L208.7,198.2 L210.7,197.8 L212.7,197.4 L214.7,196.9 L216.7,196.5 L218.7,196.0 L220.8,195.6 L222.8,195.1 L224.8,194.6 L226.8,194.2 L228.8,193.7 L230.8,193.2 L232.8,192.7 L234.8,192.3 L236.8,191.8 L238.8,191.3 L240.9,190.8 L242.9,190.3 L244.9,189.8 L246.9,189.2 L248.9,188.7 L250.9,188.2 L252.9,187.7 L254.9,187.1 L256.9,186.6 L258.9,186.0 L261.0,185.5 L263.0,184.9 L265.0,184.3 L267.0,183.8 L269.0,183.2 L271.0,182.6 L273.0,182.0 L275.0,181.4 L277.0,180.8 L279.0,180.2 L281.1,179.6 L283.1,178.9 L285.1,178.3 L287.1,177.7 L289.1,177.0 L291.1,176.4 L293.1,175.7 L295.1,175.0 L297.1,174.4 L299.1,173.7 L301.2,173.0 L303.2,172.3 L305.2,171.6 L307.2,170.8 L309.2,170.1 L311.2,169.4 L313.2,168.6 L315.2,167.9 L317.2,167.1 L319.2,166.3 L321.3,165.5 L323.3,164.7 L325.3,163.9 L327.3,163.1 L329.3,162.3 L331.3,161.4 L333.3,160.6 L335.3,159.7 L337.3,158.8 L339.3,158.0 L341.4,157.1 L343.4,156.2 L345.4,155.2 L347.4,154.3 L349.4,153.4 L351.4,152.4 L353.4,151.4 L355.4,150.4 L357.4,149.4 L359.4,148.4 L361.5,147.4 L363.5,146.3 L365.5,145.3 L367.5,144.2 L369.5,143.1 L371.5,142.0 L373.5,140.8 L375.5,139.7 L377.5,138.5 L379.5,137.4 L381.6,136.2 L383.6,134.9 L385.6,133.7 L387.6,132.4 L389.6,131.2 L391.6,129.9 L393.6,128.5 L395.6,127.2 L397.6,125.8 L399.6,124.4 L401.7,123.0 L403.7,121.6 L405.7,120.1 L407.7,118.6 L409.7,117.1 L411.7,115.6 L413.7,114.0 L415.7,112.4 L417.7,110.8 L419.7,109.1 L421.8,107.4 L423.8,105.7 L425.8,104.0 L427.8,102.2 L429.8,100.4 L431.8,98.5 L433.8,96.6 L435.8,94.7 L437.8,92.7 L439.8,90.7 L441.9,88.7 L443.9,86.6 L445.9,84.4 L447.9,82.2 L449.9,80.0 L451.9,77.7 L453.9,75.4 L455.9,73.0 L457.9,70.6 L459.9,68.1 L462.0,65.6 L464.0,63.0 L466.0,60.3 L468.0,57.6 L470.0,54.8" fill="none" stroke="#c0392b" stroke-width="2.6"/>
+<line x1="230.0" y1="154.3" x2="347.4" y2="154.3" stroke="#1f2430" stroke-width="1.6"/>
+<circle cx="230.0" cy="154.3" r="4.5" fill="#2563a8" stroke="#2563a8" stroke-width="1.5"/>
+<circle cx="347.4" cy="154.3" r="4.5" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/>
+<line x1="230.0" y1="154.3" x2="230.0" y2="290.0" stroke="#888" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="347.4" y1="154.3" x2="347.4" y2="290.0" stroke="#888" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="224.0" y="146.3" fill="#2563a8" font-size="12" text-anchor="end">x<tspan dy="4" font-size="9">A</tspan><tspan dy="-4"> = 0.40</tspan></text>
+<text x="355.4" y="170.3" fill="#c0392b" font-size="12">y<tspan dy="4" font-size="9">A</tspan><tspan dy="-4"> = 0.69</tspan></text>
+<text x="74.0" y="148.3" fill="#1f2430" font-size="11">54.8</text>
+<text x="78.0" y="42.4" fill="#2563a8" font-size="12">액상선(직선): p = p<tspan dy="4" font-size="9">B</tspan><tspan dy="-9" font-size="9">*</tspan><tspan dy="5"> + (p</tspan><tspan dy="4" font-size="9">A</tspan><tspan dy="-9" font-size="9">*</tspan><tspan dy="5"> − p</tspan><tspan dy="4" font-size="9">B</tspan><tspan dy="-9" font-size="9">*</tspan><tspan dy="5">)x</tspan><tspan dy="4" font-size="9">A</tspan></text>
+<text x="250.0" y="240.5" fill="#c0392b" font-size="12">기상선: p 대 y<tspan dy="4" font-size="9">A</tspan></text>
+<text x="78.0" y="236.7" fill="#1f2430" font-size="11">p<tspan dy="4" font-size="8">B</tspan><tspan dy="-9" font-size="8">*</tspan><tspan dy="5"> = 28</tspan></text>
+<text x="466.0" y="46.8" fill="#1f2430" font-size="11" text-anchor="end">p<tspan dy="4" font-size="8">A</tspan><tspan dy="-9" font-size="8">*</tspan><tspan dy="5"> = 95</tspan></text>
+<text x="118.0" y="116.7" fill="#1f2430" font-size="12">액체</text>
+<text x="390.0" y="252.9" fill="#1f2430" font-size="12">기체</text>
+</svg>
+<figcaption>25 °C에서 benzene–toluene의 $p$–$x_A$, $y_A$ 그래프(축척 있음). 파란 직선은 액상선 $p = p_B^* + (p_A^* - p_B^*)x_A$, [보충: 강의 밖, Atkins 5C] 빨간 곡선은 같은 압력에서의 기체 조성 $y_A$를 이은 기상선이다. $x_A$ = 0.40의 액체(파란 점)는 $p$ = 54.8 Torr에서 $y_A$ = 0.69의 기체(빨간 점)와 평형이다. 기체 쪽 점이 오른쪽(benzene이 더 많은 쪽)에 있다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 평형 조건.</b> 두 성분이 액체와 기체 사이를 오가므로, 평형에서는 성분마다 두 상의 화학 퍼텐셜이 같다(두 상의 $T$, $p$도 같다).
+$$\mu_A(\text{l};\,T, p, x_A) = \mu_A(\text{g};\,T, p, y_A), \qquad \mu_B(\text{l};\,T, p, x_A) = \mu_B(\text{g};\,T, p, y_A)$$
+($x_B = 1 - x_A$, $y_B = 1 - y_A$이므로 조성은 $x_A$, $y_A$ 하나씩이면 된다.) 미지수 4개($T$, $p$, $x_A$, $y_A$)에 식 2개이므로 자유롭게 정할 수 있는 것은 $4 - 2 = 2$개다.</li>
+<li><b>(a) phase rule.</b> 성분 수 $C$ = 2, 상의 수 $P$ = 2.
+$$F = C - P + 2 = 2 - 2 + 2 = 2$$
+위의 셈과 같다. 이 문제는 $T$(25 °C)를 정했으므로 $x_A$ 하나를 더 정하면 $p$와 $y_A$가 정해진다((c)).</li>
+<li><b>(b) relation의 유도.</b> ideal solution에서는 각 성분의 분압이 Raoult's law를 따른다.
+$$p_A = x_Ap_A^*, \qquad p_B = x_Bp_B^* = (1 - x_A)p_B^*$$
+기체상의 전체 압력은 분압의 합(Dalton)이다.
+$$p = p_A + p_B = x_Ap_A^* + (1 - x_A)p_B^* = p_B^* + (p_A^* - p_B^*)\,x_A$$
+전체 vapour pressure는 $x_A$에 대한 직선이며, $x_A$ = 0에서 $p_B^*$, $x_A$ = 1에서 $p_A^*$다. 기체상의 조성은 $y_A = p_A/p = x_Ap_A^*/p$다.</li>
+<li><b>(c) $x_A$ = 0.40.</b>
+$$p_A = (0.40)(95\ \text{Torr}) = 38.0\ \text{Torr}, \qquad p_B = (0.60)(28\ \text{Torr}) = 16.8\ \text{Torr}$$
+$$p = 38.0 + 16.8 = 54.8\ \text{Torr}, \qquad y_A = \frac{38.0}{54.8} = 0.693$$
+($y_B$ = 16.8/54.8 = 0.307.)</li>
+<li><b>(d) benzene의 mole fraction이 더 큰 쪽: 기체상.</b> $y_A$ = 0.693 &gt; $x_A$ = 0.40. 일반적으로
+$$\frac{y_A}{x_A} = \frac{p_A^*}{p}$$
+이고, $p$는 $p_B^*$와 $p_A^*$ 사이의 값이라 $p &lt; p_A^*$이므로 $y_A &gt; x_A$다. benzene이 순수한 증기압이 더 큰(더 휘발성인) 성분이어서 기체상에 더 많이 들어간다. [보충] 이것이 증류로 두 성분을 나눌 수 있는 이유다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $\mu_A(\text{l}) = \mu_A(\text{g})$, $\mu_B(\text{l}) = \mu_B(\text{g})$(같은 $T$, $p$). 미지수 4개 − 식 2개 = 2, phase rule $F = C - P + 2 = 2 - 2 + 2$ = <b>2</b>. (b) $p_A = x_Ap_A^*$, $p_B = (1 - x_A)p_B^*$ → $p = p_B^* + (p_A^* - p_B^*)x_A$(직선). (c) $p$ = 38.0 + 16.8 = <b>54.8 Torr</b>, $y_A$ = 38.0/54.8 = <b>0.693</b>. (d) 기체상. $y_A/x_A = p_A^*/p &gt; 1$이기 때문이다. benzene이 더 휘발성이라($p_A^* &gt; p_B^*$) 기체에 더 많다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p>$p$가 $p_B^*$(28)와 $p_A^*$(95) 사이인가: 54.8 Torr. $y_A + y_B$ = 1. 그래프에서 기상선이 액상선 아래에 있고, 같은 압력에서 기체 쪽 점이 benzene이 많은 쪽에 있는가.</p></div>
+<p class="lect-note">관련 강의: 1130 — 「단순 혼합물」 §4 2성분 액체–기체 상평형(미지수 $T$, $P$, $X_A$, $Y_A$ 4개와 방정식 2개, "두 개를 여기서 픽스를 해줘야 해", phase rule 식 4.2), §5 이상 용액과 Raoult's law(식 5.1). 나침반 23 기말의 에탄올–물 l–g 평형 문항과 같은 유형.</p>
+</div>

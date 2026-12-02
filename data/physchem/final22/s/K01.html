@@ -1,0 +1,37 @@
+<!-- K01 · 3장 제2법칙 · Carnot engine의 efficiency와 ΔS_total 판정 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>고온 열원(hot reservoir) $T_h$ = 800 K, 저온 열원(cold reservoir) $T_c$ = 300 K. 한 사이클(cycle)마다 engine이 받는 열 $q_h$ = 2000 J. 부호: 계(engine)가 받으면 +. 열원은 매우 커서 온도가 변하지 않는다</td></tr>
+<tr><td>구할 것</td><td>(a) Carnot 기관의 효율(efficiency) $\eta$, $q_c$, 한 사이클에 바깥으로 하는 일 (b) 일 1000 J인 실제 기관: engine·hot·cold의 $\Delta S$와 $\Delta S_{total}$, 판정 (c) 일 1400 J 주장이 불가능함과 Kelvin·Clausius 서술의 관계</td></tr>
+<tr><td>쓰는 식</td><td>사이클 한 바퀴: $\Delta U = q_h + q_c + w = 0$ (ΔU = q + w). $\eta = \dfrac{|w|}{q_h} = 1 + \dfrac{q_c}{q_h}$(「제2법칙」 §6), Carnot: $\dfrac{q_c}{q_h} = -\dfrac{T_c}{T_h}$, $\eta = 1 - \dfrac{T_c}{T_h}$(§8). 열원의 엔트로피 변화 $\Delta S = q_{열원}/T$, 고립계 $\Delta S_{total} \ge 0$(§14·§15)</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) Carnot 기관(가역).</b> 모든 과정이 가역(reversible)이므로
+$$\eta = 1 - \frac{T_c}{T_h} = 1 - \frac{300\ \text{K}}{800\ \text{K}} = 0.625$$
+$$q_c = -q_h\frac{T_c}{T_h} = -(2000\ \text{J})\times\frac{300}{800} = -750\ \text{J}$$
+$q_c$가 음수인 것은 engine이 cold reservoir에 750 J을 내보낸다는 뜻이다. 한 사이클이 끝나면 engine은 처음 상태로 돌아오므로 $\Delta U = 0$이다.
+$$w = -(q_h + q_c) = -(2000 - 750)\ \text{J} = -1250\ \text{J}$$
+$w$가 음수 → engine이 바깥으로 <b>1250 J</b>의 일을 한다. 확인: $\eta = 1250/2000 = 0.625$.</li>
+<li><b>(b) 실제(비가역) 기관, 일 1000 J.</b> 바깥으로 1000 J의 일을 하므로 $w = -1000$ J. 한 사이클에서 $\Delta U = 0$이므로
+$$q_c = -(q_h + w) = -(2000 - 1000)\ \text{J} = -1000\ \text{J}$$
+곧 cold reservoir는 1000 J을 받는다. 세 부분의 엔트로피 변화는 다음과 같다.
+<ul><li>engine: 엔트로피는 상태함수(state function)이고 한 사이클 뒤 처음 상태로 돌아오므로 $\Delta S_{engine} = 0$.</li>
+<li>hot reservoir: 2000 J을 내준다. 열원은 매우 커서 온도가 그대로이므로 열원 쪽에서는 이 열 출입을 가역으로 볼 수 있다. $\Delta S_{hot} = \dfrac{-2000\ \text{J}}{800\ \text{K}} = -2.50\ \text{J K}^{-1}$</li>
+<li>cold reservoir: 1000 J을 받는다. $\Delta S_{cold} = \dfrac{+1000\ \text{J}}{300\ \text{K}} = +3.33\ \text{J K}^{-1}$</li></ul>
+engine과 두 열원을 합친 전체는 바깥과 아무것도 주고받지 않는 고립계(isolated system, 곧 이 과정의 '우주')다.
+$$\Delta S_{total} = 0 - 2.50 + 3.33 = +0.83\ \text{J K}^{-1} &gt; 0$$
+고립계의 엔트로피가 늘었으므로 이 과정은 <b>가능하고, 비가역(자발적)</b>이다. 효율은 $1000/2000 = 0.50$으로 Carnot 효율 0.625보다 작다. (a)의 가역 기관이라면 $\Delta S_{total} = -2.50 + 750/300 = 0$이다.</li>
+<li><b>(c) 일 1400 J 주장.</b> 같은 방법으로 $q_c = -(2000 - 1400)\ \text{J} = -600$ J.
+$$\Delta S_{total} = 0 + \frac{-2000\ \text{J}}{800\ \text{K}} + \frac{+600\ \text{J}}{300\ \text{K}} = -2.50 + 2.00 = -0.50\ \text{J K}^{-1} &lt; 0$$
+고립계의 엔트로피가 줄어드는 과정은 Clausius 부등식에서 나온 $\Delta S_{isolated} \ge 0$에 어긋나므로 <b>불가능</b>하다. 효율로 보아도 $1400/2000 = 0.70 &gt; 0.625$로, 같은 두 열원 사이의 가역 기관보다 효율이 높다.</li>
+<li><b>(c) 제2법칙의 서술과의 연결.</b> 이런 기관이 있다면 Carnot 기관을 거꾸로 돌린 냉동기(refrigerator)와 묶어 제2법칙의 서술을 어기는 장치를 만들 수 있다(「제2법칙」 §9의 논증).
+<ul><li><b>Kelvin 서술 위반:</b> 주장된 기관이 hot에서 2000 J을 받아 1400 J의 일을 하고 cold에 600 J을 버린다. 그중 1250 J의 일로 Carnot 냉동기를 돌려 cold에서 750 J을 빼 hot에 2000 J을 돌려준다. 합하면 hot은 변화가 없고, cold에서 열 150 J(= 750 − 600)이 빠져 그대로 일 150 J(= 1400 − 1250)이 된다. "하나의 열원에서 받은 열을 모두 일로 바꾸는 것 말고는 아무 변화도 없는 순환 과정"이 되어 Kelvin 서술에 어긋난다.</li>
+<li><b>Clausius 서술 위반:</b> 일 1400 J을 모두 Carnot 냉동기에 넣으면 냉동기는 cold에서 840 J을 빼 hot에 2240 J(= 1400/0.625)을 보낸다. 합하면 일은 0인데 cold에서 240 J(= 840 − 600)이 빠져 hot에 240 J(= 2240 − 2000)이 들어간다. "다른 변화 없이 열이 차가운 곳에서 뜨거운 곳으로 저절로 옮겨 가는 것"이 되어 Clausius 서술에 어긋난다.</li></ul>
+따라서 두 열원 사이에서 어떤 기관도 가역(Carnot) 기관보다 효율이 높을 수 없고, 이것을 엔트로피로 말한 것이 $\Delta S_{total} &lt; 0$은 불가능하다는 (c)의 계산이다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $\eta$ = 0.625, $q_c$ = −750 J, 바깥으로 하는 일 1250 J. (b) $\Delta S_{engine}$ = 0, $\Delta S_{hot}$ = −2.50 J K⁻¹, $\Delta S_{cold}$ = +3.33 J K⁻¹, $\Delta S_{total}$ = +0.83 J K⁻¹ &gt; 0 → 고립계의 엔트로피가 늘어나므로 가능한 비가역 과정. (c) $q_c$ = −600 J, $\Delta S_{total}$ = −2.50 + 2.00 = −0.50 J K⁻¹ &lt; 0 → 고립계의 엔트로피가 줄 수 없으므로 불가능($\eta$ = 0.70 &gt; 0.625). 이 기관과 Carnot 냉동기를 묶으면 한 열원의 열을 모두 일로 바꾸거나(Kelvin 서술 위반), 일 없이 열을 cold → hot으로 옮기게(Clausius 서술 위반) 된다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p>부호: engine이 내보내는 열 $q_c$와 하는 일 $w$는 음수, 열원의 $\Delta S$는 열원이 받은 열(engine 쪽 부호의 반대)로 계산했다. 크기: (b)의 효율 0.50 &lt; 0.625 &lt; (c)의 0.70이고, $\Delta S_{total}$의 부호가 각각 +, 0, −로 효율 순서와 맞는다. engine의 $\Delta S$를 0으로 둔 것은 사이클이기 때문이다(비가역 기관도 같다).</p></div>
+<p class="lect-note">관련 강의: 1028·1102 — 「제2법칙」 §6 효율 $\eta = 1 + q_c/q_h$, §8 $\eta = 1 - T_c/T_h$, §9 가역 기관보다 효율이 높은 기관이 있으면 Clausius 서술을 어긴다는 논증, §2·§3 Kelvin·Clausius 서술(1028). 1102 §14 고립계 $\Delta S \ge 0$. 1104 §15 $\Delta S_{total} = \Delta S_{sys} + \Delta S_{sur}$.</p>
+</div>

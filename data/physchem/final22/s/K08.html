@@ -1,0 +1,30 @@
+<!-- K08 · 3장 제2법칙 · 2NO₂ → N₂O₄의 반응 깁스 에너지 — 두 가지 방법 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>298.15 K, 1 bar, 2 NO₂(g) → N₂O₄(g). NO₂: $\Delta_fH^\circ$ = +33.18 kJ mol⁻¹, $\Delta_fG^\circ$ = +51.31 kJ mol⁻¹, $S_m^\circ$ = 240.06 J K⁻¹ mol⁻¹. N₂O₄: +9.16, +97.89, 304.29 (문제의 표)</td></tr>
+<tr><td>구할 것</td><td>(a) $\Delta_rH^\circ$, $\Delta_rS^\circ$ (b) $\Delta_rG^\circ$ 두 방법과 비교 (c) "이 반응이 spontaneous한지는 $\Delta_rH^\circ$의 부호만 보면 알 수 있다"의 옳고 그름 (d) $\Delta_rG^\circ$의 부호가 바뀌는 온도와 그 위에서 유리한 방향</td></tr>
+<tr><td>쓰는 식</td><td>$\Delta_rX^\circ = \sum\nu X(\text{생성물}) - \sum\nu X(\text{반응물})$. 반응 엔트로피는 절대값 $S_m^\circ$로(「제2법칙」 §22, 식 22.1). $\Delta_rG^\circ = \sum\nu\Delta_fG^\circ$ 또는 $\Delta_rH^\circ - T\Delta_rS^\circ$(§25, 식 25.1). $\Delta S_{total} = \Delta S + \Delta S_{sur}$, $\Delta S_{sur} = -\Delta H/T$(§15, §23)</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 반응 엔탈피와 반응 엔트로피.</b> 생성물 1 mol N₂O₄, 반응물 2 mol NO₂.
+$$\Delta_rH^\circ = (+9.16) - 2(+33.18) = -57.20\ \text{kJ mol}^{-1}$$
+$$\Delta_rS^\circ = 304.29 - 2(240.06) = -175.83\ \text{J K}^{-1}\text{mol}^{-1}$$
+엔탈피는 생성 엔탈피의 차이로, 엔트로피는 제3법칙으로 정한 절대 엔트로피의 차이로 구한다. 기체 2 mol이 1 mol로 줄어 무질서가 줄므로 $\Delta_rS^\circ &lt; 0$이 자연스럽다.</li>
+<li><b>(b) 방법 ① 생성 깁스 에너지로.</b>
+$$\Delta_rG^\circ = (+97.89) - 2(+51.31) = -4.73\ \text{kJ mol}^{-1}$$</li>
+<li><b>(b) 방법 ② $\Delta H - T\Delta S$로.</b> 단위를 kJ로 맞춘다($\Delta_rS^\circ = -0.17583$ kJ K⁻¹ mol⁻¹).
+$$\Delta_rG^\circ = \Delta_rH^\circ - T\Delta_rS^\circ = -57.20 - (298.15)(-0.17583) = -57.20 + 52.42 = -4.78\ \text{kJ mol}^{-1}$$</li>
+<li><b>(b) 비교.</b> 두 값은 −4.73과 −4.78 kJ mol⁻¹로 0.05 kJ mol⁻¹(약 1%) 다르고 부호가 같다. 표의 $\Delta_fH^\circ$, $\Delta_fG^\circ$, $S_m^\circ$는 따로 측정·반올림된 값이라 작은 차이가 생긴다. $\Delta_rG^\circ$는 큰 두 항(−57.20과 +52.42)의 차이라서 각 항의 작은 반올림 차이가 상대적으로 크게 드러난다.</li>
+<li><b>(c) 판단: 옳지 않다.</b> $\Delta_rH^\circ$의 부호만으로는 자발성을 말할 수 없다. 이 반응은 (a)에서 $\Delta_rH^\circ &lt; 0$(발열)이지만, 그것만으로 자발적이라고 하면 틀린다(강의: "ΔH가 낮아지면 자발적인가 — 그건 아닙니다"). 자발성의 기준은 우주(계 + 주위)의 엔트로피다. 일정한 $T$, $p$에서 반응이 내놓은 열은 주위의 엔트로피를 $\Delta S_{sur} = -\Delta_rH^\circ/T = +57200/298.15 = +191.85$ J K⁻¹ mol⁻¹만큼 늘리지만, 계의 엔트로피는 $\Delta_rS^\circ = -175.83$ J K⁻¹ mol⁻¹만큼 준다. 둘을 합해야 한다.
+$$\Delta S_{total} = -175.83 + 191.85 = +16.0\ \text{J K}^{-1}\text{mol}^{-1} &gt; 0$$
+이것은 $\Delta_rG^\circ = -T\Delta S_{total}$ = −4.78 kJ mol⁻¹ &lt; 0과 같은 판정이다. <b>옳은 설명:</b> "298.15 K, 1 bar(표준 상태)에서 $\Delta_rG^\circ = \Delta_rH^\circ - T\Delta_rS^\circ &lt; 0$, 곧 우주의 엔트로피가 늘어나므로 표준 상태 기준으로 정반응이 자발적이다. $\Delta_rH^\circ &lt; 0$은 유리한 요인이지만 $-T\Delta_rS^\circ$ = +52.42 kJ mol⁻¹이 거스르며, 그 싸움에서 엔탈피 항이 조금 이길 뿐이다."</li>
+<li><b>(d) 부호가 바뀌는 온도.</b> $\Delta_rH^\circ$와 $\Delta_rS^\circ$가 온도에 무관하다고 보면 $\Delta_rG^\circ = 0$에서
+$$T^* = \frac{\Delta_rH^\circ}{\Delta_rS^\circ} = \frac{-57200\ \text{J mol}^{-1}}{-175.83\ \text{J K}^{-1}\text{mol}^{-1}} = 325.3\ \text{K}$$
+$T &gt; T^*$이면 $-T\Delta_rS^\circ$(양수)가 $\Delta_rH^\circ$(음수)보다 커져 $\Delta_rG^\circ &gt; 0$이 된다. 그러면 정반응은 비자발적이고, <b>역반응 N₂O₄ → 2 NO₂(해리)</b>가 유리하다. 높은 온도일수록 엔트로피 항($T\Delta S$)의 비중이 커져 기체 분자 수가 늘어나는 쪽이 이긴다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $\Delta_rH^\circ$ = −57.20 kJ mol⁻¹, $\Delta_rS^\circ$ = −175.83 J K⁻¹ mol⁻¹. (b) ① $\sum\nu\Delta_fG^\circ$ = −4.73 kJ mol⁻¹, ② $\Delta_rH^\circ - T\Delta_rS^\circ$ = −57.20 + 52.42 = −4.78 kJ mol⁻¹. 두 값은 표의 반올림 차이(0.05 kJ mol⁻¹) 안에서 같다. (c) 틀렸다. $\Delta_rH^\circ$의 부호만으로는 알 수 없고 엔트로피 변화까지 봐야 한다. $\Delta S_{sur} = -\Delta_rH^\circ/T$ = +191.85와 $\Delta_rS^\circ$ = −175.83을 합한 우주의 $\Delta S_{total}$ = +16.0 J K⁻¹ mol⁻¹ &gt; 0(같은 말로 $\Delta_rG^\circ$ &lt; 0)이기 때문에 표준 상태에서 정반응이 자발적이다. (d) $T^*$ = 325.3 K. 그보다 높으면 $\Delta_rG^\circ &gt; 0$이라 역반응(N₂O₄ → 2 NO₂)이 유리하다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p>단위: $\Delta_rS^\circ$를 kJ K⁻¹ mol⁻¹로 바꿔 $T\Delta S$를 kJ로 맞췄다. 일관성: $-\Delta_rG^\circ/T$ = 4780/298.15 = 16.03 J K⁻¹ mol⁻¹이 (c)의 $\Delta S_{total}$ 16.02와 같다. $T^*$ = 325.3 K가 298.15 K보다 조금 높아, 298.15 K에서 $\Delta_rG^\circ$가 작은 음수인 것과 맞다.</p></div>
+<p class="lect-note">관련 강의: 1104 — 「제2법칙」 §15 계와 주위. 1111 — §22 반응 엔트로피(식 22.1, 절대값 사용), §23 깁스 에너지, §24 "ΔH가 낮아지면 자발적인가 — 그건 아닙니다", §25 반응 깁스 에너지 두 방법(식 25.1). HW3과 같은 유형.</p>
+</div>

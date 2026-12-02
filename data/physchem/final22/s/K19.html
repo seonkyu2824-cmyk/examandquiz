@@ -1,0 +1,31 @@
+<!-- K19 · 4장 상변환 · fusion 곡선의 적분형 유도와 압력을 가할 때 얼음의 녹는점 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>0 °C(273.15 K), 1 atm: ice 밀도 0.917 g cm⁻³, liquid 1.000 g cm⁻³, $\Delta_{fus}H$ = 6.01 kJ mol⁻¹, $M$ = 18.02 g mol⁻¹. 1 atm = 1.013 × 10⁵ Pa, 1 cm³ = 10⁻⁶ m³, 1 Pa m³ = 1 J (문제의 자료)</td></tr>
+<tr><td>구할 것</td><td>(a) Clapeyron 식에서 적분형 $p_2 - p_1 = (\Delta_{fus}H/\Delta_{fus}V)\ln(T_2/T_1)$의 유도와 가정 (b) $\Delta_{fus}V_m$ (c) melting point(녹는점)를 −1.00 °C로 낮추는 압력 (d) 기체 근사·perfect gas 식을 쓸 수 없는 이유와 $\Delta V$를 무시할 수 없는 이유</td></tr>
+<tr><td>쓰는 식</td><td>Clapeyron $dp/dT = \Delta_{fus}H/(T\Delta_{fus}V)$(「상변환」 §5, 식 5.6), 적분형(§8, 식 8.1·8.2). $V_m = M/\rho$</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 변수 분리.</b> Clapeyron 식에서 $p$와 $T$를 양쪽으로 나눈다.
+$$dp = \frac{\Delta_{fus}H}{\Delta_{fus}V}\cdot\frac{dT}{T}$$</li>
+<li><b>(a) 가정과 적분.</b> 가정: <b>① $\Delta_{fus}H$가 적분 범위에서 온도·압력에 무관하다. ② $\Delta_{fus}V$가 온도·압력에 무관하다</b>(고체와 액체는 거의 압축되지 않고, 적분하는 온도 범위가 좁다). 그러면 $\Delta_{fus}H/\Delta_{fus}V$를 상수로 적분 밖에 뺄 수 있다. 경계 위의 두 점 $(p_1, T_1)$, $(p_2, T_2)$ 사이를 적분하면
+$$\int_{p_1}^{p_2}dp = \frac{\Delta_{fus}H}{\Delta_{fus}V}\int_{T_1}^{T_2}\frac{dT}{T} \quad\Rightarrow\quad p_2 - p_1 = \frac{\Delta_{fus}H}{\Delta_{fus}V}\ln\frac{T_2}{T_1}$$
+기화 곡선과 달리 $\Delta V$를 기체 부피로 바꾸거나 perfect gas 식을 쓰는 단계가 없다.</li>
+<li><b>(b) 몰부피 변화.</b>
+$$V_m(\text{s}) = \frac{18.02\ \text{g mol}^{-1}}{0.917\ \text{g cm}^{-3}} = 19.651\ \text{cm}^3\text{mol}^{-1}, \qquad V_m(\text{l}) = \frac{18.02}{1.000} = 18.020\ \text{cm}^3\text{mol}^{-1}$$
+$$\Delta_{fus}V_m = V_m(\text{l}) - V_m(\text{s}) = -1.631\ \text{cm}^3\text{mol}^{-1} = -1.631\times10^{-6}\ \text{m}^3\text{mol}^{-1}$$
+얼음이 녹으면 부피가 준다.</li>
+<li><b>(c) −1.00 °C의 압력.</b> $p_1$ = 1.013 × 10⁵ Pa, $T_1$ = 273.15 K, $T_2$ = 272.15 K.
+$$\frac{\Delta_{fus}H}{\Delta_{fus}V_m} = \frac{6010\ \text{J mol}^{-1}}{-1.631\times10^{-6}\ \text{m}^3\text{mol}^{-1}} = -3.685\times10^{9}\ \text{Pa}, \qquad \ln\frac{272.15}{273.15} = -3.668\times10^{-3}$$
+$$p_2 - p_1 = (-3.685\times10^{9})(-3.668\times10^{-3})\ \text{Pa} = 1.351\times10^{7}\ \text{Pa}$$
+$$p_2 = 1.013\times10^{5} + 1.351\times10^{7} = 1.362\times10^{7}\ \text{Pa} \approx 134\ \text{atm}\ (136\ \text{bar})$$
+녹는점을 1 K 낮추는 데 약 134 atm이 필요하다.</li>
+<li><b>(d) 기체 근사와 perfect gas 식을 쓸 수 없는 이유.</b> 기화에서는 생기는 상이 기체라 $\Delta V \approx V_m(\text{g})$로 근사하고 $V_m(\text{g}) = RT/p$를 쓸 수 있었다. 융해는 고체 → 액체로 두 상이 모두 응축상이라 기체가 없다. 두 몰부피(19.65와 18.02 cm³ mol⁻¹)가 비슷한 크기라 어느 하나를 무시할 수도 없고, 응축상에는 perfect gas 상태방정식이 성립하지 않는다.</li>
+<li><b>(d) $\Delta V$가 작아도 무시할 수 없는 이유.</b> $\Delta_{fus}V$는 매우 작지만 <b>분모</b>에 있다. 작은 값을 0으로 두면 기울기 $dp/dT$가 무한대가 되어 버린다. 실제로는 작은 $\Delta V$ 때문에 기울기가 매우 크고(−1.35 × 10⁷ Pa K⁻¹), 그 크기를 정하는 것이 바로 $\Delta V$의 값이다(강의: "분모에 있을 때는 무시하면 안 돼요"). 부호 또한 $\Delta V$가 정한다(물은 음).</li>
+</ol>
+<p class="ans"><b>답</b> (a) $dp = (\Delta_{fus}H/\Delta_{fus}V)\,dT/T$. 가정: $\Delta_{fus}H$와 $\Delta_{fus}V$가 온도·압력에 무관(상수로 밖에 뺀다). $p_1 \to p_2$, $T_1 \to T_2$로 적분하면 $p_2 - p_1 = (\Delta_{fus}H/\Delta_{fus}V)\ln(T_2/T_1)$. (b) $\Delta_{fus}V_m$ = 18.02 − 19.65 = <b>−1.631 cm³ mol⁻¹</b>(−1.631 × 10⁻⁶ m³ mol⁻¹). (c) $p_2$ = 1.013 × 10⁵ + 1.351 × 10⁷ = <b>1.36 × 10⁷ Pa ≈ 134 atm</b>(136 bar). (d) 융해에는 기체상이 없어 $\Delta V \approx V_m(\text{g})$와 $V_m = RT/p$를 쓸 수 없고(두 상의 부피가 비슷), $\Delta V$는 작지만 분모에 있어 무시하면 기울기가 무한대가 되므로 그 작은 값이 기울기의 크기와 부호를 정한다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p>부호: $\Delta V &lt; 0$, $\ln(T_2/T_1) &lt; 0$ → $p_2 &gt; p_1$(녹는점을 낮추려면 압력을 올린다). 크기: 1 K 낮추는 데 약 134 atm, 곧 1 atm당 약 0.0075 K. 선형 근사 $\Delta p \approx (\Delta H/\Delta V)(\Delta T/T_1)$ = 1.349 × 10⁷ Pa와 거의 같다. 단위: J m⁻³ = Pa.</p></div>
+<p class="lect-note">관련 강의: 1123 — 「상변환」 §5 Clapeyron 식, §6 융해 곡선이 가파른 이유와 물의 음의 기울기. 1125 — §8 융해 곡선의 적분형(식 8.1·8.2, "이것도 마찬가지로 똑같은 문제 낼 수 있겠죠", "분모에 있을 때는 무시를 하면 안 돼요"). 1130 — §8 복습(학생이 적분형을 다시 유도).</p>
+</div>

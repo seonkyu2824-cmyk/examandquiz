@@ -1,0 +1,33 @@
+<!-- K17 · 4장 상변환 · Clausius–Clapeyron equation — 낮은 기압에서 benzene의 끓는점 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>benzene: normal boiling point $T_1$ = 353.2 K($p_1$ = 1 atm), $\Delta_{vap}H$ = 30.8 kJ mol⁻¹. 물: 373.15 K, 40.7 kJ mol⁻¹. $p_2$ = 0.500 atm. $R$ = 8.314 J K⁻¹ mol⁻¹ (문제의 상수)</td></tr>
+<tr><td>구할 것</td><td>(a) Clausius–Clapeyron 식의 approximation, assumption, 적분에 더 필요한 가정 (b) 0.500 atm에서 benzene의 끓는점 (c) 물의 끓는점과, 더 많이 내려가는 물질 (d) 계산값과 실제 값의 차이 방향과 이유</td></tr>
+<tr><td>쓰는 식</td><td>Clapeyron $dp/dT = \Delta_{vap}H/(T\Delta_{vap}V)$(「상변환」 §5). $\Delta V \approx V_m(\text{g})$(식 7.1), $V_m(\text{g}) = RT/p$(식 7.2) → $d\ln p/dT = \Delta_{vap}H/(RT^2)$(식 7.4). 적분형 $\ln\dfrac{p_2}{p_1} = -\dfrac{\Delta_{vap}H}{R}\left(\dfrac{1}{T_2} - \dfrac{1}{T_1}\right)$(식 7.5·7.6)</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) approximation(근사).</b> 기체의 몰부피가 액체의 몰부피보다 훨씬 크므로 액체의 부피를 무시한다: $\Delta_{vap}V = V_m(\text{g}) - V_m(\text{l}) \approx V_m(\text{g})$. 실제로 작아서 무시해도 되는 것이다.</li>
+<li><b>(a) assumption(가정).</b> 증기를 perfect gas로 본다: $V_m(\text{g}) = RT/p$. 실제 증기는 완전기체가 아니지만 그렇다고 두는 것이다. 두 가지를 Clapeyron 식에 넣으면
+$$\frac{dp}{dT} = \frac{\Delta_{vap}H}{T(RT/p)} \quad\Rightarrow\quad \frac{d\ln p}{dT} = \frac{\Delta_{vap}H}{RT^2}$$
+<b>적분할 때 더 필요한 가정:</b> $\Delta_{vap}H$가 적분하는 온도 범위에서 온도에 무관하다(상수로 밖으로 뺀다). 그러면 $p_1, T_1$에서 $p_2, T_2$까지 적분하여 위의 적분형을 얻는다.</li>
+<li><b>(b) benzene.</b> 적분형을 $T_2$에 대해 풀면
+$$\frac{1}{T_2} = \frac{1}{T_1} - \frac{R}{\Delta_{vap}H}\ln\frac{p_2}{p_1}$$
+$$\frac{1}{T_2} = \frac{1}{353.2\ \text{K}} - \frac{8.314\ \text{J K}^{-1}\text{mol}^{-1}}{30800\ \text{J mol}^{-1}}\ln(0.500) = 2.8313\times10^{-3} + 1.871\times10^{-4} = 3.0184\times10^{-3}\ \text{K}^{-1}$$
+$$T_2 = 331.3\ \text{K}\ (58.2\ ^\circ\text{C}), \qquad \Delta T = -21.9\ \text{K}$$
+압력의 비만 들어가므로 atm 그대로 쓴다. $\Delta_{vap}H$는 J 단위로 바꿨다.</li>
+<li><b>(c) 물.</b>
+$$\frac{1}{T_2} = \frac{1}{373.15} - \frac{8.314}{40700}\ln(0.500) = 2.6799\times10^{-3} + 1.416\times10^{-4} = 2.8215\times10^{-3}\ \text{K}^{-1}$$
+$$T_2 = 354.4\ \text{K}\ (81.3\ ^\circ\text{C}), \qquad \Delta T = -18.7\ \text{K}$$
+같은 압력 감소(1 → 0.500 atm)에서 <b>benzene의 끓는점이 더 많이 내려간다</b>(21.9 K &gt; 18.7 K). 작은 변화에서 $\Delta T \approx \dfrac{RT^2}{\Delta_{vap}H}\Delta\ln p$인데, $T^2/\Delta_{vap}H$가 benzene 4.05, 물 3.42 K² mol J⁻¹로 benzene이 크다. 끓는점에 비해 기화 엔탈피가 작은(분자 사이 인력이 약한, 물은 수소결합) 물질일수록 증기압이 온도에 덜 민감해 같은 압력 변화에 끓는점이 크게 움직인다.</li>
+<li><b>(d) 계산값과 실제 값.</b> 실제 끓는점은 계산값(331.3 K)보다 <b>조금 높을</b> 것으로 예상한다. 세 가정이 모두 계산된 끓는점을 지나치게 낮추는 쪽이기 때문이다.
+<ul><li>$\Delta_{vap}H$ 일정: 실제 $\Delta_{vap}H$는 온도가 낮을수록 조금 크다. 353 K 값을 낮은 온도까지 그대로 쓰면 $\Delta H$를 작게 잡은 셈이고, 위 식에서 $\Delta H$가 작을수록 $1/T_2$가 커져 $T_2$가 낮게 나온다.</li>
+<li>perfect gas: 실제 증기는 분자 사이 인력 때문에 몰부피가 $RT/p$보다 작다. 분모 $\Delta V$를 크게 잡았으므로 기울기 $dp/dT$를 작게 계산했고, 같은 압력 감소에 필요한 온도 감소를 과대평가한다.</li>
+<li>액체 부피 무시: 같은 방향으로 $\Delta V$를 크게 잡는 것이다.</li></ul>
+수업의 덴버 문제에서도 계산값보다 실제 끓는점이 높았다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) approximation: $\Delta_{vap}V \approx V_m(\text{g})$(액체 부피 무시). assumption: 증기를 perfect gas로 봄($V_m = RT/p$). 적분할 때는 $\Delta_{vap}H$가 온도에 무관하다고 가정한다. (b) $1/T_2 = 1/353.2 - (8.314/30800)\ln 0.500$ → $T_2$ = <b>331.3 K(58.2 °C)</b>, 21.9 K 내려감. (c) 물 $T_2$ = 354.4 K(81.3 °C), 18.7 K 내려감 → benzene이 더 많이 내려간다($T^2/\Delta_{vap}H$가 더 큼). (d) 실제 끓는점이 계산값보다 조금 높을 것이다. $\Delta_{vap}H$는 낮은 온도에서 더 크고, 실제 증기의 부피는 $RT/p$보다 작아(인력), 가정들이 모두 기울기 $dp/dT$를 작게 만들어 끓는점을 지나치게 많이 내리기 때문이다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p>부호: $\ln 0.500 &lt; 0$이라 $1/T_2 &gt; 1/T_1$, 곧 $T_2 &lt; T_1$(압력이 낮으면 끓는점이 낮다). 단위: $R/\Delta H$가 K⁻¹. [불확실] benzene의 0.500 atm 실제 끓는점은 확인하지 않았다. (d)의 방향은 가정의 방향과 수업의 덴버 결과로 판단한 것이다.</p></div>
+<p class="lect-note">관련 강의: 1123 — 「상변환」 §5 Clapeyron 식. 1125 — §7 Clausius–Clapeyron 식(approximation과 assumption의 구분, $\Delta H$ 온도 무관 가정, 식 7.1~7.6), §9 수업 문제 덴버의 끓는점(실제 값이 더 높은 이유).</p>
+</div>
