@@ -4,10 +4,7 @@ window.EXAM_SUBJECTS = [
   { id: "physchem", name: "공업물리화학입문", examDate: null, sets: [
     { id: "final22", title: "기말 대비 예상 문제 22문항 (3장 12 · 4장 7 · 5장 3, 11/30 강의까지)", group: "기말 대비",
       count: 22, verified: true,
-      note: "물리화학팀이 출제한 예상 문제입니다. 스스로 푼 뒤 풀이를 펼쳐 봅니다." },
-    { id: "compass17",title: "나침반 — 기말 범위 6문항 (21 중간 1 · 23 퀴즈2 1 · 21 기말 3 · 23 기말 1)", group: "나침반",
-      count: 6, verified: true,
-      note: "나침반에서 고른 기말 범위 6문항입니다. 한글 문제문 아래에 영어 원문이 이어집니다. F21-3, F23-1에는 11월 30일까지 강의하지 않은 내용이 들어 있습니다. 스스로 푼 뒤 풀이를 펼쳐 봅니다." }
+      note: "물리화학팀이 출제한 예상 문제입니다. 스스로 푼 뒤 풀이를 펼쳐 봅니다." }
   ] },
   { id: "thermofluid", name: "열유체역학개론", examDate: null, sets: [
     { id: "fluid31", title: "유체 31문항 (기출 11 + 교재 지정 20)", group: "기말 대비",
