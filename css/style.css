@@ -339,3 +339,43 @@ textarea.essay {
 /* 그래도 줄일 수 없는 것(예: 나침반 9번 풀이의 긴 줄 안 수식 (2.00 mol)(8.314 …)(273.15 K))이 있으면
    쪽 전체가 아니라 그 문항 칸 안에서만 가로로 민다. */
 .q.q-html { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+/* ---------- 듣기 모드 ---------- */
+.listen-open-btn { margin-top: 12px; }
+body.listen-open main { padding-bottom: 200px; }
+.q.listening { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+.listen-panel {
+  position: fixed;
+  left: 50%;
+  bottom: 12px;
+  transform: translateX(-50%);
+  width: min(728px, calc(100% - 24px));
+  max-height: calc(100vh - 24px);
+  overflow-y: auto;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+  z-index: 50;
+}
+.lp-top { display: flex; align-items: flex-start; gap: 10px; }
+.lp-info { flex: 1; min-width: 0; }
+.lp-pos { margin: 0; font-weight: 600; }
+.lp-status { margin: 2px 0 0; color: var(--muted); font-size: 0.92rem; }
+.lp-ctrl { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.lp-ctrl .btn { flex: 1 1 auto; }
+.lp-play { min-width: 120px; }
+.lp-set { margin-top: 10px; }
+.lp-set summary { cursor: pointer; color: var(--muted); font-size: 0.92rem; }
+.lp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px 12px; margin: 10px 0 6px; }
+.lp-field { display: flex; flex-direction: column; gap: 3px; font-size: 0.85rem; color: var(--muted); }
+.lp-field select {
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 5px 6px;
+}

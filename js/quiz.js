@@ -631,6 +631,9 @@
       }
       footer.hidden = false;
       renderAll();
+      // 듣기 모드(js/listen.js)가 같은 세트를 읽을 수 있게 넘겨준다.
+      EQ.quiz = { data: d, items: items, subject: subject, subjectId: subjectId, setId: setId, visibleItems: visibleItems };
+      document.dispatchEvent(new CustomEvent("eq:quiz-ready"));
     })
     .catch(function (e) {
       fail("문제 파일을 불러오지 못했습니다 (" + e.message + "). 주소를 확인하거나 잠시 뒤 다시 열어 보세요.");
