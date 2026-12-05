@@ -191,15 +191,17 @@
   }
 
   // ---------- 재생 엔진 ----------
+  // 소리 없이 실패한 음성(크롬의 Google 온라인 음성 등). 이번 방문 동안은 다시 고르지 않는다.
+  var badVoices = {};
   function pickVoice() {
     var vs = synth.getVoices();
-    if (settings.voice) {
+    if (settings.voice && !badVoices[settings.voice]) {
       for (var k = 0; k < vs.length; k++) if (vs[k].voiceURI === settings.voice) return vs[k];
     }
     return bestKo(vs);
   }
   function bestKo(vs) {
-    var ko = vs.filter(function (v) { return /^ko/i.test(v.lang); });
+    var ko = vs.filter(function (v) { return /^ko/i.test(v.lang) && !badVoices[v.voiceURI]; });
     var nice = ko.filter(function (v) { return /Natural|Online|Google|Neural/i.test(v.name); });
     return nice[0] || ko[0] || null;
   }
@@ -214,6 +216,7 @@
     u.rate = settings.rate;
     P.utter = u; // 크롬에서 발화 객체가 수거되면 onend가 오지 않는다
     var finished = false;
+    var startedAt = Date.now();
     function next() {
       if (finished || tok !== P.token) return;
       finished = true;
@@ -221,14 +224,37 @@
       P.chunk++;
       speakChunks(step, tok, done);
     }
-    u.onend = next;
-    u.onerror = function (e) {
-      if (e.error === "interrupted" || e.error === "canceled") return;
+    // 이 음성이 소리를 못 냈다: 다른 음성으로 같은 조각을 다시 읽는다.
+    function failed(why) {
+      if (finished || tok !== P.token) return;
+      finished = true;
+      clearTimeout(P.watchdog);
+      if (v && !badVoices[v.voiceURI]) {
+        badVoices[v.voiceURI] = true;
+        var alt = pickVoice();
+        noteVoice(v.name + " 음성이 소리를 내지 못해 " + (alt ? alt.name : "기본 음성") + "(으)로 바꿨습니다 (" + why + ").");
+        synth.cancel();
+        setTimeout(function () { speakChunks(step, tok, done); }, 150);
+      } else {
+        P.chunk++;
+        speakChunks(step, tok, done);
+      }
+    }
+    u.onend = function () {
+      // 글이 꽤 긴데 곧바로 끝났다면 실제로는 아무 소리도 나지 않은 것이다.
+      if (text.length > 15 && Date.now() - startedAt < 250) return failed("바로 끝남");
       next();
     };
+    u.onerror = function (e) {
+      if (e.error === "interrupted" || e.error === "canceled") return;
+      failed(e.error || "오류");
+    };
     clearTimeout(P.watchdog);
+    u.onstart = function () { started = true; };
+    var started = false;
     P.watchdog = setTimeout(function () {
       if (finished || tok !== P.token) return;
+      if (!started) return failed("응답 없음");
       synth.cancel();
       next();
     }, (6 + text.length * 0.3) * 1000 / settings.rate);
@@ -492,7 +518,7 @@
     auto.value = "";
     sel.appendChild(auto);
     ko.forEach(function (v) {
-      var o = el("option", null, v.name);
+      var o = el("option", null, v.name + (v.localService === false ? " (온라인)" : ""));
       o.value = v.voiceURI;
       sel.appendChild(o);
     });
@@ -502,6 +528,35 @@
       ui.voiceNote.hidden = false;
       ui.voiceNote.textContent = "이 기기에 한국어 음성이 없습니다. 윈도우 설정 → 시간 및 언어 → 음성에서 한국어 음성을 추가하세요.";
     } else ui.voiceNote.hidden = true;
+  }
+
+  function noteVoice(msg) {
+    if (!ui.voiceNote) return;
+    ui.voiceNote.hidden = false;
+    ui.voiceNote.textContent = msg;
+  }
+
+  function testVoice() {
+    halt();
+    if (P.playing) { P.playing = false; keeper.pause(); paint(); }
+    var u = new SpeechSynthesisUtterance("안녕하세요. 이 목소리로 문제를 읽어 드립니다.");
+    var v = pickVoice();
+    if (v) u.voice = v;
+    u.lang = v ? v.lang : "ko-KR";
+    u.rate = settings.rate;
+    P.utter = u;
+    var t0 = Date.now(), ok = false;
+    u.onstart = function () { ok = true; };
+    u.onend = function () {
+      if (Date.now() - t0 < 250) noteVoice((v ? v.name : "기본 음성") + "이(가) 소리를 내지 못했습니다. 다른 목소리를 골라 보세요.");
+    };
+    u.onerror = function (e) {
+      noteVoice((v ? v.name : "기본 음성") + " 오류: " + (e.error || "알 수 없음") + ". 다른 목소리를 골라 보세요.");
+    };
+    setTimeout(function () {
+      if (!ok) noteVoice((v ? v.name : "기본 음성") + "이(가) 응답하지 않습니다. 다른 목소리를 골라 보세요.");
+    }, 4000);
+    setTimeout(function () { synth.speak(u); }, 120);
   }
 
   function buildPanel() {
@@ -565,6 +620,13 @@
       saveSettings();
     });
     grid.appendChild(voice.label);
+    var tb = el("button", "btn small lp-test", "목소리 들어보기");
+    tb.type = "button";
+    tb.addEventListener("click", testVoice);
+    var tbWrap = el("div", "lp-field");
+    tbWrap.appendChild(el("span", null, "\u00a0"));
+    tbWrap.appendChild(tb);
+    grid.appendChild(tbWrap);
     det.appendChild(grid);
     ui.voiceNote = el("p", "hint");
     ui.voiceNote.hidden = true;
