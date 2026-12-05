@@ -379,3 +379,24 @@ body.listen-open main { padding-bottom: 200px; }
   border-radius: 6px;
   padding: 5px 6px;
 }
+.lp-field.wide { grid-column: 1 / -1; }
+
+/* ---------- 교재 듣기 ---------- */
+.book-list > li { display: flex; flex-direction: column; gap: 6px; }
+.book-list > li > .book-card { flex: 1; }
+.book-listen { align-self: flex-start; text-decoration: none; }
+.book-pdf { margin-top: 8px; }
+.book-tracks .book-track { padding: 0; }
+.book-track details > summary {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  padding: 12px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+.book-track details > summary::-webkit-details-marker { display: none; }
+.book-track .track-title { font-weight: 600; }
+.book-track details > p, .book-track details > h4 { margin: 0 14px 10px; }
+.book-track details > h4 { margin-top: 14px; font-size: 0.98rem; }
+.book-track details[open] { padding-bottom: 6px; }

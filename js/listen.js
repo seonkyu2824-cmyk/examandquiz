@@ -53,6 +53,15 @@
   var Q = null; // quiz.js가 넘겨준 세트 정보
   var posKey = null;
 
+  function isBook() {
+    return !!Q && Q.kind === "book";
+  }
+  // 화면·상태 문구에 쓰는 이름: 문제 세트는 "문항 3", 교재는 절 제목.
+  function itemName(it) {
+    if (!it) return "";
+    return isBook() ? it.title : "문항 " + it.no;
+  }
+
   // ---------- HTML 조각을 글로 ----------
   function fragDoc(html) {
     var tpl = document.createElement("template");
@@ -181,11 +190,21 @@
     });
   }
 
+  // 교재 한 구간: 제목과 문단을 이어 읽는다. "## "로 시작하는 문단은 소제목.
+  function bookSteps(it) {
+    var lines = [it.title + "."];
+    (it.paras || []).forEach(function (p) {
+      if (/^## /.test(p)) lines.push(SP.tidy(SP.plain(p.slice(3))) + ".");
+      else lines.push(SP.tidy(SP.plain(p)));
+    });
+    return [say(lines, "교재")];
+  }
+
   function buildSteps(it) {
-    var p = Q.data.format === "html" ? htmlSteps(it) : Promise.resolve(textSteps(it));
+    var p = isBook() ? Promise.resolve(bookSteps(it)) : Q.data.format === "html" ? htmlSteps(it) : Promise.resolve(textSteps(it));
     return p.then(function (st) {
       st = st.filter(Boolean);
-      st.push({ kind: "wait", sec: 2, label: "다음 문항으로" });
+      st.push({ kind: "wait", sec: isBook() ? 1 : 2, label: isBook() ? "다음 구간으로" : "다음 문항으로" });
       return st;
     });
   }
@@ -320,7 +339,7 @@
         })
         .catch(function (e) {
           if (tok !== P.token) return;
-          status("문항 " + it.no + "을 불러오지 못해 건너뜁니다 (" + e.message + ")");
+          status(itemName(it) + "을(를) 불러오지 못해 건너뜁니다 (" + e.message + ")");
           P.idx++;
           P.steps = null;
           setTimeout(function () { loop(tok); }, 1500);
@@ -395,7 +414,7 @@
     highlight();
     paint();
     if (was) play();
-    else status("문항 " + (P.list[P.idx] ? P.list[P.idx].no : "") + "부터 들을 준비가 됐습니다");
+    else status(itemName(P.list[P.idx]) + "부터 들을 준비가 됐습니다");
   }
 
   function finish(msg) {
@@ -428,7 +447,7 @@
   function status(t) {
     if (!ui.status) return;
     var it = P.list[P.idx];
-    ui.pos.textContent = !it ? "" : String(it.no) === String(P.idx + 1) ? "문항 " + it.no + " / " + P.list.length : "문항 " + it.no + " · " + (P.idx + 1) + " / " + P.list.length;
+    ui.pos.textContent = !it ? "" : isBook() ? P.idx + 1 + " / " + P.list.length + " · " + it.title : String(it.no) === String(P.idx + 1) ? "문항 " + it.no + " / " + P.list.length : "문항 " + it.no + " · " + (P.idx + 1) + " / " + P.list.length;
     ui.status.textContent = t || "";
   }
 
@@ -451,6 +470,8 @@
     var li = document.getElementById("q-" + it.no);
     if (!li) return;
     li.classList.add("listening");
+    var det = li.querySelector("details");
+    if (det) det.open = true; // 교재: 지금 읽는 구간을 펼친다
     if (document.visibilityState === "visible") li.scrollIntoView({ block: "start", behavior: "smooth" });
   }
 
@@ -459,7 +480,7 @@
     var it = P.list[P.idx];
     try {
       navigator.mediaSession.metadata = new MediaMetadata({
-        title: it ? "문항 " + it.no : "듣기 모드",
+        title: it ? itemName(it) : "듣기 모드",
         artist: Q.data.title || "",
         album: Q.subject ? Q.subject.name : ""
       });
@@ -594,12 +615,15 @@
     det.appendChild(el("summary", null, "설정"));
     var grid = el("div", "lp-grid");
 
-    var startOpts = P.list.map(function (it, k) { return [k, "문항 " + it.no + (it.label && it.label !== String(it.no) ? " (" + it.label + ")" : "")]; });
-    var start = selectRow("시작 문항", startOpts, P.idx, function (v) { jump(+v); });
+    var startOpts = P.list.map(function (it, k) {
+      return [k, isBook() ? k + 1 + ". " + it.title : "문항 " + it.no + (it.label && it.label !== String(it.no) ? " (" + it.label + ")" : "")];
+    });
+    var start = selectRow(isBook() ? "시작 구간" : "시작 문항", startOpts, P.idx, function (v) { jump(+v); });
     ui.start = start.select;
+    if (isBook()) start.label.classList.add("wide");
     grid.appendChild(start.label);
 
-    grid.appendChild(selectRow("생각 시간", [[0, "없음"], [5, "5초"], [10, "10초"], [20, "20초"], [30, "30초"], [60, "1분"]], settings.think, function (v) {
+    if (!isBook()) grid.appendChild(selectRow("생각 시간", [[0, "없음"], [5, "5초"], [10, "10초"], [20, "20초"], [30, "30초"], [60, "1분"]], settings.think, function (v) {
       settings.think = +v;
       settingsChanged();
     }).label);
@@ -610,7 +634,7 @@
     }).label);
 
     var solLabel = Q.data.format === "html" ? "풀이" : "해설";
-    grid.appendChild(selectRow("정답 읽기", [["full", "정답 + " + solLabel], ["answer", "정답만"], ["off", "문제만"]], settings.sol, function (v) {
+    if (!isBook()) grid.appendChild(selectRow("정답 읽기", [["full", "정답 + " + solLabel], ["answer", "정답만"], ["off", "문제만"]], settings.sol, function (v) {
       settings.sol = v;
       settingsChanged();
     }).label);
@@ -650,7 +674,7 @@
     ui.openBtn.setAttribute("aria-expanded", "true");
     bindMediaKeys();
     paint();
-    status(P.idx > 0 ? "문항 " + P.list[P.idx].no + "부터 이어서 듣습니다. 재생을 누르세요." : "재생을 누르면 처음부터 읽습니다.");
+    status(P.idx > 0 ? itemName(P.list[P.idx]) + "부터 이어서 듣습니다. 재생을 누르세요." : "재생을 누르면 처음부터 읽습니다.");
     highlight();
   }
 

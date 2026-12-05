@@ -88,7 +88,7 @@
     var sec = el("section", "group books");
     var h = el("h2", "group-title", "교재");
     sec.appendChild(h);
-    sec.appendChild(el("p", "hint", "PDF 파일입니다. 누르면 새 탭에서 열립니다. 휴대전화 데이터로 열 때는 크기를 보세요."));
+    sec.appendChild(el("p", "hint", "PDF 파일입니다. 누르면 새 탭에서 열립니다. 휴대전화 데이터로 열 때는 크기를 보세요. 🎧 듣기를 누르면 본문을 소리로 읽어 줍니다."));
     var ul = el("ul", "sets book-list");
     books.forEach(function (b) {
       var li = el("li");
@@ -106,6 +106,11 @@
       }
       a.setAttribute("aria-label", (b.title || "교재") + " PDF" + (typeof b.sizeMB === "number" ? ", " + b.sizeMB.toFixed(1) + "메가바이트" : "") + ", 새 탭에서 열림");
       li.appendChild(a);
+      // 교재 듣기(book.html): PDF에서 뽑은 본문을 음성으로 읽는다.
+      var listen = el("a", "btn small book-listen", "🎧 듣기");
+      listen.href = "book.html?s=" + encodeURIComponent(subject.id) + "&ch=" + encodeURIComponent(b.chapter);
+      listen.setAttribute("aria-label", (b.title || "교재") + " 듣기");
+      li.appendChild(listen);
       ul.appendChild(li);
     });
     sec.appendChild(ul);
