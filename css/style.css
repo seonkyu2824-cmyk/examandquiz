@@ -400,3 +400,8 @@ body.listen-open main { padding-bottom: 200px; }
 .book-track details > p, .book-track details > h4 { margin: 0 14px 10px; }
 .book-track details > h4 { margin-top: 14px; font-size: 0.98rem; }
 .book-track details[open] { padding-bottom: 6px; }
+
+/* noneOption 세트의 '없음' 보기: 다른 보기와 살짝 떨어뜨린다 */
+.choice.choice-none { margin-top: 10px; border-style: dashed; }
+.choice.choice-none .choice-text { color: var(--muted); }
+.choice.choice-none.is-answer .choice-text { color: var(--ok); font-weight: 600; }

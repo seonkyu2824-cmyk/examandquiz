@@ -66,6 +66,9 @@
     if (it.type === "multi") {
       var want = (it.answer || []).slice().sort();
       var got = (a || []).slice().sort();
+      if (!got.length) return false; // 아무것도 고르지 않음(정답 없음 문항도 '없음'을 골라야 정답)
+      // NONE(0) = '없음'. 정답이 [](없음)일 때 '없음'만 고른 경우만 정답.
+      if (got.indexOf(NONE) !== -1) return !want.length && got.length === 1;
       if (want.length !== got.length) return false;
       for (var i = 0; i < want.length; i++) if (want[i] !== got[i]) return false;
       return true;
@@ -83,6 +86,18 @@
     return v;
   }
   var OX_LABEL = { O: "O (참 · T)", X: "X (거짓 · F)" };
+
+  // 세트 머리의 noneOption이 true면 모든 multi 문항에 '없음' 보기를 똑같이 붙인다
+  // (어느 문항이 정답 없음인지 드러나지 않게). 기록에는 번호 0으로 남는다.
+  var NONE = 0;
+  var NONE_LABEL = "없음 (해당하는 것이 없다)";
+  function hasNone(it) {
+    return it.type === "multi" && !!data && data.noneOption === true;
+  }
+  function answerText(it) {
+    var ans = it.answer || [];
+    return ans.length ? ans.map(EQ.circled).join(", ") : "없음";
+  }
 
   // ---------- 문항 그리기 ----------
 
@@ -107,10 +122,14 @@
     var saved = state.answers[it.no];
 
     if (it.type === "multi" || it.type === "single") {
-      if (it.type === "multi") form.appendChild(el("p", "hint", "알맞은 것을 모두 고르세요."));
-      (it.choices || []).forEach(function (text, idx) {
-        var n = idx + 1;
-        var lab = el("label", "choice");
+      if (it.type === "multi")
+        form.appendChild(el("p", "hint", hasNone(it) ? "알맞은 것을 모두 고르세요. 알맞은 것이 없으면 '없음'을 고르세요." : "알맞은 것을 모두 고르세요."));
+      var opts = (it.choices || []).slice();
+      if (hasNone(it)) opts.push(null); // 마지막에 '없음'
+      opts.forEach(function (text, idx) {
+        var isNone = text === null;
+        var n = isNone ? NONE : idx + 1;
+        var lab = el("label", isNone ? "choice choice-none" : "choice");
         lab.dataset.n = n;
         var inp = el("input");
         inp.type = it.type === "multi" ? "checkbox" : "radio";
@@ -119,6 +138,12 @@
         inp.checked = it.type === "multi" ? (saved || []).indexOf(n) !== -1 : saved === n;
         inp.addEventListener("change", function () {
           if (it.type === "multi") {
+            // '없음'과 다른 보기는 함께 고를 수 없다
+            if (inp.checked && hasNone(it)) {
+              form.querySelectorAll("input:checked").forEach(function (x) {
+                if (x !== inp && (+x.value === NONE) !== isNone) x.checked = false;
+              });
+            }
             var arr = [];
             form.querySelectorAll("input:checked").forEach(function (x) {
               arr.push(+x.value);
@@ -128,9 +153,11 @@
           save();
         });
         lab.appendChild(inp);
-        lab.appendChild(el("span", "choice-no", EQ.circled(n)));
+        lab.appendChild(el("span", "choice-no", isNone ? "⓪" : EQ.circled(n)));
         var t;
-        if (/\n/.test(String(text))) {
+        if (isNone) {
+          t = el("span", "choice-text", NONE_LABEL);
+        } else if (/\n/.test(String(text))) {
           // 여러 줄 보기(코드 블록, 출력 결과 등)는 본문 글 규칙으로 그린다.
           t = el("div", "choice-text rich");
           EQ.renderRich(text, t);
@@ -221,11 +248,11 @@
 
     if (it.type === "multi" || it.type === "single") {
       var ans = it.answer || [];
-      sol.appendChild(el("p", "answer", "정답: " + ans.map(EQ.circled).join(", ")));
+      sol.appendChild(el("p", "answer", "정답: " + answerText(it)));
       li.querySelectorAll(".choice").forEach(function (lab) {
         var n = +lab.dataset.n;
         var picked = lab.querySelector("input").checked;
-        if (ans.indexOf(n) !== -1) lab.classList.add("is-answer");
+        if (ans.indexOf(n) !== -1 || (n === NONE && !ans.length)) lab.classList.add("is-answer");
         else if (picked) lab.classList.add("is-wrong");
       });
       section(sol, "해설", it.explanation);

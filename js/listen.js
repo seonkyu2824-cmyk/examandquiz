@@ -130,6 +130,8 @@
       it.choices.forEach(function (c, k) {
         q.push(k + 1 + "번, " + SP.rich(c).join(" "));
       });
+      // 화면과 같이 noneOption 세트의 모든 multi 문항에 '없음'을 읽는다(정답 없음 문항을 드러내지 않게)
+      if (it.type === "multi" && Q.data && Q.data.noneOption === true) q.push("또는 없음, 해당하는 것이 없다.");
     }
     st.push(say(q, "문제"));
     st.push(think());
@@ -137,7 +139,8 @@
     st.push({ kind: "beep" });
     var a = [];
     if (it.type === "multi" || it.type === "single") {
-      a.push("정답은 " + (it.answer || []).map(function (n) { return n + "번"; }).join(", ") + ".");
+      var ans = it.answer || [];
+      a.push(ans.length ? "정답은 " + ans.map(function (n) { return n + "번"; }).join(", ") + "." : "정답은 없음. 해당하는 보기가 없다.");
     } else if (it.type === "ox") {
       var v = String(it.answer || "").trim().toUpperCase();
       a.push(v === "O" || v === "T" || v === "TRUE" ? "정답은 참, 오." : "정답은 거짓, 엑스.");
