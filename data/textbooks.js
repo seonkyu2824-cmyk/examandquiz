@@ -36,6 +36,6 @@ window.EXAM_TEXTBOOKS = [
     file: "textbooks/materials/ch09.pdf", sizeMB: 7.6, updated: "2026-12-01",
     v: "20261201110537", source: "[교재]재료첨단분석법_9장.pdf" },
   { subject: "materials", chapter: 10, title: "재료첨단분석법 10장",
-    file: "textbooks/materials/ch10.pdf", sizeMB: 6.3, updated: "2026-12-01",
-    v: "20261201110537", source: "[교재]재료첨단분석법_10장.pdf" }
+    file: "textbooks/materials/ch10.pdf", sizeMB: 11.7, updated: "2026-12-07",
+    v: "20261207152735", source: "[교재]재료첨단분석법_10장.pdf" }
 ];
