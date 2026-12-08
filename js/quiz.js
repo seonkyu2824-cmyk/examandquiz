@@ -92,7 +92,7 @@
   var NONE = 0;
   var NONE_LABEL = "없음 (해당하는 것이 없다)";
   function hasNone(it) {
-    return it.type === "multi" && !!data && data.noneOption === true;
+    return it.type === "multi" && ((!!data && data.noneOption === true) || it.noneOption === true);
   }
   function answerText(it) {
     var ans = it.answer || [];
@@ -268,8 +268,9 @@
     } else {
       section(sol, "모범답안", it.modelAnswer);
       section(sol, "해설", it.explanation); // 서술형에 해설이 따로 있으면
-      section(sol, "채점 핵심", it.gradingPoints);
+      section(sol, it.gradingLabel || "채점 핵심", it.gradingPoints);
     }
+    section(sol, "출제 의도", it.intent);
     section(sol, "근거", it.basis);
     if (it.category) {
       var c = el("p", "category");

@@ -131,7 +131,7 @@
         q.push(k + 1 + "번, " + SP.rich(c).join(" "));
       });
       // 화면과 같이 noneOption 세트의 모든 multi 문항에 '없음'을 읽는다(정답 없음 문항을 드러내지 않게)
-      if (it.type === "multi" && Q.data && Q.data.noneOption === true) q.push("또는 없음, 해당하는 것이 없다.");
+      if (it.type === "multi" && ((Q.data && Q.data.noneOption === true) || it.noneOption === true)) q.push("또는 없음, 해당하는 것이 없다.");
     }
     st.push(say(q, "문제"));
     st.push(think());
