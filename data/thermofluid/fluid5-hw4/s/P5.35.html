@@ -1,0 +1,95 @@
+<!-- P5.35 · White P5.35 (숙제4) · 파이 정리 — 원뿔-평판 점도계의 토크 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>그림 P5.35의 원뿔-평판 점도계(cone-plate viscometer)를 돌리는 데 필요한 토크(torque) $M$은 반지름 $R$, 회전 속도(rotation rate) $\Omega$, 유체의 점성계수 $\mu$, 원뿔 각(cone angle) $\theta$에 따라 달라진다. 이 관계를 무차원 꼴로 다시 써라. $M$이 $\theta$에 비례한다는 것을 안다면 관계는 어떻게 간단해지는가?</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>토크 $M$이 반지름 $R$, 회전 속도 $\Omega$, 점성계수 $\mu$, 원뿔 각 $\theta$의 함수다. $M = fcn(R, \Omega, \mu, \theta)$. 숫자는 없다.</td></tr>
+<tr><td>구할 것</td><td>(1) 무차원 꼴의 관계식, (2) $M \propto \theta$일 때 간단해진 꼴</td></tr>
+<tr><td>쓰는 식</td><td>파이 정리 $k = n - j$(§53 식 53.1)와 그 절차(§53), 반복 변수 고르기(§54), 지수 연립(§55, §56), 점성계수를 반복 변수로 쓰기(§57 예제 5.4), 이미 무차원인 변수는 그대로 $\Pi$가 된다(§59 예제 5.6)</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<rect x="130" y="200" width="460" height="22" fill="#d9dee7" stroke="#1f2430"/>
+<text x="540" y="245" fill="#5b6472" font-size="12">고정 평판</text>
+<polygon points="360,199 170,160 170,199" fill="#2563a8" fill-opacity="0.18"/>
+<polygon points="360,199 550,160 550,199" fill="#2563a8" fill-opacity="0.18"/>
+<polygon points="360,199 170,160 170,140 550,140 550,160" fill="#8a93a3" stroke="#1f2430"/>
+<rect x="348" y="50" width="24" height="90" fill="#8a93a3" stroke="#1f2430"/>
+<path d="M326,78 A34,12 0 1,0 394,78" fill="none" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="402" y="84" fill="#1f2430">Ω</text>
+<path d="M330,48 A30,10 0 0,1 390,48" fill="none" stroke="#c0392b" stroke-width="2.5" marker-end="url(#mk-r)"/>
+<text x="398" y="42" fill="#c0392b">토크 M</text>
+<line x1="360" y1="120" x2="550" y2="120" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="450" y="114" fill="#1f2430">R</text>
+<line x1="360" y1="199" x2="460" y2="199" stroke="#1f2430" stroke-dasharray="3 3"/>
+<path d="M450,199 A90,90 0 0,0 448,181" fill="none" stroke="#1f2430"/>
+<text x="462" y="192" fill="#1f2430">θ</text>
+<text x="160" y="186" fill="#2563a8" font-size="12">유체(μ)</text>
+<text x="40" y="60" fill="#5b6472" font-size="12">M = fcn(R, Ω, μ, θ)</text>
+<text x="40" y="82" fill="#5b6472" font-size="12">변수 5개, 차원 3개</text>
+<text x="40" y="104" fill="#5b6472" font-size="12">θ는 그림에서 크게 그렸다</text>
+</svg>
+<figcaption>반지름 $R$인 원뿔이 고정 평판 위에서 $\Omega$로 돈다. 원뿔 면과 평판 사이의 각이 $\theta$이고, 그 틈에 점성계수 $\mu$인 유체가 있다. 원뿔을 돌리는 데 토크 $M$이 든다. 실제 점도계의 $\theta$는 아주 작다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>변수를 적고 센다.</b> 출력 $M$까지 센다(§53).
+$$M = fcn(R,\ \Omega,\ \mu,\ \theta), \qquad n = 5$$</li>
+<li><b>변수마다 차원을 적는다.</b> 토크는 힘 × 길이라 N·m = kg·m²/s²다. 각 $\theta$와 회전 속도의 라디안은 숫자다(§56, §59).
+<div class="tbl-wrap"><table>
+<thead><tr><th>변수</th><th>뜻</th><th>단위</th><th>차원</th></tr></thead>
+<tbody><tr><td>$M$</td><td>토크</td><td>N·m = kg·m²/s²</td><td>$\{ML^2T^{-2}\}$</td></tr>
+<tr><td>$R$</td><td>원뿔 반지름</td><td>m</td><td>$\{L\}$</td></tr>
+<tr><td>$\Omega$</td><td>회전 속도</td><td>rad/s</td><td>$\{T^{-1}\}$</td></tr>
+<tr><td>$\mu$</td><td>점성계수</td><td>kg/(m·s)</td><td>$\{ML^{-1}T^{-1}\}$</td></tr>
+<tr><td>$\theta$</td><td>원뿔 각</td><td>rad</td><td>$\{1\}$</td></tr></tbody></table></div></li>
+<li><b>$j$와 $k$를 정한다.</b> 표에 $M$, $L$, $T$가 모두 나온다.
+$$j = 3, \qquad k = n - j = 5 - 3 = 2$$
+그래서 $\Pi_1$, $\Pi_2$를 구하고, 결과는 $\Pi_1 = f(\Pi_2)$ 꼴이다.</li>
+<li><b>반복 변수를 고른다.</b> 출력 $M$은 고르지 않는다(§54 규칙 3). 이미 무차원인 $\theta$는 다른 변수의 차원을 지울 수 없으므로 고르지 않는다(§59). 남는 것이 $R$, $\Omega$, $\mu$ 셋뿐이라 셋 다 반복 변수다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>맡을 차원</th><th>고른 변수</th><th>이유</th></tr></thead>
+<tbody><tr><td>-</td><td>$M$, $\theta$는 제외</td><td>$M$은 출력, $\theta$는 이미 무차원</td></tr>
+<tr><td>길이</td><td>$R$</td><td>점도계의 대표 길이다</td></tr>
+<tr><td>시간</td><td>$\Omega$</td><td>§56처럼 회전 기계의 시간 척도다</td></tr>
+<tr><td>질량</td><td>$\mu$</td><td>$M$ 말고 질량을 가진 변수가 $\mu$뿐이다. 밀도가 없으므로 §57처럼 $\mu$가 질량을 맡는다</td></tr></tbody></table></div>
+세 변수가 자기들끼리 무차원 묶음을 만들지 않는지 확인한다(§54 규칙 1).
+$$R^a\Omega^b\mu^c = \left(L\right)^a\left(T^{-1}\right)^b\left(ML^{-1}T^{-1}\right)^c = M^{c}\,L^{a-c}\,T^{-b-c}$$
+$M$ 식에서 $c = 0$, $T$ 식에서 $b = 0$, $L$ 식에서 $a = 0$이다. 규칙 1을 만족하고, $M$, $L$, $T$가 모두 들어 있어 규칙 2도 만족한다.</li>
+<li><b>$\Pi_1$을 구한다.</b> 출력 $M$에 반복 변수의 거듭제곱을 곱한다.
+$$\Pi_1 = MR^a\Omega^b\mu^c = \left(ML^2T^{-2}\right)\left(L\right)^a\left(T^{-1}\right)^b\left(ML^{-1}T^{-1}\right)^c = M^{1+c}\,L^{2+a-c}\,T^{-2-b-c}$$
+$$M:\ 1 + c = 0$$
+$$L:\ 2 + a - c = 0$$
+$$T:\ -2 - b - c = 0$$
+$M$ 식에서 $c = -1$이다. 이것을 $L$, $T$ 식에 넣는다.
+$$L:\ 2 + a - (-1) = 0 \quad\Rightarrow\quad 3 + a = 0 \quad\Rightarrow\quad a = -3$$
+$$T:\ -2 - b - (-1) = 0 \quad\Rightarrow\quad -1 - b = 0 \quad\Rightarrow\quad b = -1$$
+$$\Pi_1 = MR^{-3}\Omega^{-1}\mu^{-1} = \frac{M}{\mu\Omega R^3}$$</li>
+<li><b>$\Pi_2$를 구한다.</b> $\theta$에 반복 변수를 붙여 보면, 차원이 없으므로 세 식이 모두 $a = b = c = 0$을 준다.
+$$\Pi_2 = \theta R^0\Omega^0\mu^0 = \theta$$
+§59의 받음각 $\alpha$처럼 이미 무차원인 각은 그대로 $\Pi$가 된다.</li>
+<li><b>무차원인지 확인한다.</b>
+$$\Pi_1 = \frac{\{ML^2T^{-2}\}}{\{ML^{-1}T^{-1}\}\{T^{-1}\}\{L^3\}} = \frac{\{ML^2T^{-2}\}}{\{ML^2T^{-2}\}} = \{1\}$$</li>
+<li><b>관계식을 쓴다.</b>
+$$\frac{M}{\mu\Omega R^3} = f\left(\theta\right)$$</li>
+<li><b>$M \propto \theta$이면.</b> $\mu$, $\Omega$, $R$을 그대로 두고 $\theta$만 바꿀 때 $M$이 $\theta$에 비례한다면, 좌변도 $\theta$에 비례해야 한다. 그러므로 함수 $f$는 $\theta$에 상수를 곱한 꼴이다.
+$$f(\theta) = C\theta \quad\Rightarrow\quad \frac{M}{\mu\Omega R^3} = C\theta \quad\Rightarrow\quad M = C\,\mu\Omega R^3\theta$$
+$C$는 차원이 없는 상수이고 실험이나 이론으로 정한다. 함수 하나를 몰랐던 문제가 상수 하나를 정하는 문제로 바뀐다.</li>
+</ol>
+<p class="ans"><b>답</b> $n = 5$, $j = 3$, $k = 2$. 반복 변수 $R$, $\Omega$, $\mu$. $\Pi_1 = \dfrac{M}{\mu\Omega R^3}$ ($a = -3$, $b = -1$, $c = -1$), $\Pi_2 = \theta$. 관계식은 $\dfrac{M}{\mu\Omega R^3} = f(\theta)$이다. $M$이 $\theta$에 비례하면 $M = C\,\mu\Omega R^3\theta$ ($C$는 무차원 상수)로 간단해진다.</p>
+
+<div class="box note"><span class="bl">다른 꼴 — 반복 변수를 바꿀 수 있는가</span>
+<p>이 문제는 반복 변수를 다르게 고를 여지가 없다. 질량을 가진 변수가 $M$과 $\mu$뿐이고 $M$은 출력이므로 $\mu$는 반드시 들어간다. 시간은 $\Omega$, 길이는 $R$만 가지고 있다. 그래서 누가 풀어도 $\Pi_1 = M/(\mu\Omega R^3)$이 나온다. 다만 역수 $\mu\Omega R^3/M$으로 써도 같은 정보다(§55 “역수로 들어갔죠? 상관없어요”).</p></div>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>묶음의 개수.</b> 변수 5개, 차원 3개라 $\Pi$는 2개다. 답에 $M/(\mu\Omega R^3)$와 $\theta$ 두 개가 있다.</p>
+<p><b>물리로 본 크기.</b> 점성 응력은 $\mu \times$(속도 / 틈)의 꼴이고, 가장자리 속도는 $\Omega R$이다. 응력에 넓이 $R^2$과 팔 길이 $R$을 곱하면 토크가 되므로 $M$이 $\mu\Omega R^3$에 비례하는 것은 자연스럽다. [보충]</p>
+<p><b>[보충] 실제 원뿔-평판 점도계.</b> 각이 작은 원뿔-평판에서는 반지름 $r$에서의 틈이 $r\theta$이고 속도가 $\Omega r$이라, 전단률 $\Omega r/(r\theta) = \Omega/\theta$가 어디서나 같다. 그래서 실제 이론의 토크는 $M = \dfrac{2\pi\mu\Omega R^3}{3\theta}$로 $\theta$에 <b>반비례</b>한다(강의에 없는 내용이다). 문제의 “$M$이 $\theta$에 비례한다면”은 가정이므로 답은 그 가정대로 썼다. 반비례라면 같은 방법으로 $M = C\mu\Omega R^3/\theta$가 된다. 어느 쪽이든 차원해석으로 얻은 $M/(\mu\Omega R^3) = f(\theta)$는 그대로 맞다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>토크의 차원을 힘으로 적는다.</b> 토크는 힘 × 팔 길이라 $\{ML^2T^{-2}\}$다. $\{MLT^{-2}\}$로 적으면 $a = -2$가 나와 틀린다.</p>
+<p><b>밀도 $\rho$를 끼워 넣는다.</b> 문제의 변수 목록에 $\rho$가 없다. 반복 변수를 “밀도, 길이, 속도”로 외워 두었다가 $\rho$를 넣으면 변수가 6개가 되어 묶음 수부터 틀린다. 주어진 변수만 쓴다. $\rho$가 없으면 질량은 $\mu$가 맡는다(§57).</p>
+<p><b>$\theta$를 반복 변수로 고른다.</b> 각은 이미 무차원이라 다른 변수의 차원을 지울 수 없다.</p>
+<p><b>“$M \propto \theta$”를 $f$의 꼴과 섞는다.</b> 비례한다는 것은 다른 변수를 고정하고 $\theta$만 바꿀 때의 이야기다. 좌변 $M/(\mu\Omega R^3)$에서 $\theta$에 따라 변하는 것은 $M$뿐이므로 $f(\theta) = C\theta$다.</p></div>
+</div>

@@ -1,0 +1,82 @@
+<!-- P5.56 · White P5.56 (숙제4) · 모형 자료의 환산 — 정사각 단면 기둥의 항력 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>단면이 정사각형인 긴 기둥을 지나는 흐름은 비슷한 크기의 원기둥보다 항력이 크다. 다음은 한 변 $b = 2$ cm인 정사각 기둥을 물 터널(water tunnel)에서 시험한 자료다.</p>
+<div class="tbl-wrap"><table>
+<thead><tr><th>$V$ [m/s]</th><th>1.0</th><th>2.0</th><th>3.0</th><th>4.0</th></tr></thead>
+<tbody><tr><td>항력 [N/(깊이 1 m)]</td><td>21</td><td>85</td><td>191</td><td>335</td></tr></tbody></table></div>
+<p>(a) 이 자료로, 20 °C 공기 중에서 6 m/s로 부는 바람이 한 변 $b = 55$ cm인 높은 정사각 굴뚝에 주는 깊이(높이) 1 m당 항력을 예측하라. (b) 이 추정에 불확실성이 있는가?</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>물 터널의 물은 20 °C로 본다: $\rho = 998$ kg/m³, $\mu = 1.00\times10^{-3}$ kg/(m·s). 20 °C, 1 atm 공기: $\rho = 1.20$ kg/m³, $\mu = 1.80\times10^{-5}$ kg/(m·s).</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>모형: 정사각 기둥 $b_m = 0.02$ m, 물 터널, 속도 4개와 깊이 1 m당 항력 4개(위 표). 원형: 정사각 굴뚝 $b_p = 0.55$ m, 20 °C 공기, $V_p = 6$ m/s.</td></tr>
+<tr><td>구할 것</td><td>(a) 굴뚝의 깊이 1 m당 항력 $F_p$ [N/m], (b) 추정의 불확실성</td></tr>
+<tr><td>쓰는 식</td><td>항력 계수 $C_D = F/(\frac12\rho U^2\cdot\text{투영 넓이})$(§61 식 61.1)를 깊이 1 m로 쓴 $C_D = F'/(\frac12\rho V^2b)$, $Re = \rho Vb/\mu$(§61 식 61.2), 모형 $C_D$로 원형 힘 구하기 $F = C_D\cdot\frac12\rho U^2A$(§61 식 61.3, §62 예제 5.7의 굴뚝과 같은 흐름), 레이놀즈 수를 맞출 수 없을 때의 판단(§64)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>없다. 선도 대신 문제의 자료로 $C_D$를 직접 계산한다.</td></tr>
+<tr><td>찾아야 하는 값</td><td>물(시험 조건, 온도가 주어지지 않아 20 °C로 가정): $\rho = 998$ kg/m³, $\mu = 1.00\times10^{-3}$ kg/(m·s) (교재 Table A.3, 1 atm·20 °C). 20 °C 공기: $\rho = 1.20$ kg/m³, $\mu = 1.80\times10^{-5}$ kg/(m·s) (교재 Table A.2, 1 atm·20 °C. §62 예제 5.7의 강의 값과 같다).</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<text x="40" y="30" fill="#1f2430">모형: 물 터널</text>
+<line x1="40" y1="100" x2="110" y2="100" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<line x1="40" y1="140" x2="110" y2="140" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="40" y="80" fill="#2563a8">V = 1–4 m/s</text>
+<rect x="140" y="108" width="24" height="24" fill="#8a93a3" stroke="#1f2430"/>
+<text x="138" y="160" fill="#1f2430" font-size="12">b = 2 cm</text>
+<line x1="170" y1="120" x2="230" y2="120" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="176" y="106" fill="#c0392b" font-size="12">F′(N/m)</text>
+<text x="40" y="200" fill="#5b6472" font-size="12">Re = 2×10⁴ – 8×10⁴</text>
+<line x1="300" y1="20" x2="300" y2="240" stroke="#5b6472" stroke-dasharray="4 4"/>
+<text x="340" y="30" fill="#1f2430">원형: 공기 중 굴뚝</text>
+<line x1="340" y1="100" x2="420" y2="100" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<line x1="340" y1="140" x2="420" y2="140" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="340" y="80" fill="#2563a8">V = 6 m/s</text>
+<rect x="450" y="70" width="100" height="100" fill="#8a93a3" stroke="#1f2430"/>
+<line x1="450" y1="186" x2="550" y2="186" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="474" y="206" fill="#1f2430" font-size="12">b = 55 cm</text>
+<line x1="556" y1="120" x2="640" y2="120" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="572" y="106" fill="#c0392b" font-size="12">F′ = ?</text>
+<text x="340" y="232" fill="#5b6472" font-size="12">Re = 2.2×10⁵ (자료 범위 밖)</text>
+<text x="600" y="60" fill="#5b6472" font-size="11">위에서 본 단면</text>
+</svg>
+<figcaption>위에서 본 단면. 왼쪽은 물 터널의 한 변 2 cm 정사각 기둥, 오른쪽은 공기 중의 한 변 55 cm 정사각 굴뚝이다. 흐름은 한 면에 수직으로 온다고 본다(자료와 같은 방향). 원형의 레이놀즈 수는 모형 자료의 범위보다 크다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>모형 자료로 항력 계수를 구한다.</b> 깊이 1 m당 항력 $F'$이므로 투영 넓이도 깊이 1 m당 $b \times 1$ m다. §61 식 (61.1)을 깊이 1 m로 쓰면
+$$C_D = \frac{F'}{\frac12\rho V^2b}$$
+첫 자료($V = 1.0$ m/s)를 넣는다.
+$$C_D = \frac{21\ \text{N/m}}{\frac12(998\ \text{kg/m}^3)(1.0\ \text{m/s})^2(0.02\ \text{m})} = \frac{21}{9.98} = 2.10$$
+단위는 $\dfrac{\text{N/m}}{(\text{kg/m}^3)(\text{m}^2/\text{s}^2)(\text{m})} = \dfrac{\text{N/m}}{\text{N/m}} = 1$이다.</li>
+<li><b>네 자료의 $C_D$와 $Re$를 모두 구한다.</b> $Re = \rho Vb/\mu = (998)(0.02)V/(1.00\times10^{-3}) = (1.996\times10^4\ \text{s/m})V$이다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>$V$ [m/s]</th><th>$F'$ [N/m]</th><th>$\frac12\rho V^2b$ [N/m]</th><th>$C_D$</th><th>$Re$</th></tr></thead>
+<tbody><tr><td>1.0</td><td>21</td><td>9.98</td><td>2.10</td><td>$2.0\times10^4$</td></tr>
+<tr><td>2.0</td><td>85</td><td>39.92</td><td>2.13</td><td>$4.0\times10^4$</td></tr>
+<tr><td>3.0</td><td>191</td><td>89.82</td><td>2.13</td><td>$6.0\times10^4$</td></tr>
+<tr><td>4.0</td><td>335</td><td>159.68</td><td>2.10</td><td>$8.0\times10^4$</td></tr></tbody></table></div>
+$C_D$가 $Re$에 거의 상관없이 2.10–2.13이다. 평균을 쓴다.
+$$C_D \approx 2.11$$</li>
+<li><b>원형의 레이놀즈 수를 구한다.</b> §62처럼 레이놀즈 수가 같으면 $C_D$도 같다. 먼저 원형의 값을 본다.
+$$Re_p = \frac{\rho_pV_pb_p}{\mu_p} = \frac{(1.20\ \text{kg/m}^3)(6\ \text{m/s})(0.55\ \text{m})}{1.80\times10^{-5}\ \text{kg/(m}\cdot\text{s)}} = 2.2\times10^{5}$$
+모형 자료는 $8\times10^4$까지라 원형의 $Re$가 범위 밖이다. 물 터널에서 이 $Re$를 맞추려면 $V_m = Re_p\,\mu_m/(\rho_mb_m) = (2.2\times10^5)(1.00\times10^{-3})/(998 \times 0.02) = 11$ m/s가 필요한데 그런 자료는 없다.</li>
+<li><b>$C_D$가 일정하다고 보고 외삽한다.</b> 자료 범위에서 $C_D$가 $Re$에 따라 변하지 않았으므로, $2.2\times10^5$에서도 같다고 가정한다.
+$$C_{D,p} \approx C_{D,m} \approx 2.11$$</li>
+<li><b>원형의 항력을 구한다.</b> §61 식 (61.3)을 깊이 1 m로 쓴다.
+$$\frac12\rho_pV_p^2b_p = \frac12(1.20\ \text{kg/m}^3)(6\ \text{m/s})^2(0.55\ \text{m}) = 11.88\ \text{N/m}$$
+$$F'_p = C_D\cdot\frac12\rho_pV_p^2b_p = (2.11)(11.88\ \text{N/m}) = 25.1\ \text{N/m} \approx 25\ \text{N/m}$$</li>
+<li><b>(b) 불확실성을 따진다.</b> 있다. 원형의 레이놀즈 수($2.2\times10^5$)를 모형에서 맞추지 못했고, 자료의 최대 $Re$($8\times10^4$)보다 약 2.75배 큰 곳으로 $C_D$를 외삽했다. §64에서 본 것처럼 무차원 수를 다 맞추지 못하면 맞추지 못한 것의 영향은 따로 판단해야 한다. 여기서는 자료 범위 안에서 $C_D$가 ±1.5% 안으로 일정했으므로 외삽이 그럴듯하지만, 범위 밖에서도 그렇다는 보장은 자료에 없다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) 모형 자료의 $C_D \approx 2.11$($Re = 2\times10^4$–$8\times10^4$에서 거의 일정)을 원형($Re = 2.2\times10^5$)에 그대로 쓰면 굴뚝의 항력은 깊이 1 m당 $F' \approx 25$ N/m이다. (b) 불확실성이 있다. 원형의 레이놀즈 수가 자료 범위 밖이라 $C_D$를 외삽했기 때문이다. 다만 자료에서 $C_D$가 레이놀즈 수에 거의 무관했으므로 큰 오차는 아닐 것으로 본다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>교재 해답과 대조.</b> 교재(White) 권말 해답은 “$F \approx 25$ N/m”로, 이 답과 같다.</p>
+<p><b>$C_D$ 크기.</b> 정사각 기둥의 $C_D \approx 2.1$은 같은 $Re$의 매끈한 원기둥(약 1.2, §61 선도)보다 크다. 문제 첫 문장 “원기둥보다 항력이 크다”와 맞는다.</p>
+<p><b>[보충] 왜 $C_D$가 일정한가.</b> 모서리가 날카로운 물체는 흐름이 모서리에서 떨어져 나가는 자리가 정해져 있어, 매끈한 원기둥이나 구처럼 $Re$에 따라 박리점이 움직이는 일(항력 위기)이 없다. 그래서 $C_D$가 넓은 $Re$ 범위에서 거의 일정하다. 이 설명은 강의에서 다루지 않았다.</p>
+<p><b>[보충] 다른 불확실성.</b> 실제 굴뚝은 높이가 유한해 끝 효과가 있고, 바람은 높이에 따라 세기가 다르고 난류가 섞여 있으며, 흐름이 면에 비스듬히 오면 투영 넓이와 $C_D$가 달라진다. 물 터널 벽이 막는 효과도 모형 자료에 섞였을 수 있다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>모형 힘을 원형으로 바로 비례시킨다.</b> 항력 자체를 길이나 속도의 비로 키우면 유체가 물에서 공기로 바뀌는 것(밀도 약 830배 차이)을 놓친다. 무차원인 $C_D$를 옮기고, 원형의 $\rho$, $V$, $b$로 다시 힘을 구한다(§62와 같다).</p>
+<p><b>넓이에 $b^2$을 쓴다.</b> 항력이 깊이 1 m당 값이므로 투영 넓이도 $b \times 1$ m다. $C_D$의 분모에는 $b$ 하나만 들어간다.</p>
+<p><b>한 자료만 쓴다.</b> 네 자료로 $C_D$를 모두 구해야 $C_D$가 $Re$에 무관하다는 것, 즉 외삽해도 되는 근거가 보인다. (b)의 답도 여기서 나온다.</p>
+<p><b>물 터널의 물성.</b> 문제에 물의 온도가 없다. 20 °C로 가정했다고 적는다.</p></div>
+</div>

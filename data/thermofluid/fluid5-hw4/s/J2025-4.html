@@ -1,0 +1,67 @@
+<!-- J2025-4 · 2025 기말 #4 (5점) · 파이 정리 — 풍차의 회전수 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>풍차가 자유롭게 돌 때(freewheeling), 풍차의 각속도 $\Omega$는 풍차의 지름 $D$, 바람의 속도 $V$, 공기의 밀도 $\rho$, 대기 경계층의 높이 $L$에 대한 풍차 높이 $H$의 비, 그리고 날개의 수 $N$의 함수임이 알려져 있다.</p>
+$$\Omega = fcn\left(D,\ V,\ \rho,\ \frac{H}{L},\ N\right)$$
+<p>점성의 효과는 무시할 수 있다. 이 문제에 알맞은 파이 그룹(pi group)을 구하고, 함수를 무차원 꼴로 다시 써라.</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>풍차의 각속도 $\Omega$가 지름 $D$, 바람 속도 $V$, 공기 밀도 $\rho$, 높이 비 $H/L$, 날개 수 $N$의 함수다. 점성 효과 무시. (배점 5점)</td></tr>
+<tr><td>구할 것</td><td>알맞은 파이 그룹들, 그리고 그것으로 다시 쓴 무차원 함수</td></tr>
+<tr><td>쓰는 식</td><td>파이 정리 $k = n - j$(§53 식 53.1)와 그 절차(§53), 반복 변수 고르기(§54), 지수 연립으로 $\Pi$ 만들기(§56 예제 5.3), 이미 무차원인 변수는 그대로 $\Pi$가 된다(§59 예제 5.6)</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이</p>
+<ol class="steps">
+<li><b>변수를 적고 센다.</b> 출력 $\Omega$까지 센다(§53). $H/L$은 문제가 비 하나로 주었으므로 변수 하나로 센다.
+$$\Omega = fcn\left(D,\ V,\ \rho,\ \frac{H}{L},\ N\right), \qquad n = 6$$</li>
+<li><b>변수마다 차원을 적는다.</b> 각속도는 rad/s인데 라디안은 숫자라 차원은 $\{T^{-1}\}$이다(§56). $H/L$은 길이를 길이로 나눈 비이고, $N$은 개수라 둘 다 차원이 없다(§59에서 받음각과 비열비를 다룬 것과 같다).
+<div class="tbl-wrap"><table>
+<thead><tr><th>변수</th><th>뜻</th><th>단위</th><th>차원</th></tr></thead>
+<tbody><tr><td>$\Omega$</td><td>풍차의 각속도</td><td>rad/s</td><td>$\{T^{-1}\}$</td></tr>
+<tr><td>$D$</td><td>풍차 지름</td><td>m</td><td>$\{L\}$</td></tr>
+<tr><td>$V$</td><td>바람 속도</td><td>m/s</td><td>$\{LT^{-1}\}$</td></tr>
+<tr><td>$\rho$</td><td>공기 밀도</td><td>kg/m³</td><td>$\{ML^{-3}\}$</td></tr>
+<tr><td>$H/L$</td><td>높이 비</td><td>m/m</td><td>$\{1\}$</td></tr>
+<tr><td>$N$</td><td>날개 수</td><td>개</td><td>$\{1\}$</td></tr></tbody></table></div></li>
+<li><b>$j$와 $k$를 정한다.</b> 표에 $M$($\rho$), $L$, $T$가 모두 나온다.
+$$j = 3, \qquad k = n - j = 6 - 3 = 3$$
+그래서 $\Pi_1$, $\Pi_2$, $\Pi_3$을 구하고, 결과는 $\Pi_1 = f(\Pi_2, \Pi_3)$ 꼴이다.</li>
+<li><b>반복 변수를 고른다.</b> 출력 $\Omega$는 고르지 않는다(§54 규칙 3). 이미 무차원인 $H/L$과 $N$은 다른 변수를 무차원으로 만들 수 없으므로 고르지 않는다. 남은 $D$, $V$, $\rho$가 반복 변수다. §54 규칙 4의 “밀도, 물체 길이, 속도”와 같다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>맡을 차원</th><th>고른 변수</th></tr></thead>
+<tbody><tr><td>길이</td><td>$D$</td></tr>
+<tr><td>시간</td><td>$V$</td></tr>
+<tr><td>질량</td><td>$\rho$</td></tr></tbody></table></div>
+세 변수가 자기들끼리 무차원 묶음을 만들지 않는지 확인한다(§54 규칙 1).
+$$D^aV^b\rho^c = \left(L\right)^a\left(LT^{-1}\right)^b\left(ML^{-3}\right)^c = M^{c}\,L^{a+b-3c}\,T^{-b}$$
+$M$ 식에서 $c = 0$, $T$ 식에서 $b = 0$, 그러면 $L$ 식에서 $a = 0$이다. 지수가 모두 0일 때만 무차원이므로 규칙 1을 만족하고, $M$, $L$, $T$가 모두 들어 있어 규칙 2도 만족한다.</li>
+<li><b>$\Pi_1$을 세운다.</b> 출력 $\Omega$에 반복 변수의 거듭제곱을 곱한다.
+$$\Pi_1 = \Omega D^aV^b\rho^c = \left(T^{-1}\right)\left(L\right)^a\left(LT^{-1}\right)^b\left(ML^{-3}\right)^c = M^{c}\,L^{a+b-3c}\,T^{-1-b}$$</li>
+<li><b>$\Pi_1$의 지수를 푼다.</b>
+$$M:\ c = 0$$
+$$L:\ a + b - 3c = 0$$
+$$T:\ -1 - b = 0$$
+$T$ 식에서 $b = -1$이다. $c = 0$과 함께 $L$ 식에 넣는다.
+$$a + (-1) - 3(0) = 0 \quad\Rightarrow\quad a = 1$$
+$$\Pi_1 = \Omega D^{1}V^{-1}\rho^{0} = \frac{\Omega D}{V}$$</li>
+<li><b>$\rho$가 빠지는 이유.</b> 질량 $M$을 가진 변수는 $\rho$ 하나뿐이다. 그래서 어떤 묶음에서도 $M$의 지수를 0으로 맞추려면 $\rho$의 지수가 0이어야 한다(6단계의 $c = 0$). $\rho$는 어느 $\Pi$에도 들어가지 못하므로, 무차원 각속도는 공기 밀도와 상관이 없다. §56의 $\Pi_2 = Q/(\Omega D^3)$에서 질량이 없는 $Q$를 붙였을 때 $\rho$의 지수가 0이 된 것과 같은 이유다.</li>
+<li><b>$\Pi_2$, $\Pi_3$.</b> $H/L$과 $N$에도 반복 변수를 붙여 보면, 차원이 없으므로 $M$, $L$, $T$ 식이 모두 $c = 0$, $b = 0$, $a = 0$을 준다.
+$$\Pi_2 = \frac{H}{L}D^0V^0\rho^0 = \frac{H}{L}, \qquad \Pi_3 = N D^0V^0\rho^0 = N$$
+§59의 $\alpha$, $k$처럼 이미 무차원인 변수는 그대로 $\Pi$가 된다.</li>
+<li><b>무차원인지 확인한다.</b>
+$$\Pi_1 = \frac{\Omega D}{V} = \frac{\{T^{-1}\}\{L\}}{\{LT^{-1}\}} = \{1\}$$
+$\Pi_2$, $\Pi_3$은 처음부터 무차원이다.</li>
+<li><b>관계식을 쓴다.</b> 출력이 들어 있는 $\Pi_1$을 $\Pi_2$, $\Pi_3$의 함수로 쓴다.
+$$\frac{\Omega D}{V} = f\left(\frac{H}{L},\ N\right)$$</li>
+</ol>
+<p class="ans"><b>답</b> $n = 6$, $j = 3$, $k = 3$. 반복 변수 $D$, $V$, $\rho$. 파이 그룹은 $\Pi_1 = \dfrac{\Omega D}{V}$ ($a = 1$, $b = -1$, $c = 0$), $\Pi_2 = \dfrac{H}{L}$, $\Pi_3 = N$이고, 관계식은 $\dfrac{\Omega D}{V} = f\left(\dfrac{H}{L},\ N\right)$이다. 밀도 $\rho$는 결과에 들어가지 않는다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>묶음의 개수.</b> 변수 6개, 차원 3개라 $\Pi$는 3개다. 답에 $\Omega D/V$, $H/L$, $N$ 세 개가 있다. $\rho$가 빠져도 개수는 그대로다. $\rho$는 반복 변수로 쓰였을 뿐 어느 묶음에도 나타나지 않는다.</p>
+<p><b>교재 해답과 대조.</b> 교재(White) 권말 해답의 P5.22는 “$\Omega D/V = fcn(N, H/L)$”로, 이 답과 같다. 다만 OCR본이 이 줄의 앞부분을 깨뜨려 “$V = fcn(N, H/L)$” 부분만 또렷이 읽혔다.</p>
+<p><b>뜻.</b> $\Omega D/V$는 날개 끝의 속도($\Omega D/2$)와 바람 속도의 비에 비례한다. 같은 모양의 풍차라면 바람이 두 배 빨라질 때 각속도도 두 배가 된다는 뜻이다. [보충]</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>$H$와 $L$을 따로 센다.</b> 문제는 높이 비 $H/L$ 하나를 변수로 주었다. $H$와 $L$을 따로 세면 $n = 7$이 되어 묶음이 하나 더 나온다(그 묶음은 $H/D$나 $L/D$가 된다). 문제에 주어진 대로 $H/L$을 하나로 센다.</p>
+<p><b>$\rho$를 결과에 남긴다.</b> 질량을 가진 변수가 $\rho$ 하나라 $\rho$는 어떤 묶음에도 들어갈 수 없다. $\Omega D/(\rho V)$처럼 쓰면 $M$이 남아 무차원이 아니다.</p>
+<p><b>$\Omega$의 차원에 라디안을 남긴다.</b> 라디안은 숫자라 $\Omega$의 차원은 $\{T^{-1}\}$뿐이다(§56).</p>
+<p><b>$N$이나 $H/L$을 반복 변수로 고른다.</b> 차원이 없는 변수는 다른 변수의 차원을 지울 수 없다. 반복 변수는 차원을 가진 독립 변수에서 고른다.</p></div>
+</div>

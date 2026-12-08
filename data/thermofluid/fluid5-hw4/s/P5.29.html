@@ -1,0 +1,86 @@
+<!-- P5.29 · 2025 기말 #5 (20점) · 파이 정리 — 관 유동의 천이 시간 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>관 속의 유체를 정지 상태에서 일정한 가속도로 가속하면, 처음에는 층류(laminar flow)로 시작했다가 어느 시각 $t_{tr}$에 난류로 천이(transition)한다. 이 시각 $t_{tr}$는 관의 지름 $D$, 유체의 가속도 $a$, 밀도 $\rho$, 점성계수 $\mu$에 따라 정해진다. 이것을 $t_{tr}$와 $D$ 사이의 무차원 관계로 정리하라.</p>
+<p>* 힌트: $t_{tr} = fcn(D,\ a,\ \rho,\ \mu)$</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>천이 시각 $t_{tr}$가 관 지름 $D$, 가속도 $a$, 밀도 $\rho$, 점성계수 $\mu$의 함수다. $t_{tr} = fcn(D, a, \rho, \mu)$. (배점 20점)</td></tr>
+<tr><td>구할 것</td><td>$t_{tr}$와 $D$ 사이의 무차원 관계</td></tr>
+<tr><td>쓰는 식</td><td>파이 정리 $k = n - j$(§53 식 53.1)와 그 절차(§53), 반복 변수 고르기 규칙과 “보고 싶은 변수는 반복 변수에서 뺀다”(§54), 지수 연립으로 $\Pi$ 만들기(§55 예제 5.2, §56 예제 5.3)</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이</p>
+<ol class="steps">
+<li><b>변수를 적고 센다.</b> 출력 $t_{tr}$까지 센다(§53).
+$$t_{tr} = fcn(D,\ a,\ \rho,\ \mu), \qquad n = 5$$</li>
+<li><b>변수마다 차원을 적는다.</b> 가속도는 속도를 시간으로 한 번 더 나눈 것이고, $\mu$의 단위는 kg/(m·s)다(§55의 차원표와 같다).
+<div class="tbl-wrap"><table>
+<thead><tr><th>변수</th><th>뜻</th><th>단위</th><th>차원</th></tr></thead>
+<tbody><tr><td>$t_{tr}$</td><td>천이 시각</td><td>s</td><td>$\{T\}$</td></tr>
+<tr><td>$D$</td><td>관 지름</td><td>m</td><td>$\{L\}$</td></tr>
+<tr><td>$a$</td><td>가속도</td><td>m/s²</td><td>$\{LT^{-2}\}$</td></tr>
+<tr><td>$\rho$</td><td>밀도</td><td>kg/m³</td><td>$\{ML^{-3}\}$</td></tr>
+<tr><td>$\mu$</td><td>점성계수</td><td>kg/(m·s)</td><td>$\{ML^{-1}T^{-1}\}$</td></tr></tbody></table></div></li>
+<li><b>$j$와 $k$를 정한다.</b> 표에 $M$, $L$, $T$가 모두 나온다.
+$$j = 3, \qquad k = n - j = 5 - 3 = 2$$
+그래서 $\Pi_1$, $\Pi_2$ 두 개를 구하고, 결과는 $\Pi_1 = f(\Pi_2)$ 꼴이다.</li>
+<li><b>반복 변수를 고른다.</b> 출력 $t_{tr}$는 고르지 않는다(§54 규칙 3). 문제는 $t_{tr}$와 $D$ 사이의 관계를 묻는다. §54는 같은 항력 문제에서 “항력을 속도에 대해 보고 싶을 때”는 속도 $V$를 반복 변수에서 빼고 $(\rho, \mu, L)$을 고른다고 했다(슬라이드 14주차-1 p6 마지막 줄). 보고 싶은 두 변수가 각각 한 묶음에만 들어가게 하려는 것이다. 그래서 $t_{tr}$와 $D$를 모두 반복 변수에서 빼면 남는 $\rho$, $\mu$, $a$ 셋이 반복 변수가 된다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>맡을 차원</th><th>고른 변수</th><th>이유</th></tr></thead>
+<tbody><tr><td>-</td><td>$t_{tr}$, $D$는 제외</td><td>$t_{tr}$는 출력이다. $D$는 $t_{tr}$와의 관계를 볼 변수다</td></tr>
+<tr><td>질량</td><td>$\rho$</td><td>$M$을 가진다</td></tr>
+<tr><td>시간</td><td>$a$</td><td>$T$를 가진다</td></tr>
+<tr><td>(나머지)</td><td>$\mu$</td><td>남은 독립 변수다. $M$, $L$, $T$를 모두 가진다</td></tr></tbody></table></div>
+세 변수가 자기들끼리 무차원 묶음을 만들지 않는지 확인한다(§54 규칙 1). 지수 문자는 문제의 가속도 $a$와 겹치지 않게 $x$, $y$, $z$로 쓴다.
+$$\rho^x\mu^ya^z = \left(ML^{-3}\right)^x\left(ML^{-1}T^{-1}\right)^y\left(LT^{-2}\right)^z = M^{x+y}\,L^{-3x-y+z}\,T^{-y-2z}$$
+$M$ 식에서 $y = -x$, $T$ 식에서 $z = -y/2 = x/2$다. $L$ 식에 넣으면 $-3x + x + x/2 = -\frac32x = 0$이라 $x = 0$이고, 따라서 $y = z = 0$이다. 지수가 모두 0일 때만 무차원이므로 규칙 1을 만족한다. 세 변수에 $M$, $L$, $T$가 모두 들어 있어 규칙 2도 만족한다.</li>
+<li><b>$\Pi_1$을 세운다.</b> 출력 $t_{tr}$에 반복 변수의 거듭제곱을 곱한다.
+$$\Pi_1 = t_{tr}\,\rho^x\mu^ya^z = \left(T\right)\left(ML^{-3}\right)^x\left(ML^{-1}T^{-1}\right)^y\left(LT^{-2}\right)^z$$
+같은 기본 차원끼리 지수를 모은다.
+$$\Pi_1 = M^{x+y}\,L^{-3x-y+z}\,T^{1-y-2z} = M^0L^0T^0$$</li>
+<li><b>$\Pi_1$의 지수를 푼다.</b>
+$$M:\ x + y = 0$$
+$$L:\ -3x - y + z = 0$$
+$$T:\ 1 - y - 2z = 0$$
+$M$ 식에서 $y = -x$다. 이것을 $L$ 식에 넣으면 $-3x + x + z = 0$이라 $z = 2x$다. 두 관계를 $T$ 식에 넣는다.
+$$1 - (-x) - 2(2x) = 0 \quad\Rightarrow\quad 1 - 3x = 0 \quad\Rightarrow\quad x = \frac13$$
+그러면 $y = -\frac13$, $z = \frac23$이다.
+$$\Pi_1 = t_{tr}\,\rho^{1/3}\mu^{-1/3}a^{2/3} = t_{tr}\left(\frac{\rho a^2}{\mu}\right)^{1/3}$$</li>
+<li><b>$\Pi_2$를 세우고 푼다.</b> 이번에는 $D$에 반복 변수의 거듭제곱을 곱한다. $x$, $y$, $z$는 $\Pi_1$의 값과 상관없는 새 미지수다.
+$$\Pi_2 = D\,\rho^x\mu^ya^z = \left(L\right)\left(ML^{-3}\right)^x\left(ML^{-1}T^{-1}\right)^y\left(LT^{-2}\right)^z = M^{x+y}\,L^{1-3x-y+z}\,T^{-y-2z}$$
+$$M:\ x + y = 0$$
+$$L:\ 1 - 3x - y + z = 0$$
+$$T:\ -y - 2z = 0$$
+$M$ 식에서 $y = -x$, $T$ 식에서 $z = -y/2 = x/2$다. 두 관계를 $L$ 식에 넣는다.
+$$1 - 3x + x + \frac{x}{2} = 0 \quad\Rightarrow\quad 1 - \frac32x = 0 \quad\Rightarrow\quad x = \frac23$$
+그러면 $y = -\frac23$, $z = \frac13$이다.
+$$\Pi_2 = D\,\rho^{2/3}\mu^{-2/3}a^{1/3} = D\left(\frac{\rho^2a}{\mu^2}\right)^{1/3}$$</li>
+<li><b>무차원인지 확인한다.</b> 괄호 안의 차원을 먼저 구한다.
+$$\frac{\rho a^2}{\mu} = \frac{\left(ML^{-3}\right)\left(L^2T^{-4}\right)}{ML^{-1}T^{-1}} = \{T^{-3}\} \quad\Rightarrow\quad \left(\frac{\rho a^2}{\mu}\right)^{1/3} = \{T^{-1}\}$$
+$$\frac{\rho^2a}{\mu^2} = \frac{\left(M^2L^{-6}\right)\left(LT^{-2}\right)}{M^2L^{-2}T^{-2}} = \{L^{-3}\} \quad\Rightarrow\quad \left(\frac{\rho^2a}{\mu^2}\right)^{1/3} = \{L^{-1}\}$$
+그래서 $\Pi_1 = \{T\}\{T^{-1}\}$, $\Pi_2 = \{L\}\{L^{-1}\}$로 둘 다 무차원이다.</li>
+<li><b>관계식을 쓴다.</b> 출력이 들어 있는 $\Pi_1$을 $\Pi_2$의 함수로 쓴다(§53 절차의 마지막 단계). $t_{tr}$는 $\Pi_1$에만, $D$는 $\Pi_2$에만 들어 있으므로, 이 식이 곧 $t_{tr}$와 $D$ 사이의 무차원 관계다.
+$$t_{tr}\left(\frac{\rho a^2}{\mu}\right)^{1/3} = f\left[D\left(\frac{\rho^2a}{\mu^2}\right)^{1/3}\right]$$
+함수 $f$는 실험으로 정해야 한다(§55).</li>
+</ol>
+<p class="ans"><b>답</b> $n = 5$, $j = 3$, $k = 2$. 반복 변수 $\rho$, $\mu$, $a$. $\Pi_1 = t_{tr}\left(\dfrac{\rho a^2}{\mu}\right)^{1/3}$ ($x = \frac13$, $y = -\frac13$, $z = \frac23$), $\Pi_2 = D\left(\dfrac{\rho^2a}{\mu^2}\right)^{1/3}$ ($x = \frac23$, $y = -\frac23$, $z = \frac13$). 관계식은 $t_{tr}\left(\dfrac{\rho a^2}{\mu}\right)^{1/3} = f\left[D\left(\dfrac{\rho^2a}{\mu^2}\right)^{1/3}\right]$이다.</p>
+
+<div class="box note"><span class="bl">다른 꼴 — 반복 변수를 다르게 고르면</span>
+<p><b>일반 기준으로 고르면.</b> 출력 $t_{tr}$와 점성 $\mu$를 빼고 $D$, $a$, $\rho$를 고를 수도 있다(§53의 항력 예에서 $F$와 $\mu$를 뺀 것과 같은 기준). 같은 지수 연립으로 다음을 얻는다.</p>
+<div class="tbl-wrap"><table>
+<thead><tr><th>묶음</th><th>세운 꼴</th><th>지수 ($D$, $a$, $\rho$ 순)</th><th>결과</th></tr></thead>
+<tbody><tr><td>$\Pi_1$</td><td>$t_{tr}D^xa^y\rho^z$</td><td>$-\frac12$, $\frac12$, $0$</td><td>$t_{tr}\sqrt{a/D}$</td></tr>
+<tr><td>$\Pi_2$</td><td>$\mu D^xa^y\rho^z$</td><td>$-\frac32$, $-\frac12$, $-1$</td><td>$\dfrac{\mu}{\rho\,a^{1/2}D^{3/2}}$</td></tr></tbody></table></div>
+<p>그래서 $t_{tr}\sqrt{\dfrac{a}{D}} = g\left(\dfrac{\mu}{\rho\,a^{1/2}D^{3/2}}\right)$이다. 이 꼴은 $D$가 두 묶음에 모두 들어 있어, $t_{tr}$와 $D$의 관계가 한눈에 보이지 않는다.</p>
+<p><b>두 꼴은 서로 바뀐다.</b> 위의 두 묶음을 $\Pi_1'$, $\Pi_2'$라 하면 $\Pi_2 = \Pi_2'^{-2/3}$, $\Pi_1 = \Pi_1'\,\Pi_2'^{-1/3}$이다. 무차원 묶음의 거듭제곱과 곱도 무차원이므로 두 식은 같은 정보를 담는다(§55의 “역수로 들어갔죠? 상관없어요”와 같은 이유). [보충]</p>
+<p><b>채점 기준.</b> 시험에서 어느 꼴로 채점하는지는 강의에서 확인되지 않았다. 문제가 “$t_{tr}$와 $D$ 사이의 관계”를 요구하므로 위 본문의 꼴을 주 답으로 두었다.</p></div>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>묶음의 개수.</b> 변수 5개, 차원 3개라 $\Pi$는 2개다. 답에 $\Pi_1$, $\Pi_2$ 두 개가 있다.</p>
+<p><b>출력과 보고 싶은 변수.</b> $t_{tr}$는 $\Pi_1$에만, $D$는 $\Pi_2$에만 들어 있다. 반복 변수 $\rho$, $\mu$, $a$는 두 묶음에 모두 나타난다(§54 규칙 4의 “고른 변수가 모든 무차원 묶음에 나타난다”).</p>
+<p><b>차원.</b> 8단계에서 두 묶음이 무차원임을 확인했다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>슬라이드는 $\mu$를 반복 변수로 쓰지 말라고 하지 않았나.</b> 슬라이드 14주차-1 p6의 “$F$ not for scaling parameter, nor $\mu$”는 항력 예 $F = f(L, V, \rho, \mu)$에서 $\mu$를 고르지 않았다는 뜻이다. 교수도 $\mu$를 뺀 이유를 “그냥 훈련이에요”라고 했고(§53), $\mu$가 왜 반복 변수가 아니냐고 하면 “답하기 힘들긴 해요”라고 했다(§54). 금지 규칙은 “출력 변수는 고르지 않는다”이고, 같은 슬라이드의 마지막 줄은 오히려 $\mu$를 반복 변수로 고른 $(\rho, \mu, L)$을 보인다. 이 문제는 $t_{tr}$와 $D$의 관계를 묻기 때문에 $D$를 빼야 하고, 그러면 남는 독립 변수가 $\rho$, $\mu$, $a$뿐이라 $\mu$를 쓸 수밖에 없다.</p>
+<p><b>지수 문자로 $a$를 쓴다.</b> 이 문제의 $a$는 가속도다. 강의처럼 $\rho^a\mu^ba^c$로 쓰면 가속도와 지수가 섞인다. 지수는 다른 문자로 쓴다.</p>
+<p><b>가속도의 차원을 속도처럼 쓴다.</b> 가속도는 m/s²라 $\{LT^{-2}\}$다. $\{LT^{-1}\}$로 쓰면 $T$ 식이 바뀌어 지수가 모두 틀린다.</p>
+<p><b>지수가 분수로 나와 틀렸다고 생각한다.</b> 이 문제는 지수가 $\frac13$, $\frac23$처럼 분수로 나온다. 연립의 해가 분수여도 묶음은 무차원이다. 8단계처럼 차원을 대입해 확인한다.</p></div>
+</div>

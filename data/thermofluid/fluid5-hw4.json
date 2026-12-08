@@ -1,0 +1,103 @@
+{
+  "id": "fluid5-hw4",
+  "subject": "thermofluid",
+  "title": "유체 5장 차원해석 8문항 (숙제4 7 + 2025 기출 1)",
+  "verified": true,
+  "note": "White 유체역학 5장 숙제4 지정 7문항과 2025 기말 #4. P5.29는 2025 기말 #5와 같은 문제입니다. 문제는 영어 원문이고, 한국어 번역은 풀이를 열면 보입니다. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "format": "html",
+  "base": "data/thermofluid/fluid5-hw4/",
+  "preamble": "preamble.html",
+  "source": {
+    "bundle": "02_열유체역학개론/06_fin_project/사이트인계/유체5장_숙제4/"
+  },
+  "items": [
+    {
+      "no": 1,
+      "id": "P5.25",
+      "type": "essay",
+      "label": "P5.25",
+      "topic": "파이 정리 — 프로펠러의 추력",
+      "exam": null,
+      "bodyFile": "q/P5.25.html",
+      "solutionFile": "s/P5.25.html"
+    },
+    {
+      "no": 2,
+      "id": "P5.29",
+      "type": "essay",
+      "label": "P5.29",
+      "topic": "파이 정리 — 관 유동의 천이 시간",
+      "exam": {
+        "year": 2025,
+        "no": 5,
+        "points": 20
+      },
+      "bodyFile": "q/P5.29.html",
+      "solutionFile": "s/P5.29.html"
+    },
+    {
+      "no": 3,
+      "id": "P5.35",
+      "type": "essay",
+      "label": "P5.35",
+      "topic": "파이 정리 — 원뿔-평판 점도계의 토크",
+      "exam": null,
+      "bodyFile": "q/P5.35.html",
+      "solutionFile": "s/P5.35.html"
+    },
+    {
+      "no": 4,
+      "id": "P5.48",
+      "type": "essay",
+      "label": "P5.48",
+      "topic": "항력계수 선도 — 에탄올 흐름 속 강구의 항력",
+      "exam": null,
+      "bodyFile": "q/P5.48.html",
+      "solutionFile": "s/P5.48.html"
+    },
+    {
+      "no": 5,
+      "id": "P5.49",
+      "type": "essay",
+      "label": "P5.49",
+      "topic": "항력계수 선도 — 가솔린 속 강구의 종단 속도",
+      "exam": null,
+      "bodyFile": "q/P5.49.html",
+      "solutionFile": "s/P5.49.html"
+    },
+    {
+      "no": 6,
+      "id": "P5.56",
+      "type": "essay",
+      "label": "P5.56",
+      "topic": "모형 자료의 환산 — 정사각 단면 기둥의 항력",
+      "exam": null,
+      "bodyFile": "q/P5.56.html",
+      "solutionFile": "s/P5.56.html"
+    },
+    {
+      "no": 7,
+      "id": "P5.82",
+      "type": "essay",
+      "label": "P5.82",
+      "topic": "마하수 상사 — 군용기 모형의 양력 환산",
+      "exam": null,
+      "bodyFile": "q/P5.82.html",
+      "solutionFile": "s/P5.82.html"
+    },
+    {
+      "no": 8,
+      "id": "J2025-4",
+      "type": "essay",
+      "label": "J2025-4",
+      "topic": "파이 정리 — 풍차의 회전수",
+      "exam": {
+        "year": 2025,
+        "no": 4,
+        "points": 5
+      },
+      "bodyFile": "q/J2025-4.html",
+      "solutionFile": "s/J2025-4.html"
+    }
+  ]
+}

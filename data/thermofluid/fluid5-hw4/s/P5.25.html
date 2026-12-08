@@ -1,0 +1,102 @@
+<!-- P5.25 · White P5.25 (숙제4) · 파이 정리 — 프로펠러의 추력 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>프로펠러(propeller)의 추력(thrust) $F$는 일반적으로 프로펠러의 지름 $D$와 각속도(angular velocity) $\Omega$, 전진 속도(forward speed) $V$, 그리고 유체의 밀도 $\rho$와 점성계수 $\mu$의 함수로 여겨진다. 이 관계를 무차원 함수(dimensionless function)로 다시 써라.</p></div>
+
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>추력 $F$가 지름 $D$, 각속도 $\Omega$, 전진 속도 $V$, 밀도 $\rho$, 점성계수 $\mu$의 함수다. $F = fcn(D, \Omega, V, \rho, \mu)$. 숫자는 없다.</td></tr>
+<tr><td>구할 것</td><td>이 관계를 무차원 묶음($\Pi$)으로 쓴 함수</td></tr>
+<tr><td>쓰는 식</td><td>파이 정리 $k = n - j$(§53 식 53.1)와 그 절차(§53), 반복 변수 고르기(§54), 지수 연립으로 $\Pi$ 만들기와 회전 기계의 반복 변수 $D$, $\rho$, $\Omega$(§56 예제 5.3)</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<line x1="40" y1="120" x2="140" y2="120" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<line x1="40" y1="70" x2="140" y2="70" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<line x1="40" y1="170" x2="140" y2="170" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="40" y="58" fill="#2563a8">유체가 V로 다가온다</text>
+<text x="40" y="206" fill="#5b6472" font-size="12">(프로펠러에서 보면)</text>
+<ellipse cx="300" cy="120" rx="14" ry="22" fill="#8a93a3" stroke="#1f2430"/>
+<path d="M300,98 Q318,60 304,26 L294,28 Q302,62 296,98 z" fill="#d9dee7" stroke="#1f2430"/>
+<path d="M300,142 Q282,180 296,214 L306,212 Q298,178 304,142 z" fill="#d9dee7" stroke="#1f2430"/>
+<line x1="314" y1="120" x2="470" y2="120" stroke="#1f2430" stroke-width="3"/>
+<text x="420" y="110" fill="#1f2430" font-size="12">축</text>
+<path d="M336,70 A40,60 0 0,1 336,170" fill="none" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="346" y="66" fill="#1f2430">Ω</text>
+<line x1="250" y1="28" x2="250" y2="212" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="226" y="124" fill="#1f2430">D</text>
+<line x1="286" y1="120" x2="186" y2="120" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="176" y="146" fill="#c0392b">추력 F</text>
+<text x="500" y="70" fill="#1f2430" font-size="12">유체: 밀도 ρ, 점성계수 μ</text>
+<text x="500" y="96" fill="#5b6472" font-size="12">F = fcn(D, Ω, V, ρ, μ)</text>
+<text x="500" y="122" fill="#5b6472" font-size="12">변수 6개, 차원 3개</text>
+<text x="500" y="148" fill="#5b6472" font-size="12">무차원 묶음 3개</text>
+</svg>
+<figcaption>지름 $D$인 프로펠러가 각속도 $\Omega$로 돌며 전진 속도 $V$로 나아간다. 프로펠러에서 보면 유체가 $V$로 다가오고, 프로펠러는 유체를 뒤로 밀어 앞쪽으로 추력 $F$를 받는다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>변수를 적고 센다.</b> 출력 $F$까지 센다(§53).
+$$F = fcn(D,\ \Omega,\ V,\ \rho,\ \mu), \qquad n = 6$$</li>
+<li><b>변수마다 차원을 적는다.</b> 힘은 kg·m/s²로 풀고, 각속도는 rad/s인데 라디안은 숫자라 $\{T^{-1}\}$이다(§53, §56).
+<div class="tbl-wrap"><table>
+<thead><tr><th>변수</th><th>뜻</th><th>단위</th><th>차원</th></tr></thead>
+<tbody><tr><td>$F$</td><td>추력</td><td>N = kg·m/s²</td><td>$\{MLT^{-2}\}$</td></tr>
+<tr><td>$D$</td><td>프로펠러 지름</td><td>m</td><td>$\{L\}$</td></tr>
+<tr><td>$\Omega$</td><td>각속도</td><td>rad/s</td><td>$\{T^{-1}\}$</td></tr>
+<tr><td>$V$</td><td>전진 속도</td><td>m/s</td><td>$\{LT^{-1}\}$</td></tr>
+<tr><td>$\rho$</td><td>밀도</td><td>kg/m³</td><td>$\{ML^{-3}\}$</td></tr>
+<tr><td>$\mu$</td><td>점성계수</td><td>kg/(m·s)</td><td>$\{ML^{-1}T^{-1}\}$</td></tr></tbody></table></div></li>
+<li><b>$j$와 $k$를 정한다.</b> 표에 $M$, $L$, $T$가 모두 나온다.
+$$j = 3, \qquad k = n - j = 6 - 3 = 3$$
+그래서 $\Pi_1$, $\Pi_2$, $\Pi_3$을 구하고, 결과는 $\Pi_1 = f(\Pi_2, \Pi_3)$ 꼴이다.</li>
+<li><b>반복 변수를 고른다.</b> 출력 $F$는 고르지 않는다(§54 규칙 3). 이 문제는 §56의 원심 펌프처럼 회전하는 기계다. 교수는 펌프에서 길이로 $D$, 질량으로 $\rho$, 시간으로 $\Omega$를 골랐다. 같은 꼴로 고른다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>맡을 차원</th><th>고른 변수</th><th>이유</th></tr></thead>
+<tbody><tr><td>-</td><td>$F$는 제외</td><td>출력이다</td></tr>
+<tr><td>길이</td><td>$D$</td><td>프로펠러의 대표 길이다</td></tr>
+<tr><td>질량</td><td>$\rho$</td><td>$M$을 가진다</td></tr>
+<tr><td>시간</td><td>$\Omega$</td><td>§56처럼 회전 기계의 시간 척도로 각속도를 쓴다</td></tr></tbody></table></div>
+남는 $F$, $V$, $\mu$를 하나씩 붙여 $\Pi_1$, $\Pi_2$, $\Pi_3$을 만든다. 세 반복 변수가 자기들끼리 무차원 묶음을 만들지 않는지 확인한다(§54 규칙 1).
+$$D^a\Omega^b\rho^c = \left(L\right)^a\left(T^{-1}\right)^b\left(ML^{-3}\right)^c = M^{c}\,L^{a-3c}\,T^{-b}$$
+$M$ 식에서 $c = 0$, $T$ 식에서 $b = 0$, 그러면 $L$ 식에서 $a = 0$이다. 지수가 모두 0일 때만 무차원이므로 규칙 1을 만족하고, $M$, $L$, $T$가 모두 들어 있어 규칙 2도 만족한다.</li>
+<li><b>$\Pi_1$을 구한다.</b> 출력 $F$에 반복 변수의 거듭제곱을 곱하고 같은 기본 차원끼리 지수를 모은다.
+$$\Pi_1 = FD^a\Omega^b\rho^c = \left(MLT^{-2}\right)\left(L\right)^a\left(T^{-1}\right)^b\left(ML^{-3}\right)^c = M^{1+c}\,L^{1+a-3c}\,T^{-2-b}$$
+$$M:\ 1 + c = 0$$
+$$L:\ 1 + a - 3c = 0$$
+$$T:\ -2 - b = 0$$
+$M$ 식에서 $c = -1$, $T$ 식에서 $b = -2$다. $c$를 $L$ 식에 넣는다.
+$$1 + a - 3(-1) = 0 \quad\Rightarrow\quad 4 + a = 0 \quad\Rightarrow\quad a = -4$$
+$$\Pi_1 = FD^{-4}\Omega^{-2}\rho^{-1} = \frac{F}{\rho\Omega^2D^4}$$</li>
+<li><b>$\Pi_2$를 구한다.</b> 이번에는 $V$를 붙인다. $a$, $b$, $c$는 $\Pi_1$의 값과 상관없는 새 미지수다.
+$$\Pi_2 = VD^a\Omega^b\rho^c = \left(LT^{-1}\right)\left(L\right)^a\left(T^{-1}\right)^b\left(ML^{-3}\right)^c = M^{c}\,L^{1+a-3c}\,T^{-1-b}$$
+$$M:\ c = 0, \qquad T:\ -1 - b = 0 \ \Rightarrow\ b = -1, \qquad L:\ 1 + a - 0 = 0 \ \Rightarrow\ a = -1$$
+$$\Pi_2 = VD^{-1}\Omega^{-1}\rho^{0} = \frac{V}{\Omega D}$$
+$V$에는 질량이 없으므로 $\rho$의 지수가 0이다. §56의 $\Pi_2 = Q/(\Omega D^3)$와 같은 이유다.</li>
+<li><b>$\Pi_3$을 구한다.</b> $\mu$를 붙인다.
+$$\Pi_3 = \mu D^a\Omega^b\rho^c = \left(ML^{-1}T^{-1}\right)\left(L\right)^a\left(T^{-1}\right)^b\left(ML^{-3}\right)^c = M^{1+c}\,L^{-1+a-3c}\,T^{-1-b}$$
+$$M:\ 1 + c = 0 \ \Rightarrow\ c = -1, \qquad T:\ -1 - b = 0 \ \Rightarrow\ b = -1$$
+$$L:\ -1 + a - 3(-1) = 0 \quad\Rightarrow\quad 2 + a = 0 \quad\Rightarrow\quad a = -2$$
+$$\Pi_3 = \mu D^{-2}\Omega^{-1}\rho^{-1} = \frac{\mu}{\rho\Omega D^2}$$
+§56의 $\Pi_3$과 같은 꼴이다. $\Omega D$가 속도의 차원을 가지므로 레이놀즈 수의 역수 꼴이다.</li>
+<li><b>무차원인지 확인한다.</b>
+$$\Pi_1 = \frac{\{MLT^{-2}\}}{\{ML^{-3}\}\{T^{-2}\}\{L^4\}} = \{1\}, \qquad \Pi_2 = \frac{\{LT^{-1}\}}{\{T^{-1}\}\{L\}} = \{1\}, \qquad \Pi_3 = \frac{\{ML^{-1}T^{-1}\}}{\{ML^{-3}\}\{T^{-1}\}\{L^2\}} = \{1\}$$</li>
+<li><b>관계식을 쓴다.</b> 출력이 들어 있는 $\Pi_1$을 $\Pi_2$, $\Pi_3$의 함수로 쓴다.
+$$\frac{F}{\rho\Omega^2D^4} = f\left(\frac{V}{\Omega D},\ \frac{\mu}{\rho\Omega D^2}\right)$$</li>
+</ol>
+<p class="ans"><b>답</b> $n = 6$, $j = 3$, $k = 3$. 반복 변수 $D$, $\rho$, $\Omega$. $\Pi_1 = \dfrac{F}{\rho\Omega^2D^4}$ ($a = -4$, $b = -2$, $c = -1$), $\Pi_2 = \dfrac{V}{\Omega D}$ ($a = -1$, $b = -1$, $c = 0$), $\Pi_3 = \dfrac{\mu}{\rho\Omega D^2}$ ($a = -2$, $b = -1$, $c = -1$). 관계식은 $\dfrac{F}{\rho\Omega^2D^4} = f\left(\dfrac{V}{\Omega D},\ \dfrac{\mu}{\rho\Omega D^2}\right)$이다.</p>
+
+<div class="box note"><span class="bl">다른 꼴 — 반복 변수 D, ρ, V</span>
+<p>§54 규칙 4의 “밀도, 길이, 속도”를 따라 $\Omega$ 대신 $V$를 반복 변수로 고를 수도 있다. 같은 지수 연립으로 다음을 얻는다.
+$$\frac{F}{\rho V^2D^2} = g\left(\frac{\Omega D}{V},\ \frac{\mu}{\rho VD}\right)$$
+두 꼴은 서로 바뀐다. $\dfrac{F}{\rho V^2D^2} = \Pi_1\Pi_2^{-2}$, $\dfrac{\Omega D}{V} = \Pi_2^{-1}$, $\dfrac{\mu}{\rho VD} = \Pi_3\Pi_2^{-1}$이다. 무차원 묶음의 거듭제곱과 곱도 무차원이므로 같은 정보다(§55의 “역수로 들어갔죠? 상관없어요”와 같은 이유). [보충] 반복 변수를 다르게 골라도 $\Pi$는 세 개로 같고 모양만 달라진다(§54). 어느 꼴로 채점하는지는 강의에서 확인되지 않았다.</p></div>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>묶음의 개수.</b> 변수 6개, 차원 3개라 $\Pi$는 3개다. 답에 세 개가 있다.</p>
+<p><b>출력은 한 묶음에만.</b> $F$는 $\Pi_1$에만 들어 있어 $\Pi_1 = f(\Pi_2, \Pi_3)$로 떼어 쓸 수 있다.</p>
+<p><b>§56과 비교.</b> 펌프의 $\Pi_1 = P/(\rho\Omega^3D^5)$는 동력이라 $\{ML^2T^{-3}\}$이고, 여기의 $F$는 힘이라 $\{MLT^{-2}\}$다. 길이 하나와 시간 하나만큼 차원이 작으므로 $D^5 \to D^4$, $\Omega^3 \to \Omega^2$가 된다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>$V$와 $\Omega$를 둘 다 반복 변수로 고른다.</b> 둘 다 시간 차원을 맡는다. $D$, $V$, $\Omega$를 고르면 질량을 가진 변수가 없어 $F$와 $\mu$의 $M$을 지울 수 없다. §56의 인쇄 힌트 “$D$, $\Omega$, $D$”와 같은 잘못이다. 반복 변수에는 $\rho$가 꼭 들어가야 한다.</p>
+<p><b>힘의 차원을 잘못 푼다.</b> 힘은 기본 차원이 아니다. N = kg·m/s²라 $\{MLT^{-2}\}$다(§53). 여기서 틀리면 $\Pi_1$의 지수가 모두 틀린다.</p>
+<p><b>$\Pi_2$, $\Pi_3$에 $\Pi_1$의 지수를 그대로 쓴다.</b> $\Pi$마다 $a$, $b$, $c$를 새로 푼다.</p></div>
+</div>

@@ -1,0 +1,76 @@
+<!-- P5.82 · White P5.82 (숙제4) · 마하수 상사 — 군용기 모형의 양력 환산 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>군용 비행기의 1/50 축척 모형(model)을 해면 조건(sea-level conditions)의 풍동에서 1,020 m/s로 시험한다. 모형의 날개 넓이는 180 cm²이고 받음각(angle of attack)은 3°이다. 측정한 모형 양력(lift)이 860 N이라면, 원형(prototype)이 표준 대기 고도 10,000 m에서 역학적으로 상사한 조건으로 날 때의 양력은 마하 수 상사(Mach number scaling)로 얼마인가? 주의: 넓이의 축척에 조심하라.</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>표준 대기(교재 Table A.6). 해면: $T = 288.16$ K, $p = 101{,}350$ Pa, $\rho = 1.2255$ kg/m³, $a = 340.3$ m/s. 10,000 m: $T = 223.16$ K, $p = 26{,}416$ Pa, $\rho = 0.4125$ kg/m³, $a = 299.5$ m/s.</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>축척 $L_m/L_p = 1/50$. 모형: 해면 조건 풍동, $V_m = 1020$ m/s, 날개 넓이 $A_m = 180$ cm² $= 0.0180$ m², 받음각 3°, 양력 $L_m = 860$ N. 원형: 표준 대기 10,000 m, 역학적으로 상사.</td></tr>
+<tr><td>구할 것</td><td>원형의 양력 $L_p$ [N]</td></tr>
+<tr><td>쓰는 식</td><td>음속과 마하 수 $a = \sqrt{kRT}$, $Ma = V/a$(§65 식 65.1, 예제 5.9), 상사 조건이면 출력의 무차원 수도 같다(§63 식 63.2), 양력 계수 $C_L = L/(\frac12\rho V^2A)$(§61 식 61.1의 항력을 양력으로 바꾼 꼴), $F = C\cdot\frac12\rho U^2A$(§61 식 61.3), 받음각과 마하 수가 날개 힘의 무차원 변수라는 것(§59 예제 5.6)</td></tr>
+<tr><td>그림에서 읽는 값</td><td>없다.</td></tr>
+<tr><td>찾아야 하는 값</td><td>표준 대기(교재 Table A.6). 해면: $T = 288.16$ K, $\rho = 1.2255$ kg/m³, $a = 340.3$ m/s. 10,000 m: $T = 223.16$ K, $\rho = 0.4125$ kg/m³, $a = 299.5$ m/s. 음속은 $a = \sqrt{kRT}$, 공기 $k = 1.4$, $R = 287$ J/(kg·K)(§65 강의 값)로 구해도 340.3 m/s, 299.4 m/s로 같다.</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<text x="30" y="30" fill="#1f2430">모형: 해면 조건 풍동</text>
+<line x1="30" y1="140" x2="100" y2="140" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="30" y="166" fill="#2563a8">V</text>
+<text x="40" y="170" fill="#2563a8" font-size="10">m</text>
+<text x="52" y="166" fill="#2563a8"> = 1020 m/s</text>
+<path d="M120,140 Q150,128 200,134 Q170,146 120,140 z" fill="#8a93a3" stroke="#1f2430"/>
+<line x1="160" y1="132" x2="160" y2="70" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="168" y="80" fill="#c0392b">L</text>
+<text x="176" y="84" fill="#c0392b" font-size="10">m</text>
+<text x="188" y="80" fill="#c0392b"> = 860 N</text>
+<text x="30" y="200" fill="#5b6472" font-size="12">A = 180 cm², 받음각 3°</text>
+<text x="30" y="222" fill="#5b6472" font-size="12">ρ = 1.2255, a = 340.3 m/s</text>
+<line x1="330" y1="20" x2="330" y2="240" stroke="#5b6472" stroke-dasharray="4 4"/>
+<text x="360" y="30" fill="#1f2430">원형: 고도 10,000 m (50배)</text>
+<line x1="360" y1="140" x2="430" y2="140" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="360" y="166" fill="#2563a8">V</text>
+<text x="370" y="170" fill="#2563a8" font-size="10">p</text>
+<text x="382" y="166" fill="#2563a8"> = ?</text>
+<path d="M450,140 Q540,110 690,124 Q600,156 450,140 z" fill="#8a93a3" stroke="#1f2430"/>
+<line x1="560" y1="128" x2="560" y2="60" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="568" y="70" fill="#c0392b">L</text>
+<text x="576" y="74" fill="#c0392b" font-size="10">p</text>
+<text x="588" y="70" fill="#c0392b"> = ?</text>
+<text x="360" y="200" fill="#5b6472" font-size="12">A = 50² × 180 cm², 받음각 3°</text>
+<text x="360" y="222" fill="#5b6472" font-size="12">ρ = 0.4125, a = 299.5 m/s</text>
+</svg>
+<figcaption>모형과 원형은 기하학적으로 닮았고(받음각 3° 같음), 마하 수를 같게 맞춘다. 날개 넓이는 길이 비의 제곱으로 커진다. 그림의 크기 비는 실제(50배)와 다르다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>모형의 마하 수를 구한다.</b> 해면의 음속은 Table A.6에서 340.3 m/s다. §65처럼 $a = \sqrt{kRT}$로 구해도 같다.
+$$a_m = \sqrt{kRT_m} = \sqrt{(1.4)(287\ \text{J/(kg}\cdot\text{K)})(288.16\ \text{K})} = 340.3\ \text{m/s}$$
+$$Ma_m = \frac{V_m}{a_m} = \frac{1020\ \text{m/s}}{340.3\ \text{m/s}} = 3.00$$</li>
+<li><b>마하 수를 맞춰 원형의 속도를 구한다.</b> 압축성 유동에서는 마하 수가 가장 중요하다(§64, §65의 교수 결론). $Ma_p = Ma_m$으로 놓는다.
+$$a_p = \sqrt{(1.4)(287)(223.16)}\ \text{m/s} = 299.4\ \text{m/s} \approx 299.5\ \text{m/s (Table A.6)}$$
+$$V_p = Ma_m\,a_p = (2.997)(299.5\ \text{m/s}) = 897.7\ \text{m/s}$$</li>
+<li><b>모형의 양력 계수를 구한다.</b> 받음각과 마하 수가 같고(공기라 $k$도 같다) 레이놀즈 수의 영향을 무시하면 무차원 양력, 곧 양력 계수가 같다(§63 식 63.2, §59).
+$$C_L = \frac{L_m}{\frac12\rho_mV_m^2A_m} = \frac{860\ \text{N}}{\frac12(1.2255\ \text{kg/m}^3)(1020\ \text{m/s})^2(0.0180\ \text{m}^2)} = \frac{860}{11\,475} = 0.0749$$
+단위는 $\dfrac{\text{N}}{(\text{kg/m}^3)(\text{m}^2/\text{s}^2)(\text{m}^2)} = \dfrac{\text{N}}{\text{N}} = 1$이다.</li>
+<li><b>원형의 날개 넓이를 구한다.</b> 넓이는 길이의 제곱이므로 길이 비 50의 제곱만큼 커진다. 문제의 “넓이의 축척에 조심하라”가 이것이다.
+$$A_p = \left(\frac{L_p}{L_m}\right)^2A_m = (50)^2(0.0180\ \text{m}^2) = 45\ \text{m}^2$$</li>
+<li><b>원형의 양력을 구한다.</b> 같은 $C_L$을 원형의 $\rho$, $V$, $A$에 쓴다(§61 식 61.3의 꼴).
+$$L_p = C_L\cdot\frac12\rho_pV_p^2A_p = (0.07495)\cdot\frac12(0.4125\ \text{kg/m}^3)(897.7\ \text{m/s})^2(45\ \text{m}^2)$$
+$$L_p = (0.07495)(166\,200\ \text{Pa})(45\ \text{m}^2) = 5.61\times10^{5}\ \text{N} \approx 561\ \text{kN}$$</li>
+<li><b>비로 한 번에 검산한다.</b> $C_L$이 같으므로
+$$\frac{L_p}{L_m} = \frac{\rho_p}{\rho_m}\left(\frac{V_p}{V_m}\right)^2\frac{A_p}{A_m} = \left(\frac{0.4125}{1.2255}\right)\left(\frac{299.5}{340.3}\right)^2(2500) = (0.3366)(0.7746)(2500) = 651.8$$
+$$L_p = (651.8)(860\ \text{N}) = 5.61\times10^{5}\ \text{N}$$
+마하 수가 같으므로 $V_p/V_m = a_p/a_m$이다.</li>
+</ol>
+<p class="ans"><b>답</b> $Ma = 3.00$을 맞추면 $V_p = 898$ m/s, $C_L = 0.07495$, $A_p = 45$ m²이고, 원형의 양력은 $L_p \approx 5.61\times10^5$ N $= 561$ kN이다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>교재 해답과 대조.</b> 교재(White) 권말 해답은 “561 kN”으로, 이 답과 같다.</p>
+<p><b>맞추지 못한 것 — 레이놀즈 수.</b> §65의 교수 결론처럼 마하 수만 맞추면 레이놀즈 수는 어긋난다. 점성계수의 차이를 빼고 보면 $Re_p/Re_m \approx (\rho_p/\rho_m)(V_p/V_m)(L_p/L_m) = (0.3366)(0.880)(50) \approx 15$로 원형이 훨씬 크다. 그래서 이 답은 “압축성 유동에서는 마하 수가 더 중요하고 레이놀즈 수의 영향은 작다”는 가정 위의 값이다. [보충] 높은 고도의 점성계수는 Table A.6에 없어 넣지 않았다.</p>
+<p><b>크기.</b> 561 kN은 약 57 t의 무게를 받치는 힘이다. 날개 45 m²의 군용기로 그럴듯한 크기다. [보충]</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>넓이를 50배로 키운다.</b> 1/50은 길이 비다. 넓이는 $50^2 = 2500$배다. 50배로 하면 답이 11.2 kN으로 50배 작게 나온다.</p>
+<p><b>원형 속도를 모형 속도와 같게 둔다.</b> 마하 수가 같아야 하므로 음속이 작은 고도 10 km에서는 속도도 작아진다(1020 m/s가 아니라 898 m/s).</p>
+<p><b>원형에서도 해면 밀도를 쓴다.</b> 10,000 m의 공기 밀도는 0.4125 kg/m³로 해면의 약 1/3이다. 양력은 밀도에 비례하므로 크게 틀린다.</p>
+<p><b>받음각을 축척한다.</b> 기하학적 상사에서 각은 그대로다. 원형도 3°다.</p></div>
+</div>

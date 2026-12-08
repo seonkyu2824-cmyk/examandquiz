@@ -1,0 +1,75 @@
+<!-- P5.48 · White P5.48 (숙제4) · 항력계수 선도 — 에탄올 흐름 속 강구의 항력 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>매끈한 강철(steel, 비중 SG = 7.86) 구가 1.5 m/s로 흐르는 20 °C 에탄올(ethanol) 흐름 속에 잠겨 있다. 그림 5.3a로 구의 항력(drag)을 N 단위로 추정하라. 흐름 속도가 얼마이면 항력이 네 배가 되는가? 지름은 $D = 2.5$ cm로 한다.</p>
+<p>그림 번호는 교수가 올린 문제지(스캔본)를 따랐다. 스캔본의 그림 5.3a는 우리 교재 PDF의 그림 5.2(a)와 같은 선도(매끈한 원기둥과 구의 $C_D$–$Re_d$)다.</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>20 °C, 1 atm 에탄올(교재 Table A.3): $\rho = 789$ kg/m³, $\mu = 1.20\times10^{-3}$ kg/(m·s).</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>매끈한 강철 구, SG = 7.86, 지름 $D = 2.5$ cm $= 0.025$ m. 20 °C 에탄올이 $U = 1.5$ m/s로 흐른다.</td></tr>
+<tr><td>구할 것</td><td>(1) 항력 $F$ [N], (2) 항력이 네 배가 되는 흐름 속도</td></tr>
+<tr><td>쓰는 식</td><td>항력 계수 $C_D = F/(\frac12\rho U^2 A)$(§61 식 61.1), 구의 투영 넓이 $\frac{\pi}{4}d^2$와 $Re_d = \rho Ud/\mu$(§61 식 61.2), $F = C_D\cdot\frac12\rho U^2A$(§61 식 61.3). 순서는 §62 예제 5.7(레이놀즈 수, 선도에서 $C_D$, 힘 순서)과 같다.</td></tr>
+<tr><td>그림에서 읽는 값</td><td>그림 5.3a(= 우리 PDF 그림 5.2a)의 구 곡선에서 $Re_d = 2.47\times10^4$일 때 $C_D \approx 0.42$ (읽는 범위 0.40–0.45). $Re_d = 4.9\times10^4$에서 $C_D \approx 0.43$. 읽기 오차가 $\pm 0.03$이면 항력은 0.17–0.20 N으로 바뀐다(항력은 $C_D$에 비례).</td></tr>
+<tr><td>찾아야 하는 값</td><td>20 °C 에탄올: $\rho = 789$ kg/m³, $\mu = 1.20\times10^{-3}$ kg/(m·s) (교재 Table A.3, 1 atm·20 °C). SG = 7.86은 이 문항에는 쓰이지 않는다(P5.49에서 쓴다).</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<line x1="30" y1="90" x2="120" y2="90" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<line x1="30" y1="130" x2="120" y2="130" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<line x1="30" y1="170" x2="120" y2="170" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="30" y="72" fill="#2563a8">U = 1.5 m/s</text>
+<text x="30" y="205" fill="#5b6472" font-size="12">20 °C 에탄올</text>
+<circle cx="200" cy="130" r="40" fill="#8a93a3" stroke="#1f2430"/>
+<line x1="160" y1="190" x2="240" y2="190" stroke="#1f2430" marker-end="url(#mk-k)" marker-start="url(#mk-k)"/>
+<text x="182" y="210" fill="#1f2430">D = 2.5 cm</text>
+<line x1="240" y1="130" x2="310" y2="130" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="250" y="118" fill="#c0392b">항력 F</text>
+<line x1="400" y1="220" x2="690" y2="220" stroke="#1f2430"/>
+<line x1="400" y1="220" x2="400" y2="40" stroke="#1f2430"/>
+<text x="600" y="244" fill="#5b6472" font-size="12">Re (로그 눈금)</text>
+<text x="370" y="50" fill="#5b6472" font-size="12">C</text>
+<text x="379" y="54" fill="#5b6472" font-size="9">D</text>
+<path d="M410,60 Q470,150 520,170 L600,168 Q625,166 635,200 L660,205" fill="none" stroke="#1f2430" stroke-width="2"/>
+<line x1="540" y1="220" x2="540" y2="170" stroke="#2563a8" stroke-dasharray="4 3"/>
+<line x1="400" y1="170" x2="540" y2="170" stroke="#2563a8" stroke-dasharray="4 3"/>
+<circle cx="540" cy="170" r="4" fill="#2563a8"/>
+<text x="500" y="238" fill="#2563a8" font-size="12">2.47×10⁴</text>
+<text x="410" y="162" fill="#2563a8" font-size="12">≈ 0.42</text>
+<text x="600" y="150" fill="#5b6472" font-size="11">거의 평평한 구간</text>
+<text x="420" y="34" fill="#5b6472" font-size="11">구 곡선의 개략도(눈금 없음)</text>
+</svg>
+<figcaption>왼쪽: 에탄올 흐름 속의 구와 항력. 오른쪽: 구의 $C_D$ 곡선을 개략으로 그린 것. $Re_d = 2.47\times10^4$은 $10^3$–$2\times10^5$의 거의 평평한 구간에 들어 $C_D \approx 0.42$다. 실제 값은 교재 그림에서 읽는다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>레이놀즈 수를 구한다.</b> 선도를 읽으려면 먼저 $Re_d$가 필요하다(§61, §62와 같은 순서).
+$$Re_d = \frac{\rho UD}{\mu} = \frac{(789\ \text{kg/m}^3)(1.5\ \text{m/s})(0.025\ \text{m})}{1.20\times10^{-3}\ \text{kg/(m}\cdot\text{s)}} = 2.47\times10^{4}$$
+단위는 $\dfrac{(\text{kg/m}^3)(\text{m/s})(\text{m})}{\text{kg/(m}\cdot\text{s)}} = 1$로 무차원이다.</li>
+<li><b>선도에서 $C_D$를 읽는다.</b> 그림 5.3a의 구 곡선에서 $Re_d = 2.47\times10^4$일 때
+$$C_D \approx 0.42$$
+이 구간($10^3$에서 $2\times10^5$ 사이)은 구의 $C_D$가 0.4–0.5로 거의 평평하다.</li>
+<li><b>투영 넓이와 동압을 구한다.</b> 구의 투영 넓이는 지름 $D$인 원이다(§61 식 61.2).
+$$A = \frac{\pi}{4}D^2 = \frac{\pi}{4}(0.025\ \text{m})^2 = 4.909\times10^{-4}\ \text{m}^2$$
+$$\frac12\rho U^2 = \frac12(789\ \text{kg/m}^3)(1.5\ \text{m/s})^2 = 887.6\ \text{Pa}$$</li>
+<li><b>항력을 구한다.</b> §61 식 (61.3)에 넣는다.
+$$F = C_D\cdot\frac12\rho U^2A = (0.42)(887.6\ \text{Pa})(4.909\times10^{-4}\ \text{m}^2) = 0.183\ \text{N} \approx 0.18\ \text{N}$$
+단위는 Pa·m² = (N/m²)(m²) = N이다.</li>
+<li><b>항력이 네 배가 되는 속도를 생각한다.</b> 항력은 $F = C_D\cdot\frac12\rho U^2A$라 $C_D$가 그대로면 $U^2$에 비례한다. 네 배가 되려면 $U$가 두 배면 된다.
+$$U_{new} \approx 2U = 2(1.5\ \text{m/s}) = 3.0\ \text{m/s}$$</li>
+<li><b>$C_D$가 정말 그대로인지 확인한다.</b> 속도가 두 배면 레이놀즈 수도 두 배다.
+$$Re_{d,new} = 2(2.47\times10^4) = 4.9\times10^4$$
+선도에서 이 $Re_d$의 $C_D \approx 0.43$으로, 0.42와 거의 같다. 이 값으로 다시 구하면
+$$F_{new} = (0.43)\cdot\frac12(789)(3.0)^2(4.909\times10^{-4})\ \text{N} = 0.75\ \text{N}$$
+이고 처음 항력의 4배($4 \times 0.183 = 0.73$ N)와 3% 안에서 맞는다. $C_D$가 조금 커진 만큼 속도는 3.0 m/s보다 아주 조금 작아도 되지만($\sqrt{0.42/0.43} \times 3.0 = 2.97$ m/s), 선도 읽기의 정확도를 생각하면 3.0 m/s로 답한다.</li>
+</ol>
+<p class="ans"><b>답</b> $Re_d = 2.47\times10^4$, $C_D \approx 0.42$, 항력 $F \approx 0.18$ N. 흐름 속도를 약 두 배인 $U \approx 3.0$ m/s로 하면 항력이 네 배가 된다($C_D$가 그 구간에서 거의 일정하기 때문).</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>교재 해답과 대조.</b> 교재(White) 권말 해답은 “$F \approx 0.17$ N; (doubling $U$ quadruples $F$)”이다. 둘째 답은 같다. 첫째 답의 차이(0.18 대 0.17)는 선도에서 $C_D$를 0.42로 읽었는지 0.39–0.40으로 읽었는지의 차이다. $F = 0.17$ N이 되려면 $C_D = 0.17/0.4357 = 0.39$여야 한다. 우리 PDF의 그림을 눈금으로 재면 이 $Re$에서 0.42 근처가 나오므로 값을 해답에 맞추지 않았다. 시험에서는 “선도에서 $C_D \approx 0.4$를 읽었다”고 적고 그 값으로 계산하면 된다.</p>
+<p><b>크기.</b> 2.5 cm 구슬에 0.18 N(약 18 gf)의 항력은, 같은 구슬의 무게 $7860 \times 9.81 \times \frac{\pi}{6}(0.025)^3 = 0.63$ N보다 작다. 손으로 잡고 있으면 느낄 만한 정도다. [보충]</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>넓이로 겉넓이 $\pi D^2$을 쓴다.</b> 구의 $C_D$는 투영 넓이 $\frac{\pi}{4}D^2$으로 정의되어 있다(§61). 겉넓이를 쓰면 항력이 4배로 나온다.</p>
+<p><b>원기둥 곡선을 읽는다.</b> 같은 그림에 원기둥(위쪽, 약 1.2)과 구(아래쪽, 약 0.4) 두 곡선이 있다. 구 곡선을 읽는다.</p>
+<p><b>SG로 에탄올 밀도를 잡는다.</b> SG = 7.86은 강철 구의 비중이다. 항력은 흐르는 유체(에탄올)의 $\rho$, $\mu$로 계산한다.</p>
+<p><b>“네 배”를 $U$의 네 배로 답한다.</b> 항력은 $U^2$에 비례하므로 $U$는 두 배면 된다. 다만 $C_D$가 일정하다는 것은 선도로 확인한 뒤에 쓴다.</p></div>
+</div>

@@ -1,0 +1,84 @@
+<!-- P5.49 · White P5.49 (숙제4) · 항력계수 선도 — 가솔린 속 강구의 종단 속도 — 번역과 풀이 -->
+<div class="kr"><span class="bl">번역</span>
+<p>문제 P5.48의 구(매끈한 강철, SG = 7.86, $D = 2.5$ cm)를 20 °C 가솔린(gasoline) 속에 떨어뜨린다. 가속 구간을 무시할 때, 그림 5.3a로 구한 종단(일정) 낙하 속도(terminal fall velocity)는 얼마인가?</p>
+<p>그림 번호는 교수가 올린 문제지(스캔본)를 따랐다. 스캔본의 그림 5.3a는 우리 교재 PDF의 그림 5.2(a)와 같은 선도다.</p></div>
+<div class="q-extra"><span class="bl">추가로 주어지는 값</span><p>P5.48의 구는 매끈한 강철 구, SG = 7.86, $D = 2.5$ cm이다. 20 °C, 1 atm 가솔린(교재 Table A.3): $\rho = 680$ kg/m³, $\mu = 2.92\times10^{-4}$ kg/(m·s). 비중의 기준인 물의 밀도 998 kg/m³. $g = 9.81$ m/s².</p></div>
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>매끈한 강철 구, SG = 7.86, $D = 0.025$ m. 20 °C 가솔린 속을 일정한 속도로 떨어진다(가속 구간 무시).</td></tr>
+<tr><td>구할 것</td><td>종단 낙하 속도 $V$ [m/s]</td></tr>
+<tr><td>쓰는 식</td><td>$F = C_D\cdot\frac12\rho U^2A$(§61 식 61.3), 구의 투영 넓이 $\frac{\pi}{4}d^2$과 $Re_d = \rho Ud/\mu$(§61 식 61.2), 등속이므로 힘의 평형 무게 − 부력 = 항력 [보충: 부력은 이 강의의 절에 없고 교재(White) 2장의 정수압 내용이다]</td></tr>
+<tr><td>그림에서 읽는 값</td><td>그림 5.3a(= 우리 PDF 그림 5.2a)의 구 곡선. 반복 1회째 $Re_d = 1.67\times10^5$에서 $C_D \approx 0.46$, 2회째 $Re_d = 1.59\times10^5$에서 $C_D \approx 0.46$. 읽는 범위 0.44–0.48이면 $V$는 2.68–2.80 m/s로 바뀐다($V \propto 1/\sqrt{C_D}$라 $C_D$의 오차가 반으로 줄어 들어간다).</td></tr>
+<tr><td>찾아야 하는 값</td><td>20 °C 가솔린: $\rho = 680$ kg/m³, $\mu = 2.92\times10^{-4}$ kg/(m·s) (교재 Table A.3, 1 atm·20 °C). 강철: $\rho_s = 7.86 \times 998 = 7844$ kg/m³ (기준 물 998 kg/m³은 Table A.3의 20 °C 물. 1000 kg/m³로 잡아도 답은 0.1%도 바뀌지 않는다). $g = 9.81$ m/s².</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<rect x="60" y="20" width="260" height="240" fill="#2563a8" fill-opacity="0.08" stroke="#5b6472"/>
+<text x="70" y="40" fill="#5b6472" font-size="12">20 °C 가솔린</text>
+<circle cx="190" cy="140" r="34" fill="#8a93a3" stroke="#1f2430"/>
+<line x1="190" y1="174" x2="190" y2="244" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="198" y="236" fill="#c0392b">무게 W</text>
+<line x1="150" y1="106" x2="150" y2="50" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="96" y="64" fill="#c0392b">부력 B</text>
+<line x1="230" y1="106" x2="230" y2="50" stroke="#c0392b" stroke-width="3" marker-end="url(#mk-r)"/>
+<text x="238" y="64" fill="#c0392b">항력 D</text>
+<line x1="290" y1="110" x2="290" y2="180" stroke="#2563a8" stroke-width="3" marker-end="url(#mk-b)"/>
+<text x="268" y="200" fill="#2563a8">V</text>
+<text x="380" y="60" fill="#1f2430">등속 낙하: 힘의 합 = 0</text>
+<text x="380" y="90" fill="#1f2430">W − B = D</text>
+<text x="380" y="130" fill="#5b6472" font-size="12">D는 C</text>
+<text x="436" y="134" fill="#5b6472" font-size="9">D</text>
+<text x="444" y="130" fill="#5b6472" font-size="12">에 달려 있고,</text>
+<text x="380" y="152" fill="#5b6472" font-size="12">C</text>
+<text x="389" y="156" fill="#5b6472" font-size="9">D</text>
+<text x="397" y="152" fill="#5b6472" font-size="12">는 Re에, Re는 V에 달려 있다</text>
+<text x="380" y="186" fill="#2563a8" font-size="12">그래서 C</text>
+<text x="428" y="190" fill="#2563a8" font-size="9">D</text>
+<text x="436" y="186" fill="#2563a8" font-size="12">를 가정하고 V, Re를 구해</text>
+<text x="380" y="208" fill="#2563a8" font-size="12">   선도에서 C</text>
+<text x="456" y="212" fill="#2563a8" font-size="9">D</text>
+<text x="464" y="208" fill="#2563a8" font-size="12">를 다시 읽는다(반복)</text>
+</svg>
+<figcaption>등속으로 떨어지는 구에 아래로 무게 $W$, 위로 부력 $B$와 항력이 걸린다. 항력은 $C_D$에, $C_D$는 $Re_d$에, $Re_d$는 구하려는 $V$에 달려 있어 한 번에 풀리지 않으므로 반복한다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>힘의 평형을 쓴다.</b> 가속 구간을 무시하면 구는 등속이라 힘의 합이 0이다. 아래쪽 힘은 무게, 위쪽 힘은 부력과 항력이다.
+$$W - B = F$$
+구의 부피는 $\frac{\pi}{6}D^3$이므로 무게와 부력은 [보충]
+$$W - B = \left(\rho_s - \rho\right)g\,\frac{\pi}{6}D^3$$
+항력은 §61 식 (61.3)이다.
+$$F = C_D\cdot\frac12\rho V^2\cdot\frac{\pi}{4}D^2$$</li>
+<li><b>$V$에 대해 정리한다.</b> 두 식을 같게 놓고 $\pi D^2$을 지운다.
+$$\left(\rho_s - \rho\right)g\,\frac{D}{6} = C_D\cdot\frac{\rho V^2}{8} \quad\Rightarrow\quad V^2 = \frac{4\left(\rho_s - \rho\right)gD}{3\,C_D\,\rho}$$
+숫자를 넣는다.
+$$V^2 = \frac{4(7844 - 680\ \text{kg/m}^3)(9.81\ \text{m/s}^2)(0.025\ \text{m})}{3\,C_D\,(680\ \text{kg/m}^3)} = \frac{3.445\ \text{m}^2/\text{s}^2}{C_D}$$
+단위는 $\dfrac{(\text{kg/m}^3)(\text{m/s}^2)(\text{m})}{\text{kg/m}^3} = \text{m}^2/\text{s}^2$이다.</li>
+<li><b>레이놀즈 수의 식을 준비한다.</b>
+$$Re_d = \frac{\rho VD}{\mu} = \frac{(680\ \text{kg/m}^3)(0.025\ \text{m})}{2.92\times10^{-4}\ \text{kg/(m}\cdot\text{s)}}\,V = \left(5.82\times10^{4}\ \text{s/m}\right)V$$</li>
+<li><b>반복 1회째.</b> $C_D$를 모르므로 구 곡선의 평평한 구간 값 $C_D = 0.42$로 시작한다(P5.48과 같은 값).
+$$V = \sqrt{\frac{3.445}{0.42}}\ \text{m/s} = 2.864\ \text{m/s}$$
+$$Re_d = (5.82\times10^{4})(2.864) = 1.67\times10^{5}$$
+선도에서 $Re_d = 1.67\times10^5$의 구 $C_D$를 읽으면 $C_D \approx 0.46$이다. 가정한 0.42와 다르므로 다시 한다.</li>
+<li><b>반복 2회째.</b> $C_D = 0.46$을 넣는다.
+$$V = \sqrt{\frac{3.445}{0.46}}\ \text{m/s} = 2.737\ \text{m/s}$$
+$$Re_d = (5.82\times10^{4})(2.737) = 1.59\times10^{5}$$
+선도에서 $Re_d = 1.59\times10^5$의 $C_D \approx 0.46$으로, 넣은 값과 같다. 수렴했다.
+<div class="tbl-wrap"><table>
+<thead><tr><th>회</th><th>넣은 $C_D$</th><th>$V$ [m/s]</th><th>$Re_d$</th><th>선도에서 읽은 $C_D$</th></tr></thead>
+<tbody><tr><td>1</td><td>0.42 (가정)</td><td>2.864</td><td>$1.67\times10^5$</td><td>0.46</td></tr>
+<tr><td>2</td><td>0.46</td><td>2.737</td><td>$1.59\times10^5$</td><td>0.46 (같음, 끝)</td></tr></tbody></table></div></li>
+</ol>
+<p class="ans"><b>답</b> 반복 두 번으로 $C_D \approx 0.46$, $Re_d \approx 1.6\times10^5$에서 수렴하고, 종단 낙하 속도는 $V \approx 2.7$ m/s이다(선도 읽기에 따라 2.7–2.8 m/s).</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p><b>평형 확인.</b> $V = 2.737$ m/s, $C_D = 0.46$이면 항력은 $0.46 \times \frac12(680)(2.737)^2 \times 4.909\times10^{-4} = 0.575$ N이다. 무게 − 부력은 $(7164)(9.81)(8.181\times10^{-6}) = 0.575$ N으로 같다.</p>
+<p><b>항력 위기 근처.</b> $Re_d \approx 1.6\times10^5$은 매끈한 구의 $C_D$가 갑자기 0.1 근처로 떨어지는 $Re \approx 2.5\times10^5$–$3\times10^5$의 바로 앞이다. 선도를 이 구간에서 정밀하게 읽기 어렵고, 표면이 조금 거칠거나 흐름이 흔들리면 실제 $C_D$가 달라질 수 있다. 이 답은 선도 그대로 매끈한 구라고 보고 얻은 값이다. [보충]</p>
+<p><b>교재 해답.</b> 이 문항은 권말 해답과 대조하지 않았다.</p></div>
+<div class="box note"><span class="bl">막히기 쉬운 곳</span>
+<p><b>부력을 빠뜨린다.</b> 무게만 쓰면 $\rho_s - \rho$ 대신 $\rho_s$가 들어가 속도가 $\sqrt{7844/7164} = 1.046$배, 약 5% 크게 나온다. 가솔린 밀도가 강철의 1/10 가까이 되므로 무시할 만한 크기가 아니다.</p>
+<p><b>$C_D$를 한 번 가정하고 끝낸다.</b> 가정한 $C_D$로 구한 $Re_d$에서 선도를 다시 읽어 값이 같은지 확인해야 끝난다. 이 문제는 0.42에서 0.46으로 바뀌었다.</p>
+<p><b>P5.48의 에탄올 물성을 쓴다.</b> 이번 유체는 가솔린이다. 밀도와 점성계수를 새로 찾는다.</p>
+<p><b>$V^2$ 식의 분수를 틀린다.</b> 부피 $\frac{\pi}{6}D^3$와 투영 넓이 $\frac{\pi}{4}D^2$의 비가 $\frac{2}{3}D$이고, 여기에 $\frac12$의 역수 2가 곱해져 $\frac{4}{3}D$가 된다.</p></div>
+</div>
