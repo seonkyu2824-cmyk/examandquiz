@@ -1,0 +1,33 @@
+<!-- N01 · 3장 제2법칙 · Carnot engine — 작동 물질을 바꾸면 efficiency가 오를까 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>고온 reservoir 500 K, 저온 reservoir 300 K(아주 커서 온도 불변). 발명가: 물–수증기를 채운 reversible engine, $\eta$ = 0.50, 한 cycle에 고온에서 100 J을 받음. 비교: perfect gas Carnot engine. 다른 사람: $\eta$ = 0.35인 실제 engine</td></tr>
+<tr><td>구할 것</td><td>(a) perfect gas Carnot engine의 $\eta$ (b) 두 장치를 묶은 한 cycle의 (i) 받은 일 (ii) 고온 reservoir가 받은 열 (iii) 저온 reservoir가 잃은 열, 모순되는 서술 (c) 두 reservoir의 $\Delta S$ 합, engine의 $\Delta S$를 계산하지 않는 이유, (b)와 같은 말인 이유 (d) $\eta$ = 0.35의 판단, 0.40보다 높이려면 무엇을 바꾸나</td></tr>
+<tr><td>쓰는 식</td><td>$\eta = w/q_h = 1 - T_c/T_h$(perfect gas Carnot). 한 cycle: $\Delta U = 0$이므로 $|q_h| = w + |q_c|$. reservoir: $\Delta S = q/T$. Clausius 서술: 다른 효과 없이 열이 저온에서 고온으로 갈 수 없다. 고립계 $\Delta S \ge 0$</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) perfect gas Carnot engine.</b> 강의에서 perfect gas의 Carnot cycle로 유도한 식을 쓴다.
+$$\eta = 1 - \frac{T_c}{T_h} = 1 - \frac{300}{500} = 1 - 0.60 = 0.40$$</li>
+<li><b>(b) 발명가의 engine 한 cycle.</b> 고온에서 100 J을 받고 $\eta$ = 0.50이므로 일 $w$ = 0.50 × 100 = 50 J을 낸다. 한 cycle 뒤 engine은 처음 상태로 돌아오므로 $\Delta U$ = 0이고, 나머지 100 − 50 = 50 J을 저온 reservoir에 버린다.</li>
+<li><b>(b) perfect gas Carnot engine을 거꾸로(refrigerator).</b> 가역 기관은 거꾸로 돌리면 열과 일의 방향만 바뀌고 크기 관계는 그대로다. 정방향이라면 고온에서 $q_h$를 받아 0.40 $q_h$의 일을 내므로, 거꾸로 50 J의 일을 받으면 고온에 내주는 열은
+$$q_h' = \frac{w}{\eta} = \frac{50\ \text{J}}{0.40} = 125\ \text{J}$$
+이고, 저온에서 빼 오는 열은 125 − 50 = 75 J이다.</li>
+<li><b>(b) 묶음의 장부.</b>
+<ul><li>(i) 바깥에서 받은 일: 발명가 engine이 낸 50 J을 refrigerator가 모두 썼으므로 <b>0 J</b>.</li>
+<li>(ii) 고온 reservoir가 받은 열: −100 + 125 = <b>+25 J</b>.</li>
+<li>(iii) 저온 reservoir가 잃은 열: 받은 것 50, 빼앗긴 것 75 → 순 <b>25 J</b>을 잃었다.</li></ul>
+결국 바깥에서 아무 일도 하지 않았는데 열 25 J이 저온(300 K)에서 고온(500 K)으로 옮겨 갔다. 이것은 <b>Clausius 서술</b>("다른 효과 없이 열이 차가운 물체에서 뜨거운 물체로 옮겨 갈 수 없다")과 모순된다. 그러므로 발명가의 주장($\eta$ = 0.50인 가역 기관)은 틀렸다.</li>
+<li><b>(c) 두 reservoir의 $\Delta S$.</b> reservoir는 아주 커서 온도가 일정하므로 받은 열을 그 온도에서 가역적으로 받는 것으로 볼 수 있다: $\Delta S = q/T$.
+$$\Delta S_{\text{고온}} = \frac{+25\ \text{J}}{500\ \text{K}} = +0.050\ \text{J K}^{-1}, \qquad \Delta S_{\text{저온}} = \frac{-25\ \text{J}}{300\ \text{K}} = -0.083\ \text{J K}^{-1}$$
+$$\Delta S_{\text{합}} = 0.050 - 0.083 = -0.033\ \text{J K}^{-1}\ \left(= \tfrac{1}{20} - \tfrac{1}{12} = -\tfrac{1}{30}\right)$$</li>
+<li><b>(c) engine의 $\Delta S$를 계산하지 않는 이유.</b> 두 engine은 한 cycle을 돌아 작동 물질이 처음 상태로 돌아온다. $S$는 상태함수이므로 처음과 끝이 같으면 $\Delta S$ = 0이다.</li>
+<li><b>(c) (b)와 같은 말인 이유.</b> 두 장치 + 두 reservoir를 모두 묶으면 바깥과 열도 일도 주고받지 않는 <b>고립계</b>다. 이 고립계의 엔트로피가 한 cycle마다 −0.033 J K⁻¹ 줄어든다는 결과는 "고립계에서 $\Delta S \ge 0$"에 어긋난다. 열이 저절로 저온에서 고온으로 가는 것(Clausius 서술 위반)이 바로 고립계의 엔트로피가 줄어드는 것이므로, 두 판단은 같은 내용을 다른 말로 한 것이다.</li>
+<li><b>(d) $\eta$ = 0.35.</b> 모순이 아니다. 같은 두 reservoir 사이에서 가역 기관의 0.40이 <b>최대</b>이고, 실제(비가역) 기관은 그보다 낮다. 0.35 &lt; 0.40이므로 제2법칙과 맞는다.</li>
+<li><b>(d) 0.40보다 높이려면.</b> (b)(c)가 보인 것은 같은 두 reservoir 사이의 가역 기관은 작동 물질이 perfect gas든 물–수증기든 효율이 모두 같아야 한다는 것이다(다르면 위와 같은 모순이 생긴다). 그러므로 효율의 상한 $1 - T_c/T_h$는 <b>두 reservoir의 온도로만</b> 정해진다. 작동 물질을 바꿔도 소용없고, $T_h$를 높이거나 $T_c$를 낮춰야 한다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $\eta$ = 1 − 300/500 = <b>0.40</b>. (b) 발명가 engine: 100 J 받아 50 J 일, 50 J 버림. refrigerator: 50 J 받아 저온에서 75 J 빼고 고온에 125 J. (i) <b>0 J</b> (ii) <b>+25 J</b> (iii) <b>25 J</b>. 일 없이 열 25 J이 저온 → 고온으로 가므로 <b>Clausius 서술</b>과 모순. (c) +25/500 − 25/300 = 0.050 − 0.083 = <b>−0.033 J K⁻¹</b>. engine은 한 cycle 뒤 처음 상태라 상태함수 $S$의 변화가 0. 전체가 고립계인데 $\Delta S &lt; 0$이므로 제2법칙 위반, (b)와 같은 결론. (d) 모순 아님(0.35 &lt; 최대 0.40). 상한은 두 온도로만 정해지므로 <b>$T_h$를 올리거나 $T_c$를 낮춰야</b> 한다(작동 물질을 바꾸는 것은 소용없다).</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p>(d)에서 "작동 물질을 바꾼다"고 쓰면 0점이다 — 이 문항 전체가 그것이 소용없음을 보인 것이다. (b) refrigerator의 열은 $w/\eta$로 구한다($w\times\eta$로 쓰는 실수가 흔하다: 50 × 0.40 = 20 J은 틀림). 부호: reservoir 입장에서 받은 열이 +, 잃은 열이 −. 단위: 한 cycle 전체의 값이므로 J, J K⁻¹(mol⁻¹ 없음). 계산 확인: 고온이 받은 25 J = 저온이 잃은 25 J(바깥 일이 0이므로 에너지 보존).</p></div>
+<p class="lect-note">관련 강의: 1102 — 효율이 다른 두 가역 기관을 붙여 하나를 냉장고로 돌리면 열이 저온 → 고온으로 저절로 가는 모순 → 효율은 작동 물질과 무관("기말고사 내기 좋겠죠?"), 고립계 $\Delta S \ge 0$. 1028 — Kelvin·Clausius 서술.</p>
+</div>

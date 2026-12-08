@@ -1,10 +1,10 @@
 // 과목 목록. 세트가 접수되면 sets에 더한다.
 // examDate는 확인된 것만 "YYYY-MM-DD"로 적는다. 확인 전이면 null.
 window.EXAM_SUBJECTS = [
-  { id: "physchem", name: "공업물리화학입문", examDate: null, sets: [
-    { id: "final22", title: "기말 대비 예상 문제 22문항 (3장 12 · 4장 7 · 5장 3, 11/30 강의까지)", group: "기말 대비",
-      count: 22, verified: true,
-      note: "물리화학팀이 출제한 예상 문제입니다. 스스로 푼 뒤 풀이를 펼쳐 봅니다." }
+  { id: "physchem", name: "공업물리화학입문", examDate: "2026-12-14", sets: [
+    { id: "final-v2", title: "기말 대비 예상 문제 v2 — 17문항 (열화학 1 · 3장 6 · 3·4장 연결 3 · 4장 3 · 5장 4)", group: "기말 대비",
+      count: 17, verified: true,
+      note: "물리화학팀이 출제한 예상 문제입니다. 각 20점, 범위 10/26~12/2 강의(12/7 강의분 없음). 70분 모의용 10문항: N16 · N04 · N02 · N01 · N17 · N09 · N10 · N12 · N13 · N14. 스스로 푼 뒤 풀이를 펼쳐 봅니다." }
   ] },
   { id: "thermofluid", name: "열유체역학개론", examDate: null, sets: [
     { id: "fluid31", title: "유체 31문항 (기출 11 + 교재 지정 20)", group: "기말 대비",

@@ -1,0 +1,61 @@
+<!-- N07 · 3·4장 · 주석 병(tin pest) — 두 고체 상의 안정성과 압력 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>1 bar에서 α-tin(회색)과 β-tin(흰색)이 286 K에서 평형. α → β: $\Delta_{trs}H$ = +2.0 kJ mol⁻¹. $V_m$(α) = 20.5, $V_m$(β) = 16.5 cm³ mol⁻¹. 2000/286 ≈ 7.0, 1 bar = 10⁵ Pa, 1 cm³ = 10⁻⁶ m³</td></tr>
+<tr><td>구할 것</td><td>(a) $G_m$–$T$ 그림, 더 가파른 선과 이유, 안정한 상 (b) 263 K에서 β → α의 자발성과 $\Delta G_m$ (c) 압력을 올리면 전이 온도는? (i) Clapeyron (ii) $(\partial G_m/\partial p)_T = V_m$ (d) 전이 온도를 1 K 낮추는 데 필요한 압력, tin pest를 압력으로 막을 수 있나</td></tr>
+<tr><td>쓰는 식</td><td>$(\partial G_m/\partial T)_p = -S_m$, $(\partial G_m/\partial p)_T = V_m$. 전이 온도에서 $\Delta_{trs}S = \Delta_{trs}H/T_{trs}$. 안정한 상 = $G_m$(= $\mu$)가 낮은 상. Clapeyron $dp/dT = \Delta_{trs}S/\Delta_{trs}V$</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<defs><marker id="n07m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2430"/></marker></defs>
+<line x1="70.0" y1="290.0" x2="505.0" y2="290.0" stroke="#1f2430" stroke-width="1.5" marker-end="url(#n07m0)"/>
+<line x1="70.0" y1="290.0" x2="70.0" y2="18.0" stroke="#1f2430" stroke-width="1.5" marker-end="url(#n07m0)"/>
+<text x="501.0" y="310.0" fill="#1f2430" text-anchor="end">T / K</text>
+<text x="78.0" y="24.0" fill="#1f2430">G<tspan dy="4" font-size="9">m</tspan></text>
+<path d="M83.7,130.2 L179.3,161.1 L275.0,192.0 L370.7,222.8 L466.3,253.7" fill="none" stroke="#7c3aed" stroke-width="1.4"/>
+<path d="M83.7,82.2 L179.3,137.1 L275.0,192.0 L370.7,246.9" fill="none" stroke="#16a34a" stroke-width="1.4"/>
+<path d="M83.7,130.2 L131.5,145.6 L179.3,161.1 L227.2,176.5 L275.0,192.0" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<path d="M275.0,192.0 L322.8,219.4 L370.7,246.9 L418.5,274.3" fill="none" stroke="#16a34a" stroke-width="4"/>
+<circle cx="275.0" cy="192.0" r="4" fill="#1f2430" stroke="#1f2430" stroke-width="1.5"/>
+<line x1="275.0" y1="192.0" x2="275.0" y2="290.0" stroke="#888" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="117.8" y1="290.0" x2="117.8" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="117.8" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">263</text>
+<line x1="275.0" y1="290.0" x2="275.0" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="275.0" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">286</text>
+<line x1="117.8" y1="141.2" x2="117.8" y2="290.0" stroke="#888" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="125.8" y1="103.8" x2="125.8" y2="139.2" stroke="#1f2430" stroke-width="1.2" marker-end="url(#n07m0)"/>
+<text x="113.8" y="62.0" fill="#1f2430" font-size="11">263 K에서 β → α: ΔG<tspan dy="4" font-size="8">m</tspan><tspan dy="-4"> ≈ −0.16 kJ mol⁻¹ (자발)</tspan></text>
+<text x="334.2" y="279.1" fill="#16a34a" font-size="12" text-anchor="end">β (S 큼, 가파름)</text>
+<text x="370.7" y="212.8" fill="#7c3aed" font-size="12">α (S 작음, 완만)</text>
+<text x="165.7" y="318.0" fill="#7c3aed" font-size="12" text-anchor="middle">α 안정</text>
+<text x="384.3" y="318.0" fill="#16a34a" font-size="12" text-anchor="middle">β 안정</text>
+</svg>
+<figcaption>(a)의 답 그림(모식도). 가로축 $T$/K, 세로축 $G_m$(1 bar). 두 선은 286 K에서 만난다. β(초록)가 α(보라)보다 가파르다(기울기 $-S_m$, $S_m$(β) &gt; $S_m$(α)). 굵은 선이 각 온도에서 $G_m$이 낮은 안정한 상: 286 K 아래는 α, 위는 β. 263 K의 화살표는 β → α로 $G_m$이 약 0.16 kJ mol⁻¹ 내려간다는 뜻.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 기울기를 정하는 물성.</b> 고정된 변수는 압력(1 bar), 바뀌는 변수는 온도이므로 쓰는 식은 $(\partial G_m/\partial T)_p = -S_m$이다. 두 선 모두 기울기가 음(내려감)이고, <b>$S_m$이 큰 상의 선이 더 가파르다</b>.</li>
+<li><b>(a) 어느 상의 $S_m$이 큰가.</b> 286 K에서 두 상은 평형이므로 α → β는 가역 전이이고
+$$\Delta_{trs}S = \frac{\Delta_{trs}H}{T_{trs}} = \frac{2000\ \text{J mol}^{-1}}{286\ \text{K}} \approx 7.0\ \text{J K}^{-1}\text{mol}^{-1} &gt; 0$$
+$\Delta_{trs}H &gt; 0$이므로 $\Delta_{trs}S = S_m(\beta) - S_m(\alpha) &gt; 0$. 따라서 <b>β의 선이 더 가파르다</b>.</li>
+<li><b>(a) 안정한 상.</b> 두 선은 286 K에서 만나고(그 온도에서 $G_m$ 같음 = 평형), β가 더 가파르게 내려가므로 286 K보다 높은 온도에서는 β가 아래(β 안정), 낮은 온도에서는 α가 아래(α 안정)에 있다. 그림에서 각 온도의 아래쪽 선을 굵게 그렸다.</li>
+<li><b>(b) 263 K.</b> 263 K &lt; 286 K이므로 그림에서 α의 선이 아래, 곧 $\mu(\alpha) &lt; \mu(\beta)$이다. 물질은 chemical potential이 높은 상에서 낮은 상으로 저절로 옮겨 가므로 β → α는 <b>자발적</b>이다(그래서 추운 창고에서 tin pest가 생긴다). 크기: β → α는 α → β의 반대이므로 $\Delta H$ = −2000 J mol⁻¹, $\Delta S$ = −7.0 J K⁻¹ mol⁻¹.
+$$\Delta G_m(\beta\to\alpha) = \Delta H - T\Delta S = -2000 - 263\times(-7.0) = -2000 + 1841 = -159 \approx -0.16\ \text{kJ mol}^{-1}$$
+(263 × 7 = 1841) 같은 값을 $\Delta S\times(T_{trs} - T) = 7.0 \times 23 = 161$ J mol⁻¹로도 어림할 수 있다(어림의 차이 2 J mol⁻¹는 7.0의 반올림 때문이다).</li>
+<li><b>(c)(i) Clapeyron.</b> α → β에서
+$$\Delta_{trs}V = V_m(\beta) - V_m(\alpha) = 16.5 - 20.5 = -4.0\ \text{cm}^3\text{mol}^{-1}$$
+$$\frac{dp}{dT} = \frac{\Delta_{trs}S}{\Delta_{trs}V} = \frac{(+)}{(-)} &lt; 0$$
+경계선의 기울기가 음이므로 압력을 높이면 전이 온도는 <b>내려간다</b>.</li>
+<li><b>(c)(ii) $G_m$–$p$.</b> $(\partial G_m/\partial p)_T = V_m$이므로 압력을 올리면 두 상의 $G_m$이 모두 오르지만, $V_m$이 큰 <b>α가 더 많이 오른다</b>(20.5 &gt; 16.5). 그러면 α가 상대적으로 불리해지고 β가 더 넓은 온도에서 안정해져, (a) 그림에서 두 선의 교점이 <b>낮은 온도 쪽</b>으로 옮겨 간다. 곧 전이 온도가 내려간다. (i)과 (ii)의 답이 같다.</li>
+<li><b>(d) 1 K에 필요한 압력.</b> 단위를 SI로: $\Delta_{trs}V$ = −4.0 × 10⁻⁶ m³ mol⁻¹.
+$$\left|\frac{dp}{dT}\right| = \frac{7.0\ \text{J K}^{-1}\text{mol}^{-1}}{4.0\times10^{-6}\ \text{m}^3\text{mol}^{-1}} = 1.75\times10^{6}\ \text{Pa K}^{-1} = 17.5\ \text{bar K}^{-1}$$
+(7.0/4.0 = 1.75, J m⁻³ = Pa, 10⁵ Pa = 1 bar) 전이 온도를 1 K 낮추려면 약 <b>17.5 bar(약 18 bar)</b>를 더 걸어야 한다.</li>
+<li><b>(d) 현실성.</b> −10 °C(263 K)에서도 β가 안정하려면 전이 온도를 286 → 263 K, 곧 23 K 낮춰야 한다. 기울기가 일정하다고 보면 17.5 × 23 ≈ 400 bar(17.5 × 20 = 350, 17.5 × 3 = 52.5, 합 약 403 bar)가 필요하다. 주석 물건에 수백 bar를 늘 걸어 두는 것은 <b>현실적이지 않다</b>. 고체–고체 전이는 $\Delta V$가 작아 경계가 가팔라서, 압력으로 전이 온도를 옮기기가 어렵다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) 그림. $(\partial G_m/\partial T)_p = -S_m$. $\Delta_{trs}S$ = 2000/286 ≈ 7.0 J K⁻¹ mol⁻¹ &gt; 0이므로 $S_m(\beta) &gt; S_m(\alpha)$, <b>β의 선이 더 가파르다</b>. 286 K 아래는 α, 위는 β가 안정(굵은 선). (b) 263 K에서 $\mu(\alpha) &lt; \mu(\beta)$이므로 β → α는 <b>자발적</b>. $\Delta G_m$ = −2000 + 263 × 7.0 = <b>약 −0.16 kJ mol⁻¹</b>. (c) <b>내려간다</b>. (i) $dp/dT = \Delta S/\Delta V$, $\Delta S &gt; 0$, $\Delta V$ = −4.0 cm³ mol⁻¹ &lt; 0이라 기울기 음. (ii) $V_m$이 큰 α의 $G_m$이 더 많이 올라 교점이 낮은 온도로 이동. 두 답이 같다. (d) $|dp/dT|$ = 7.0/(4.0 × 10⁻⁶) = 1.75 × 10⁶ Pa K⁻¹, 곧 <b>1 K당 약 17.5 bar</b>. 263 K까지 23 K 낮추려면 약 400 bar가 필요해 현실적이지 않다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p>(a)에서 "β가 가파르다"만 쓰면 반쪽이다 — 고정된 변수(p) → 쓰는 기울기($-S_m$) → 어느 물성이 큰가($\Delta_{trs}H &gt; 0$ → $\Delta_{trs}S &gt; 0$)의 순서를 밟아야 한다. 그림에는 축 이름, 286 K 교점, 두 선의 이름, 굵은 선이 있어야 한다. (c)의 $\Delta V$ 부호는 "α → β" 방향으로 일관되게 잡는다(β → α로 잡으면 분자·분모가 함께 바뀌어 결과는 같다). 단위: cm³ → m³(10⁻⁶)을 빠뜨리면 10⁶배 틀린다.</p></div>
+<p class="lect-note">관련 강의: 1116 — N₂의 G–T를 그리게 하고 "왜 β가 α보다 기울기가 더 급합니까 → 엔트로피가 더 크니까". 1111 — 어느 변수가 고정됐나 → 어느 기울기 → 어느 물성. 1123 — 경계 기울기의 부호를 $\Delta S$, $\Delta V$로 판단. 1125 — 분모의 작은 $\Delta V$는 0으로 못 만든다.</p>
+</div>

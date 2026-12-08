@@ -1,0 +1,73 @@
+<!-- N12 · 5장 단순 혼합물 · ideal solution은 '힘이 없는 용액'인가 — Raoult 직선과 벗어남의 방향 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>같은 온도, $x_A$ = 0.50. $p_A^*$ = 40 kPa. A + B₁: $p_A$ = 20 kPa, A + B₂: 28 kPa, A + B₃: 12 kPa. 기체 A: $\mu_A(\text{g}) = \mu_A^\circ + RT\ln(p_A/p^\circ)$</td></tr>
+<tr><td>구할 것</td><td>(a) 갑의 답안에서 틀린 곳, ideal solution과 perfect gas의 가정 (b) Raoult's law를 따르는 용액, 나머지 두 용액의 interaction 비교 (c) $p_A$–$x_A$ 그림, 양 끝점이 같은가 (d) A + B₂에서 액체 속 $\mu_A$가 ideal보다 높은가 낮은가, "편한가/불편한가"</td></tr>
+<tr><td>쓰는 식</td><td>Raoult's law $p_A = x_A p_A^*$. 평형: $\mu_A(\text{l}) = \mu_A(\text{g})$</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<defs><marker id="n12m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2430"/></marker></defs>
+<line x1="70.0" y1="290.0" x2="505.0" y2="290.0" stroke="#1f2430" stroke-width="1.5" marker-end="url(#n12m0)"/>
+<line x1="70.0" y1="290.0" x2="70.0" y2="18.0" stroke="#1f2430" stroke-width="1.5" marker-end="url(#n12m0)"/>
+<text x="501.0" y="310.0" fill="#1f2430" text-anchor="end">x<tspan dy="4" font-size="9">A</tspan></text>
+<text x="78.0" y="24.0" fill="#1f2430">p<tspan dy="4" font-size="9">A</tspan><tspan dy="-4"> / kPa</tspan></text>
+<line x1="66.0" y1="290.0" x2="70.0" y2="290.0" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="294.0" fill="#1f2430" font-size="11" text-anchor="end">0</text>
+<line x1="66.0" y1="231.8" x2="70.0" y2="231.8" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="235.8" fill="#1f2430" font-size="11" text-anchor="end">10</text>
+<line x1="66.0" y1="173.6" x2="70.0" y2="173.6" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="177.6" fill="#1f2430" font-size="11" text-anchor="end">20</text>
+<line x1="66.0" y1="115.5" x2="70.0" y2="115.5" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="119.5" fill="#1f2430" font-size="11" text-anchor="end">30</text>
+<line x1="66.0" y1="57.3" x2="70.0" y2="57.3" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="61.3" fill="#1f2430" font-size="11" text-anchor="end">40</text>
+<line x1="70.0" y1="290.0" x2="70.0" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="70.0" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">0</text>
+<line x1="270.0" y1="290.0" x2="270.0" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="270.0" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">0.5</text>
+<line x1="470.0" y1="290.0" x2="470.0" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="470.0" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">1</text>
+<path d="M70.0,290.0 L74.0,281.3 L78.0,273.0 L82.0,265.2 L86.0,257.8 L90.0,250.8 L94.0,244.1 L98.0,237.8 L102.0,231.8 L106.0,226.2 L110.0,220.8 L114.0,215.7 L118.0,210.8 L122.0,206.2 L126.0,201.8 L130.0,197.7 L134.0,193.8 L138.0,190.0 L142.0,186.5 L146.0,183.1 L150.0,179.9 L154.0,176.8 L158.0,173.9 L162.0,171.1 L166.0,168.5 L170.0,166.0 L174.0,163.6 L178.0,161.3 L182.0,159.1 L186.0,157.0 L190.0,155.0 L194.0,153.1 L198.0,151.2 L202.0,149.5 L206.0,147.8 L210.0,146.2 L214.0,144.6 L218.0,143.1 L222.0,141.6 L226.0,140.2 L230.0,138.9 L234.0,137.6 L238.0,136.3 L242.0,135.0 L246.0,133.8 L250.0,132.6 L254.0,131.5 L258.0,130.4 L262.0,129.3 L266.0,128.2 L270.0,127.1 L274.0,126.0 L278.0,125.0 L282.0,123.9 L286.0,122.9 L290.0,121.9 L294.0,120.9 L298.0,119.9 L302.0,118.8 L306.0,117.8 L310.0,116.8 L314.0,115.8 L318.0,114.8 L322.0,113.7 L326.0,112.7 L330.0,111.6 L334.0,110.5 L338.0,109.5 L342.0,108.4 L346.0,107.2 L350.0,106.1 L354.0,105.0 L358.0,103.8 L362.0,102.6 L366.0,101.4 L370.0,100.1 L374.0,98.9 L378.0,97.6 L382.0,96.3 L386.0,94.9 L390.0,93.5 L394.0,92.1 L398.0,90.7 L402.0,89.2 L406.0,87.7 L410.0,86.1 L414.0,84.5 L418.0,82.9 L422.0,81.2 L426.0,79.5 L430.0,77.7 L434.0,75.9 L438.0,74.0 L442.0,72.1 L446.0,70.2 L450.0,68.2 L454.0,66.1 L458.0,64.0 L462.0,61.8 L466.0,59.6 L470.0,57.3" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<path d="M70.0,290.0 L470.0,57.3" fill="none" stroke="#1f2430" stroke-width="2.4"/>
+<path d="M70.0,290.0 L74.0,289.7 L78.0,289.3 L82.0,289.0 L86.0,288.6 L90.0,288.2 L94.0,287.7 L98.0,287.2 L102.0,286.7 L106.0,286.1 L110.0,285.6 L114.0,284.9 L118.0,284.3 L122.0,283.6 L126.0,282.8 L130.0,282.0 L134.0,281.2 L138.0,280.3 L142.0,279.4 L146.0,278.4 L150.0,277.4 L154.0,276.3 L158.0,275.2 L162.0,274.1 L166.0,272.8 L170.0,271.6 L174.0,270.2 L178.0,268.8 L182.0,267.4 L186.0,265.9 L190.0,264.3 L194.0,262.7 L198.0,261.0 L202.0,259.3 L206.0,257.5 L210.0,255.6 L214.0,253.7 L218.0,251.7 L222.0,249.7 L226.0,247.6 L230.0,245.4 L234.0,243.1 L238.0,240.8 L242.0,238.5 L246.0,236.0 L250.0,233.6 L254.0,231.0 L258.0,228.4 L262.0,225.7 L266.0,223.0 L270.0,220.2 L274.0,217.3 L278.0,214.4 L282.0,211.5 L286.0,208.4 L290.0,205.4 L294.0,202.3 L298.0,199.1 L302.0,195.9 L306.0,192.6 L310.0,189.3 L314.0,186.0 L318.0,182.6 L322.0,179.2 L326.0,175.7 L330.0,172.2 L334.0,168.7 L338.0,165.2 L342.0,161.6 L346.0,158.0 L350.0,154.5 L354.0,150.9 L358.0,147.2 L362.0,143.6 L366.0,140.0 L370.0,136.4 L374.0,132.8 L378.0,129.2 L382.0,125.6 L386.0,122.0 L390.0,118.4 L394.0,114.9 L398.0,111.4 L402.0,107.9 L406.0,104.5 L410.0,101.1 L414.0,97.7 L418.0,94.4 L422.0,91.1 L426.0,87.9 L430.0,84.8 L434.0,81.7 L438.0,78.7 L442.0,75.7 L446.0,72.8 L450.0,70.0 L454.0,67.3 L458.0,64.7 L462.0,62.1 L466.0,59.6 L470.0,57.3" fill="none" stroke="#2563a8" stroke-width="2.4"/>
+<line x1="270.0" y1="290.0" x2="270.0" y2="127.1" stroke="#888" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="270.0" cy="127.1" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/>
+<circle cx="270.0" cy="173.6" r="4" fill="#1f2430" stroke="#1f2430" stroke-width="1.5"/>
+<circle cx="270.0" cy="220.2" r="4" fill="#2563a8" stroke="#2563a8" stroke-width="1.5"/>
+<circle cx="470.0" cy="57.3" r="4" fill="#1f2430" stroke="#1f2430" stroke-width="1.5"/>
+<circle cx="70.0" cy="290.0" r="4" fill="#1f2430" stroke="#1f2430" stroke-width="1.5"/>
+<text x="464.0" y="47.3" fill="#1f2430" font-size="11" text-anchor="end">p<tspan dy="4" font-size="8">A</tspan><tspan dy="-9" font-size="8">*</tspan><tspan dy="5"> = 40</tspan></text>
+<text x="264.0" y="119.1" fill="#c0392b" font-size="11" text-anchor="end">28</text>
+<text x="278.0" y="187.6" fill="#1f2430" font-size="11">20</text>
+<text x="278.0" y="234.2" fill="#2563a8" font-size="11">12</text>
+<line x1="84.0" y1="48.0" x2="104.0" y2="48.0" stroke="#c0392b" stroke-width="2.4"/>
+<text x="110.0" y="52.0" fill="#c0392b" font-size="11">B<tspan dy="4" font-size="8">2</tspan><tspan dy="-4">: Raoult보다 위 (A–B 인력 약함)</tspan></text>
+<line x1="84.0" y1="65.0" x2="104.0" y2="65.0" stroke="#1f2430" stroke-width="2.4"/>
+<text x="110.0" y="69.0" fill="#1f2430" font-size="11">B<tspan dy="4" font-size="8">1</tspan><tspan dy="-4">: Raoult 직선 (이상 용액)</tspan></text>
+<line x1="84.0" y1="82.0" x2="104.0" y2="82.0" stroke="#2563a8" stroke-width="2.4"/>
+<text x="110.0" y="86.0" fill="#2563a8" font-size="11">B<tspan dy="4" font-size="8">3</tspan><tspan dy="-4">: Raoult보다 아래 (A–B 인력 강함)</tspan></text>
+</svg>
+<figcaption>(c)의 답 그림. 가로축 $x_A$(0~1), 세로축 $p_A$/kPa. 검정 직선: A + B₁(Raoult 직선 $p_A = 40x_A$). 빨강: A + B₂(직선보다 위, $x_A$ = 0.5에서 28). 파랑: A + B₃(직선보다 아래, 12). 세 선 모두 (0, 0)과 (1, 40)을 지난다. 곡선의 모양은 "대략"을 위한 모식이다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 틀린 곳.</b> "ideal solution은 분자 사이에 힘이 없다"가 틀렸다. 액체는 분자들이 서로 끌어당겨 붙어 있기 때문에 액체로 존재한다. 힘이 없다면 액체로 뭉쳐 있을 수 없다. 또 "perfect gas처럼 Raoult's law를 따른다"도 이유가 잘못되었다 — Raoult's law가 성립하는 것은 힘이 없어서가 아니라 힘이 모두 같아서다.</li>
+<li><b>(a) 고쳐 쓰기.</b> perfect gas: 분자 사이의 interaction이 <b>없다(0)</b>고 가정한다. ideal solution: 분자 사이의 interaction이 <b>있지만, A–A, B–B, A–B의 interaction이 모두 같다</b>고 가정한다. 그래서 A 분자가 주위에 A가 있든 B가 있든 똑같이 붙들려 있고, A가 액체에서 빠져나가는 정도는 A가 얼마나 있느냐($x_A$)만으로 정해진다: $p_A = x_A p_A^*$.</li>
+<li><b>(b) Raoult's law를 따르는 용액.</b> Raoult 예측값: $p_A = x_A p_A^* = 0.50\times40 = 20$ kPa. 측정값이 20 kPa인 <b>A + B₁</b>이 Raoult's law를 따른다.</li>
+<li><b>(b) A + B₂ (28 &gt; 20).</b> A가 예측보다 많이 빠져나간다 = 액체에 덜 붙들려 있다. <b>A–B interaction이 A–A interaction보다 약하다</b>. A 입장에서 이웃한 B가 A만큼 붙잡아 주지 못해 쉽게 도망간다.</li>
+<li><b>(b) A + B₃ (12 &lt; 20).</b> A가 예측보다 적게 빠져나간다 = 액체에 더 붙들려 있다. <b>A–B interaction이 A–A interaction보다 강하다</b>. 이웃한 B가 A를 더 세게 잡아당겨 도망가지 못한다.</li>
+<li><b>(c) 그림.</b> A + B₁은 (0, 0)과 (1, 40)을 잇는 직선. A + B₂는 같은 두 끝점을 지나면서 그 사이에서 직선보다 위(0.5에서 28), A + B₃는 직선보다 아래(0.5에서 12)를 지나는 곡선으로 그린다.</li>
+<li><b>(c) 양 끝점은 같다.</b> $x_A$ = 0: 액체에 A가 없으므로 기체로 나올 A도 없다 → 세 용액 모두 $p_A$ = 0. $x_A$ = 1: 액체가 순수한 A이므로 B가 무엇이었는지와 상관없이 순수한 A의 vapour pressure → 모두 $p_A = p_A^*$ = 40 kPa. B와의 interaction이 영향을 주는 것은 A와 B가 섞여 있는 그 사이 구간뿐이다.</li>
+<li><b>(d) $\mu_A$ 비교.</b> 평형에서 $\mu_A(\text{l}) = \mu_A(\text{g}) = \mu_A^\circ + RT\ln(p_A/p^\circ)$. 같은 조성의 ideal solution이면 $p_A$ = 20 kPa, A + B₂는 28 kPa이므로
+$$\mu_A(\text{B}_2) - \mu_A(\text{ideal}) = RT\ln\frac{28}{20} = RT\ln1.4 &gt; 0$$
+A + B₂에서 액체 속 A의 $\mu_A$가 ideal solution일 때보다 <b>높다</b>.</li>
+<li><b>(d) 말로 풀기.</b> $\mu$가 높다는 것은 그 자리에서 다른 곳(기체)으로 옮겨 가려는 경향이 크다는 뜻이다. A + B₂에서 A는 액체 속에 있기 <b>불편하다</b>. (b)에서 A–B interaction이 A–A보다 약해 A가 덜 붙들려 있다고 한 것과 같은 결론이다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) "힘이 없다"가 틀렸다(힘이 없으면 액체가 되지 못한다). perfect gas는 interaction이 0, ideal solution은 interaction이 있지만 A–A = B–B = A–B로 모두 같다고 가정한다. (b) <b>A + B₁</b>(0.50 × 40 = 20). A + B₂(28 &gt; 20): <b>A–B가 A–A보다 약해</b> A가 덜 붙들려 있다. A + B₃(12 &lt; 20): <b>A–B가 A–A보다 강해</b> A가 더 붙들려 있다. (c) 그림. 양 끝점은 <b>같다</b>: $x_A$ = 0이면 A가 없어 $p_A$ = 0, $x_A$ = 1이면 순수한 A라 $p_A$ = 40 kPa. (d) $\mu_A(\text{B}_2) - \mu_A(\text{ideal}) = RT\ln(28/20) &gt; 0$, <b>높다</b>. A는 액체 속에 있기 <b>불편하다</b>. (b)의 "A–B가 약하다"와 맞는다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p>"ideal solution = 인력 0"은 강의에서 두 번 나온 오답이다. (b)에서 "인력이 약하다"만 쓰면 감점 — 무엇과 무엇의 interaction을 비교하는지(A–B 대 A–A) 꼭 밝힌다. 방향 확인: 위로 벗어남 = 잘 도망감 = A–B 약함, 아래로 벗어남 = 붙들림 = A–B 강함. 그래프에 축 이름과 끝점 값(0, 40)을 적는다. [보충: 이 문항은 A만 보았으므로 B–B는 비교에 들어가지 않는다. 실제 비이상 용액의 편차는 A–A, B–B, A–B 모두의 균형으로 정해진다.]</p></div>
+<p class="lect-note">관련 강의: 1130 — 이상 용액은 무엇을 가정하는지, 완전기체와의 차이를 말할 수 있어야. 1202 — "이상 용액은 인력이 0" 오답 정정, "무엇의 인력이 무엇보다?" → A–B가 A–A보다 약하면 위로, 강하면 아래로. 1118 — $\mu$가 높으면 낮은 곳으로 가려 한다.</p>
+</div>

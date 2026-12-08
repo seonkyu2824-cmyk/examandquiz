@@ -1,0 +1,81 @@
+<!-- N11 · 4장 상변환 · 두 vapour pressure 직선에서 triple point와 Δ_fusH 구하기 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>물질 Z. solid: $\ln p = 29 - 6000\ \text{K}/T$, liquid: $\ln p = 25 - 5000\ \text{K}/T$ ($p$/Pa). $R$ = 8.31 J K⁻¹ mol⁻¹, e⁵ ≈ 148, 5000/240 ≈ 20.8. 기체는 perfect gas, $\mu = \mu^\circ + RT\ln(p/p^\circ)$</td></tr>
+<tr><td>구할 것</td><td>(a) 6000 K, 5000 K의 뜻, $\Delta_{sub}H$, $\Delta_{vap}H$ (b) $\ln p$–$1/T$ 그림, 더 가파른 직선, $p$–$T$ 상도표의 기울기 이야기와의 관계 (c) triple point의 $T$, $p$와 교점이 삼중점인 이유 (d) $\Delta_{fus}H$와 쓴 성질, 240 K에서 vapour pressure가 큰 쪽과 그 뜻</td></tr>
+<tr><td>쓰는 식</td><td>Clausius–Clapeyron $d\ln p/dT = \Delta H/RT^2$ → 적분형 $\ln p = \text{상수} - \Delta H/(RT)$(ΔH 온도 무관). 평형에서 두 상의 $\mu$가 같다. 상태함수: $\Delta_{sub}H = \Delta_{fus}H + \Delta_{vap}H$</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<defs><marker id="n11m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2430"/></marker></defs>
+<line x1="70.0" y1="290.0" x2="505.0" y2="290.0" stroke="#1f2430" stroke-width="1.5" marker-end="url(#n11m0)"/>
+<line x1="70.0" y1="290.0" x2="70.0" y2="18.0" stroke="#1f2430" stroke-width="1.5" marker-end="url(#n11m0)"/>
+<text x="501.0" y="310.0" fill="#1f2430" text-anchor="end">10³ K / T</text>
+<text x="78.0" y="24.0" fill="#1f2430">ln(p/Pa)</text>
+<line x1="66.0" y1="247.3" x2="70.0" y2="247.3" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="251.3" fill="#1f2430" font-size="11" text-anchor="end">3</text>
+<line x1="66.0" y1="204.7" x2="70.0" y2="204.7" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="208.7" fill="#1f2430" font-size="11" text-anchor="end">4</text>
+<line x1="66.0" y1="162.0" x2="70.0" y2="162.0" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="166.0" fill="#1f2430" font-size="11" text-anchor="end">5</text>
+<line x1="66.0" y1="119.3" x2="70.0" y2="119.3" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="123.3" fill="#1f2430" font-size="11" text-anchor="end">6</text>
+<line x1="66.0" y1="76.7" x2="70.0" y2="76.7" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="80.7" fill="#1f2430" font-size="11" text-anchor="end">7</text>
+<line x1="70.0" y1="290.0" x2="70.0" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="70.0" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">3.6</text>
+<line x1="166.5" y1="290.0" x2="166.5" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="166.5" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">3.8</text>
+<line x1="262.9" y1="290.0" x2="262.9" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="262.9" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">4.0</text>
+<line x1="359.4" y1="290.0" x2="359.4" y2="294.0" stroke="#1f2430" stroke-width="1"/>
+<text x="359.4" y="306.0" fill="#1f2430" font-size="11" text-anchor="middle">4.2</text>
+<path d="M70.0,59.6 L262.9,162.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="6 4"/>
+<path d="M262.9,162.0 L480.0,277.2" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<path d="M70.0,76.7 L262.9,162.0" fill="none" stroke="#2563a8" stroke-width="3"/>
+<path d="M262.9,162.0 L480.0,258.0" fill="none" stroke="#2563a8" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="262.9" cy="162.0" r="4.5" fill="#1f2430" stroke="#1f2430" stroke-width="1.5"/>
+<line x1="262.9" y1="162.0" x2="262.9" y2="290.0" stroke="#888" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="70.0" y1="162.0" x2="262.9" y2="162.0" stroke="#888" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="270.9" y="154.0" fill="#1f2430" font-size="11">삼중점: 250 K, ln p = 5</text>
+<line x1="343.3" y1="204.7" x2="343.3" y2="197.6" stroke="#c0392b" stroke-width="1.4"/>
+<circle cx="343.3" cy="204.7" r="3" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="343.3" cy="197.6" r="3" fill="#2563a8" stroke="#2563a8" stroke-width="1.5"/>
+<text x="335.3" y="222.7" fill="#c0392b" font-size="11" text-anchor="end">240 K</text>
+<text x="79.6" y="56.7" fill="#7c3aed" font-size="12">solid: 기울기 −6000 K</text>
+<text x="195.4" y="150.1" fill="#2563a8" font-size="12" text-anchor="end">liquid: −5000 K</text>
+<text x="80.0" y="282.0" fill="#888" font-size="11">← 높은 T      낮은 T →</text>
+</svg>
+<figcaption>(b)의 답 그림. 가로축 $10^3\,\text{K}/T$, 세로축 $\ln(p/\text{Pa})$. 보라: solid(기울기 −6000 K), 파랑: liquid(기울기 −5000 K). 두 직선은 $10^3/T$ = 4.0(250 K), $\ln p$ = 5에서 만난다(삼중점). 실선은 그 온도에서 안정한 상(250 K보다 높으면 liquid, 낮으면 solid), 점선은 준안정 상. 240 K($10^3/T$ ≈ 4.17)에서 solid 4.0, liquid 4.2. 오른쪽으로 갈수록 온도가 낮다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 6000 K와 5000 K의 뜻.</b> Clausius–Clapeyron 식을 $\Delta H$가 온도에 무관하다고 보고 적분하면 $\ln p = C - \dfrac{\Delta H}{R}\cdot\dfrac{1}{T}$. 주어진 식과 비교하면 $1/T$ 앞의 수는 $\Delta H/R$이다. solid 위의 증기는 고체 ⇌ 기체(승화) 평형, liquid 위의 증기는 액체 ⇌ 기체(기화) 평형이므로
+$$\frac{\Delta_{sub}H}{R} = 6000\ \text{K}, \qquad \frac{\Delta_{vap}H}{R} = 5000\ \text{K}$$</li>
+<li><b>(a) 계산.</b>
+$$\Delta_{sub}H = 8.31\times6000 = 49\,860\ \text{J mol}^{-1} \approx 49.9\ \text{kJ mol}^{-1}$$
+$$\Delta_{vap}H = 8.31\times5000 = 41\,550\ \text{J mol}^{-1} \approx 41.6\ \text{kJ mol}^{-1}$$</li>
+<li><b>(b) 그림과 기울기.</b> 가로축 $1/T$, 세로축 $\ln p$에서 기울기는 $-\Delta H/R$이다. solid는 −6000 K, liquid는 −5000 K이므로 <b>solid(승화)의 직선이 더 가파르다</b>. 그림의 두 점: solid는 $10^3/T$ = 4.0에서 29 − 24 = 5, 4.4에서 29 − 26.4 = 2.6. liquid는 3.6에서 25 − 18 = 7, 4.0에서 25 − 20 = 5.</li>
+<li><b>(b) $p$–$T$ 상도표와 같은 이야기인가.</b> 같은 이야기다. $d\ln p/dT = \Delta H/RT^2$를 바꾸면 $p$–$T$ 평면의 기울기는
+$$\frac{dp}{dT} = \frac{p\,\Delta H}{RT^2}$$
+삼중점에서는 두 곡선의 $p$와 $T$가 같으므로, 기울기의 차이는 $\Delta H$만으로 정해진다. $\Delta_{sub}H &gt; \Delta_{vap}H$이므로 sublimation curve가 더 가파르다. 그리고 $\Delta_{sub}H &gt; \Delta_{vap}H$인 이유는 $H$가 상태함수라 고체 → 기체 = 고체 → 액체 → 기체, 곧 $\Delta_{sub}H = \Delta_{fus}H + \Delta_{vap}H$이고 $\Delta_{fus}H &gt; 0$이기 때문이다(강의의 $\Delta S_{sub} = \Delta S_{fus} + \Delta S_{vap}$와 같은 논리).</li>
+<li><b>(c) 교점 계산.</b> 두 식의 $\ln p$가 같은 온도:
+$$29 - \frac{6000}{T} = 25 - \frac{5000}{T} \;\Rightarrow\; 4 = \frac{1000}{T} \;\Rightarrow\; T = 250\ \text{K}$$
+$$\ln p = 25 - \frac{5000}{250} = 25 - 20 = 5 \;\Rightarrow\; p = e^{5} \approx 148\ \text{Pa}$$
+(확인: solid 식 29 − 6000/250 = 29 − 24 = 5)</li>
+<li><b>(c) 교점이 삼중점인 이유.</b> solid 직선 위의 점에서는 고체와 그 위 기체가 평형이므로 $\mu_s = \mu_g$, liquid 직선 위의 점에서는 $\mu_l = \mu_g$이다. 교점에서는 같은 $T$에서 고체와 액체 위의 기체 압력이 같으므로(같은 기체, 같은 $T$, 같은 $p$ → 같은 $\mu_g$) 두 등식이 함께 성립하고, $\mu_s = \mu_l = \mu_g$. 세 상의 chemical potential이 모두 같아 세 상이 함께 평형에 있는 점이 바로 triple point다.</li>
+<li><b>(d) $\Delta_{fus}H$.</b> $H$가 <b>상태함수</b>라는 성질을 쓴다: 고체 → 기체로 바로 가든, 고체 → 액체 → 기체로 가든 $\Delta H$가 같다.
+$$\Delta_{fus}H = \Delta_{sub}H - \Delta_{vap}H = R(6000 - 5000) = 8.31\times1000 = 8310\ \text{J mol}^{-1} \approx 8.3\ \text{kJ mol}^{-1}$$
+(세 값이 같은 온도의 값이라야 정확히 빼진다. 여기서는 $\Delta H$가 온도에 무관하다고 보았다.)</li>
+<li><b>(d) 240 K의 vapour pressure.</b>
+$$\text{solid: } \ln p = 29 - \frac{6000}{240} = 29 - 25 = 4.0, \qquad \text{liquid: } \ln p = 25 - \frac{5000}{240} \approx 25 - 20.8 = 4.2$$
+$\ln$이 큰 쪽이 $p$도 크므로 <b>과냉각된 액체의 vapour pressure가 더 크다</b>.</li>
+<li><b>(d) chemical potential로.</b> 각 응축상은 자기 위의 기체와 평형이므로 $\mu_s = \mu^\circ + RT\ln(p_s/p^\circ)$, $\mu_l = \mu^\circ + RT\ln(p_l/p^\circ)$. $p_l &gt; p_s$이므로 $\mu_l &gt; \mu_s$. 물질은 $\mu$가 높은 상에서 낮은 상으로 옮겨 가므로, 240 K에서 액체는 고체로 바뀌려 한다(250 K보다 낮으면 solid가 안정). 증기압이 높다 = 그 상에서 빠져나가려는 경향이 크다 = $\mu$가 높다 — 모두 같은 말이다. 크기: $\mu_l - \mu_s = RT(4.2 - 4.0) = 8.31\times240\times0.2 \approx 400$ J mol⁻¹.</li>
+</ol>
+<p class="ans"><b>답</b> (a) 6000 K = $\Delta_{sub}H/R$, 5000 K = $\Delta_{vap}H/R$. $\Delta_{sub}H$ = 8.31 × 6000 = <b>약 49.9 kJ mol⁻¹</b>, $\Delta_{vap}H$ = 8.31 × 5000 = <b>약 41.6 kJ mol⁻¹</b>. (b) 그림. <b>solid 직선이 더 가파르다</b>(−6000 K). 같은 이야기다: $dp/dT = p\Delta H/RT^2$이고 삼중점에서 $p$, $T$가 같으므로 $\Delta H$가 큰 승화 곡선이 가파르다. $\Delta_{sub}H = \Delta_{fus}H + \Delta_{vap}H$(상태함수). (c) <b>$T$ = 250 K, $p$ = e⁵ ≈ 148 Pa</b>. 교점에서 $\mu_s = \mu_g$와 $\mu_l = \mu_g$가 함께 성립해 $\mu_s = \mu_l = \mu_g$. (d) $\Delta_{fus}H$ = 8.31 × 1000 = <b>약 8.3 kJ mol⁻¹</b>(H가 상태함수). 240 K에서 $\ln p$ = 4.0(solid), 4.2(liquid)로 <b>과냉각 액체의 vapour pressure가 크다</b>. 그래서 $\mu_l &gt; \mu_s$이고 액체는 $\mu$가 낮은 고체로 바뀌려 한다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p>(a) 단위: $\Delta H/R$의 단위가 K이므로 $R$을 곱하면 J mol⁻¹. 부호: 기울기는 $-\Delta H/R$로 음이지만 $\Delta H$는 양. (b) "$\ln p$–$1/T$에서 가파르다"와 "$p$–$T$에서 가파르다"는 축이 다르므로 그대로 같다고 하지 말고, 삼중점에서 $p$·$T$가 같다는 조건을 밝힌다. 그래프의 가로축 $1/T$은 오른쪽이 낮은 온도다. (c) 교점에서 무엇이 같은지($\mu$)를 쓰지 않으면 감점. (d) 240 K는 삼중점보다 낮으므로 solid가 안정 — 증기압이 낮은 쪽이 안정하다.</p></div>
+<p class="lect-note">관련 강의: 1125 — 끓는점만 재면 $\ln p$ 대 $1/T$ 직선의 기울기 = $-\Delta_{vap}H/R$, $\Delta H$가 온도에 무관하다는 가정으로 적분. 1123 — $\Delta S_{sub} = \Delta S_{fus} + \Delta S_{vap}$, 승화 곡선이 더 가파르다, 경계에서는 $\mu$가 같다. 1118 — 기체 $\mu$의 $RT\ln p$.</p>
+</div>

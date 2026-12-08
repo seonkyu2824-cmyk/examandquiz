@@ -1,0 +1,102 @@
+<!-- N16 · 2장 열화학 · acetylene — 연소열에서 생성 엔탈피를 거꾸로 구하고, 다른 온도의 반응 엔탈피 예측 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>298 K, 1 bar. $\Delta_fH^\circ$/kJ mol⁻¹: CO₂(g) −394, H₂O(l) −286, H₂O(g) −242. $C_{p,m}$/J K⁻¹ mol⁻¹: CO₂ 37, H₂O(g) 35, C₂H₂ 44, O₂ 30. C₂H₂(g) + 5/2 O₂(g) → 2CO₂(g) + H₂O(l): $\Delta_rH^\circ$ = −1300 kJ mol⁻¹</td></tr>
+<tr><td>구할 것</td><td>(a) $\Delta_fH^\circ$의 설명, 0인 것 고르기 (b) $\Delta_fH^\circ$(C₂H₂)와 준위 그림, state function이 쓰인 곳 (c) 학생의 말에서 틀린 곳 두 군데 (d) 물이 기체일 때의 $\Delta_rH^\circ$와 차이의 뜻 (e) 398 K의 $\Delta_rH^\circ$와 $H$–$T$ 그래프</td></tr>
+<tr><td>쓰는 식</td><td>$\Delta_rH^\circ = \sum\nu\Delta_fH^\circ(\text{생성물}) - \sum\nu\Delta_fH^\circ(\text{반응물})$(원소 = 0 기준의 준위 차). Kirchhoff: $\Delta_rH^\circ(T_2) = \Delta_rH^\circ(T_1) + \Delta_rC_p(T_2 - T_1)$, $\Delta_rC_p = \sum\nu C_{p,m}(\text{생성물}) - \sum\nu C_{p,m}(\text{반응물})$</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<defs><marker id="n16bm0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2430"/></marker><marker id="n16bm1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker><marker id="n16bm2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="n16bm3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563a8"/></marker></defs>
+<line x1="70.0" y1="350.0" x2="70.0" y2="24.0" stroke="#1f2430" stroke-width="1.5" marker-end="url(#n16bm0)"/>
+<text x="78.0" y="30.0" fill="#1f2430" font-size="12">H / kJ mol⁻¹ (298 K, 1 bar)</text>
+<line x1="66.0" y1="52.0" x2="70.0" y2="52.0" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="56.0" fill="#1f2430" font-size="11" text-anchor="end">226</text>
+<line x1="66.0" y1="99.9" x2="70.0" y2="99.9" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="103.9" fill="#1f2430" font-size="11" text-anchor="end">0</text>
+<line x1="66.0" y1="205.9" x2="70.0" y2="205.9" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="209.9" fill="#1f2430" font-size="11" text-anchor="end">−500</text>
+<line x1="66.0" y1="327.5" x2="70.0" y2="327.5" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="331.5" fill="#1f2430" font-size="11" text-anchor="end">−1074</text>
+<line x1="100.0" y1="99.9" x2="300.0" y2="99.9" stroke="#1f2430" stroke-width="3"/>
+<text x="306.0" y="103.9" fill="#1f2430" font-size="12">원소 (기준 0)</text>
+<text x="306.0" y="118.9" fill="#888" font-size="10">2C(s, graphite) + H<tspan dy="4" font-size="7">2</tspan><tspan dy="-4">(g) + 5/2 O</tspan><tspan dy="4" font-size="7">2</tspan><tspan dy="-4">(g)</tspan></text>
+<line x1="180.0" y1="52.0" x2="300.0" y2="52.0" stroke="#c0392b" stroke-width="3"/>
+<text x="306.0" y="56.0" fill="#c0392b" font-size="12">C<tspan dy="4" font-size="9">2</tspan><tspan dy="-4">H</tspan><tspan dy="4" font-size="9">2</tspan><tspan dy="-4">(g) + 5/2 O</tspan><tspan dy="4" font-size="9">2</tspan><tspan dy="-4">(g)</tspan></text>
+<text x="306.0" y="71.0" fill="#888" font-size="10">+226</text>
+<line x1="100.0" y1="327.5" x2="300.0" y2="327.5" stroke="#1f2430" stroke-width="3"/>
+<text x="306.0" y="331.5" fill="#1f2430" font-size="12">2CO<tspan dy="4" font-size="9">2</tspan><tspan dy="-4">(g) + H</tspan><tspan dy="4" font-size="9">2</tspan><tspan dy="-4">O(l)</tspan></text>
+<text x="306.0" y="346.5" fill="#888" font-size="10">−1074</text>
+<line x1="70.0" y1="99.9" x2="100.0" y2="99.9" stroke="#888" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="200.0" y1="99.9" x2="200.0" y2="55.0" stroke="#c0392b" stroke-width="2" marker-end="url(#n16bm1)"/>
+<text x="194.0" y="82.0" fill="#c0392b" font-size="11" text-anchor="end">+226 = Δ<tspan dy="4" font-size="8">f</tspan><tspan dy="-4">H°</tspan></text>
+<line x1="270.0" y1="52.0" x2="270.0" y2="324.5" stroke="#d97706" stroke-width="2" marker-end="url(#n16bm2)"/>
+<text x="264.0" y="216.5" fill="#d97706" font-size="11" text-anchor="end">−1300 (연소, 측정)</text>
+<line x1="130.0" y1="99.9" x2="130.0" y2="324.5" stroke="#2563a8" stroke-width="2" marker-end="url(#n16bm3)"/>
+<text x="136.0" y="163.5" fill="#2563a8" font-size="11">−1074</text>
+<text x="136.0" y="178.5" fill="#2563a8" font-size="10">= 2(−394) + (−286)</text>
+</svg>
+<figcaption>(b)의 답 그림: enthalpy level diagram(298 K, 1 bar). 세로축 $H$/kJ mol⁻¹, 기준 0 = 원소 2C(s, graphite) + H₂(g) + 5/2 O₂(g). C₂H₂ + 5/2 O₂는 0보다 226 위, 2CO₂ + H₂O(l)는 1074 아래. 두 경로(원소 → 생성물 −1074, 원소 → C₂H₂ +226 → 생성물 −1300)의 화살표 합이 같다. 세로 간격은 대략의 비율이다.</figcaption>
+</figure>
+<figure class="sv">
+<svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<defs><marker id="n16em0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2430"/></marker></defs>
+<line x1="70.0" y1="300.0" x2="505.0" y2="300.0" stroke="#1f2430" stroke-width="1.5" marker-end="url(#n16em0)"/>
+<line x1="70.0" y1="300.0" x2="70.0" y2="18.0" stroke="#1f2430" stroke-width="1.5" marker-end="url(#n16em0)"/>
+<text x="501.0" y="320.0" fill="#1f2430" text-anchor="end">T / K</text>
+<text x="78.0" y="24.0" fill="#1f2430">H (각 묶음의 엔탈피)</text>
+<line x1="120.0" y1="300.0" x2="120.0" y2="296.0" stroke="#1f2430" stroke-width="1"/>
+<text x="120.0" y="316.0" fill="#1f2430" font-size="11" text-anchor="middle">298</text>
+<line x1="440.0" y1="300.0" x2="440.0" y2="296.0" stroke="#1f2430" stroke-width="1"/>
+<text x="440.0" y="316.0" fill="#1f2430" font-size="11" text-anchor="middle">398</text>
+<path d="M120.0,110.0 L440.0,60.0" fill="none" stroke="#c0392b" stroke-width="2.6"/>
+<path d="M120.0,240.0 L440.0,205.0" fill="none" stroke="#2563a8" stroke-width="2.6"/>
+<text x="130.0" y="40.0" fill="#c0392b" font-size="12">반응물 C<tspan dy="4" font-size="9">2</tspan><tspan dy="-4">H</tspan><tspan dy="4" font-size="9">2</tspan><tspan dy="-4"> + 5/2 O</tspan><tspan dy="4" font-size="9">2</tspan></text>
+<text x="130.0" y="55.0" fill="#c0392b" font-size="11">기울기 ΣνC<tspan dy="4" font-size="8">p</tspan><tspan dy="-4"> = 44 + 75 = 119 J K⁻¹</tspan></text>
+<text x="130.0" y="262.0" fill="#2563a8" font-size="12">생성물 2CO<tspan dy="4" font-size="9">2</tspan><tspan dy="-4"> + H</tspan><tspan dy="4" font-size="9">2</tspan><tspan dy="-4">O(g)</tspan></text>
+<text x="130.0" y="277.0" fill="#2563a8" font-size="11">기울기 ΣνC<tspan dy="4" font-size="8">p</tspan><tspan dy="-4"> = 74 + 35 = 109 J K⁻¹</tspan></text>
+<line x1="105.0" y1="110.0" x2="105.0" y2="238.0" stroke="#1f2430" stroke-width="1.4" marker-end="url(#n16em0)"/>
+<text x="111.0" y="179.0" fill="#1f2430" font-size="11">−1256</text>
+<line x1="458.0" y1="60.0" x2="458.0" y2="203.0" stroke="#1f2430" stroke-width="1.4" marker-end="url(#n16em0)"/>
+<text x="454.0" y="110.5" fill="#1f2430" font-size="11" text-anchor="end">−1257</text>
+<text x="454.0" y="124.5" fill="#1f2430" font-size="10" text-anchor="end">(간격 1 kJ 넓어짐)</text>
+<line x1="120.0" y1="300.0" x2="120.0" y2="240.0" stroke="#888" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="440.0" y1="300.0" x2="440.0" y2="205.0" stroke="#888" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M64,170 L76,164 M64,178 L76,172" stroke="#1f2430" stroke-width="1.5"/>
+</svg>
+<figcaption>(e)의 답 그림(축척 아님). 가로축 $T$/K, 세로축 $H$(반응물 묶음과 생성물 묶음 각각의 엔탈피). 세로축의 물결 표시는 축을 끊었다는 뜻이다(두 선의 간격 1256 kJ는 기울기 차이에 비해 아주 크다). 반응물 선(기울기 119 J K⁻¹)이 생성물 선(109 J K⁻¹)보다 조금 가팔라 온도가 오를수록 간격이 넓어진다(100 K에 1 kJ). 기울기 차이는 과장해 그렸다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 동생에게 하는 설명.</b> "어떤 화합물 1 mol을, 그것을 이루는 <b>원소들의 가장 안정한 형태</b>(예: 탄소는 graphite, 산소는 O₂ 기체)로부터 만들 때 출입하는 열(반응 엔탈피)이야. 모든 물질이 <b>표준 상태(1 bar, 보통 298 K)</b>에 있을 때의 값이고, 원소의 가장 안정한 형태를 0으로 잡은 높이라고 생각하면 돼."</li>
+<li><b>(a) 0인 것.</b> <b>C(s, graphite)</b>, <b>O₂(g)</b> — 원소의 가장 안정한 형태 자체라 만들 것이 없다. 0이 아닌 것:
+<ul><li>C(s, diamond): 탄소의 가장 안정한 형태가 아니다(graphite에서 만들 때 열이 필요해 양수).</li>
+<li>O(g): 산소의 가장 안정한 형태는 O₂(g)이고, 원자 O를 만들려면 O=O 결합을 끊어야 한다(양수). 기준은 원자가 아니라 원소의 가장 안정한 형태다.</li>
+<li>H₂O(l): 원소(H₂, O₂)로부터 만든 화합물이다(−286).</li></ul></li>
+<li><b>(b) 준위를 놓는다.</b> 기준 0 = 2C(s, graphite) + H₂(g) + 5/2 O₂(g) (298 K, 1 bar). 생성물 2CO₂(g) + H₂O(l)의 높이는 각 $\Delta_fH^\circ$의 합이다.
+$$2(-394) + (-286) = -788 - 286 = -1074\ \text{kJ mol}^{-1}$$
+O₂는 원소라 0이므로 반응물 C₂H₂ + 5/2 O₂의 높이는 $\Delta_fH^\circ$(C₂H₂) = $x$다.</li>
+<li><b>(b) 두 경로.</b> 원소에서 생성물로 가는 길은 둘이다. ① 바로: −1074. ② C₂H₂ + 5/2 O₂를 거쳐: $x$ + (−1300). 두 길의 $\Delta H$가 같으므로
+$$x - 1300 = -1074 \;\Rightarrow\; x = -1074 + 1300 = +226\ \text{kJ mol}^{-1}$$
+<b>state function이 쓰인 곳</b>: 원소에서 생성물로 바로 가는 경로와 C₂H₂를 거쳐 돌아가는 경로의 $\Delta H$가 같다고 놓은 곳이다. $H$는 처음과 끝 상태만으로 정해지므로 경로가 달라도 $\Delta H$가 같다.</li>
+<li><b>(c) 틀린 곳 ①</b> "$\Delta_fH^\circ$는 언제나 음수여야 한다." 아니다. 원소보다 엔탈피가 높은 화합물도 있다(C₂H₂ +226, NO₂ +33). "화합물은 원소보다 낮다"는 대부분의 화합물에 맞는 경향이지 규칙이 아니다.</li>
+<li><b>(c) 틀린 곳 ②</b> "그러니 어떤 방법으로도 만들 수 없다." 아니다. $\Delta H$의 부호는 저절로 일어나는지의 기준이 아니다(일정 $T$, $p$의 기준은 $\Delta G = \Delta H - T\Delta S$). 그리고 저절로 일어나지 않는 과정이라도 바깥에서 에너지를 넣거나 다른 원료·경로를 쓰면 만들 수 있다. 무엇보다 이 문제의 C₂H₂는 실제로 있고, 열량계에서 태워 값을 쟀다.</li>
+<li><b>(d) 물이 기체일 때.</b> 생성물 2CO₂(g) + H₂O(g)의 높이: 2(−394) + (−242) = −788 − 242 = −1030.
+$$\Delta_rH^\circ = -1030 - (+226) = -1256\ \text{kJ mol}^{-1}$$
+(또는 −1300 + 44) 물이 liquid일 때(−1300)보다 <b>44 kJ mol⁻¹</b> 덜 발열한다. 이 44는 −242 − (−286) = +44 kJ mol⁻¹, 곧 <b>298 K에서 물 1 mol의 증발 엔탈피</b>다. 물이 기체로 빠져나가면 응축할 때 나올 열 44 kJ를 얻지 못한다.</li>
+<li><b>(e) 반응 열용량.</b>
+$$\sum\nu C_p(\text{생성물}) = 2(37) + 35 = 74 + 35 = 109\ \text{J K}^{-1}\text{mol}^{-1}$$
+$$\sum\nu C_p(\text{반응물}) = 44 + \tfrac52(30) = 44 + 75 = 119\ \text{J K}^{-1}\text{mol}^{-1}$$
+$$\Delta_rC_p = 109 - 119 = -10\ \text{J K}^{-1}\text{mol}^{-1}$$</li>
+<li><b>(e) 398 K.</b> $C_p$가 일정하므로
+$$\Delta_rH^\circ(398) = -1256\ \text{kJ mol}^{-1} + (-10\ \text{J K}^{-1}\text{mol}^{-1})(100\ \text{K}) = -1256 - 1.0 = -1257\ \text{kJ mol}^{-1}$$
+(−10 × 100 = −1000 J = −1.0 kJ, 단위를 kJ로 맞춘 뒤 더한다)</li>
+<li><b>(e) 그래프.</b> 가로축 $T$/K, 세로축 $H$. 반응물 묶음과 생성물 묶음의 엔탈피를 각각 직선으로 그린다. 각 선의 기울기는 $(\partial H/\partial T)_p = C_p$, 곧 반응물 119 J K⁻¹, 생성물 109 J K⁻¹. 생성물 선이 1256 kJ 아래에 있다. 반응물 선이 더 가파르므로 온도가 오를수록 두 선의 간격이 <b>넓어진다</b>(ΔrH°가 더 음수). 다만 기울기 차이가 10 J K⁻¹뿐이라 100 K에 1 kJ만 벌어져 두 선은 거의 평행하다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) 화합물 1 mol을 그 원소들의 가장 안정한 형태로부터 표준 상태(1 bar, 보통 298 K)에서 만들 때의 반응 엔탈피. 0인 것: <b>C(s, graphite), O₂(g)</b>. diamond는 가장 안정한 형태가 아님, O(g)는 가장 안정한 형태(O₂)가 아님, H₂O(l)는 화합물. (b) 그림. 생성물 −1074, $x$ − 1300 = −1074 → <b>$\Delta_fH^\circ$(C₂H₂) = +226 kJ mol⁻¹</b>. 두 경로의 $\Delta H$가 같다고 놓은 곳에 state function이 쓰였다. (c) ① $\Delta_fH^\circ$가 언제나 음수인 것은 아니다(경향일 뿐) ② $\Delta H &gt; 0$이 "만들 수 없다"를 뜻하지 않는다(자발성은 $\Delta G$, 에너지를 넣거나 다른 경로로 만들 수 있다). (d) <b>−1256 kJ mol⁻¹</b>, 차이 <b>44 kJ mol⁻¹</b> = 298 K에서 물의 증발 엔탈피. (e) $\Delta_rC_p$ = 109 − 119 = −10 J K⁻¹ mol⁻¹, $\Delta_rH^\circ$(398 K) = −1256 − 1.0 = <b>−1257 kJ mol⁻¹</b>. 그래프: 기울기 = $C_p$(반응물 119, 생성물 109 J K⁻¹), 반응물 선이 더 가팔라 간격이 넓어진다(100 K에 1 kJ, 거의 평행).</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p>강의(1026)는 "화합물은 원소보다 enthalpy가 낮다"고 설명했고, CO₂, H₂O, CH₄ 같은 대부분의 화합물은 실제로 그렇다. C₂H₂처럼 $\Delta_fH^\circ &gt; 0$인 예외가 있을 뿐이다. 시험에서 일반적인 화합물의 준위 그림을 그리라고 하면 강의처럼 화합물을 원소(0)보다 아래에 그리고, 값이 주어지면 그 부호대로 그린다. (a) 정의에서 조건(1 bar, 298 K)을 빠뜨리는 것이 강의에서 실제로 나온 실수다. (e) J와 kJ를 섞어 −1256 − 1000 = −2256처럼 쓰면 0점이다. 5/2 O₂의 계수를 $C_p$에도 곱한다(5/2 × 30 = 75). 그래프와 준위 그림은 축 이름이 없으면 점수가 없다.</p></div>
+<p class="lect-note">관련 강의: 1026 — 기준(원소의 가장 안정한 형태, 298.15 K, 1 bar), "동생이 포메이션 엔탈피가 뭐야", "힌트 다 줬어요, 엔탈피는 state function", "문제 주고 계산하라고 하면", "화합물은 원소보다 낮다" 투표, "50도에서 반응하면?" → $\Delta_rC_p\Delta T$, "이 기울기가 뭡니까" → $C_p$. 1111 — "ΔH가 낮아지는 게 자발적이냐 — 그건 아닙니다".</p>
+</div>
