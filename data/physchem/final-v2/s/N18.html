@@ -1,0 +1,106 @@
+<!-- N18 · 5장 단순 혼합물 · 실린더를 천천히 당기면 — bubble point에서 dew point까지, 지렛대 규칙 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>주어진 것</td><td>A, B는 ideal solution. $p_A^*$ = 24 kPa, $p_B^*$ = 8 kPa. 전체 50 mol, 전체 조성 $z_A$ = 0.30. 처음 20 kPa에서 액체만. 등온에서 천천히 감압. 기체는 perfect gas 혼합물, $p_A = y_Ap$</td></tr>
+<tr><td>구할 것</td><td>(a) 첫 기포의 압력과 $y_A$, $y_A$와 $z_A$의 크기 (b) $p$를 $y_A$로 나타내는 식(이슬점 선, dew line), 마지막 방울의 압력과 $x_A$ (c) 12 kPa의 $x_A$, $y_A$, 두 상의 mol 수와 그 속 A의 mol 수, 쓴 규칙 (d) 세 압력의 $x_A$, $y_A$ 비교, $y_A$가 줄어드는 이유, 학생 갑의 말 고치기</td></tr>
+<tr><td>쓰는 식</td><td>Raoult's law $p_A = x_Ap_A^*$, $p_B = (1 - x_A)p_B^*$. Dalton's law $p_A = y_Ap$. 거품점 선(bubble line) $p = p_B^* + (p_A^* - p_B^*)x_A$. 지렛대 규칙(lever rule) $n_\ell(z_A - x_A) = n_g(y_A - z_A)$</td></tr></tbody></table></div>
+
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 560 400" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<defs><marker id="n18m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2430"/></marker><marker id="n18m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#888"/></marker></defs>
+<line x1="70.0" y1="350.0" x2="545.0" y2="350.0" stroke="#1f2430" stroke-width="1.5" marker-end="url(#n18m0)"/>
+<line x1="70.0" y1="350.0" x2="70.0" y2="18.0" stroke="#1f2430" stroke-width="1.5" marker-end="url(#n18m0)"/>
+<text x="78.0" y="24.0" fill="#1f2430">압력 / kPa</text>
+<text x="545.0" y="340.0" fill="#1f2430" font-size="12" text-anchor="end">x<tspan dy="4" font-size="9">A</tspan><tspan dy="-4">, y</tspan><tspan dy="4" font-size="9">A</tspan><tspan dy="-4">, z</tspan><tspan dy="4" font-size="9">A</tspan></text>
+<line x1="66.0" y1="252.8" x2="70.0" y2="252.8" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="256.8" fill="#1f2430" font-size="11" text-anchor="end">8</text>
+<line x1="66.0" y1="228.5" x2="70.0" y2="228.5" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="232.5" fill="#1f2430" font-size="11" text-anchor="end">10</text>
+<line x1="66.0" y1="204.2" x2="70.0" y2="204.2" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="208.2" fill="#1f2430" font-size="11" text-anchor="end">12</text>
+<line x1="66.0" y1="106.9" x2="70.0" y2="106.9" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="110.9" fill="#1f2430" font-size="11" text-anchor="end">20</text>
+<line x1="66.0" y1="58.3" x2="70.0" y2="58.3" stroke="#1f2430" stroke-width="1"/>
+<text x="63.0" y="62.3" fill="#1f2430" font-size="11" text-anchor="end">24</text>
+<path d="M70.0,252.8 L500.0,58.3" fill="none" stroke="#2563a8" stroke-width="2.6"/>
+<path d="M70.0,252.8 L72.2,252.4 L74.3,252.1 L76.5,251.8 L78.6,251.5 L80.8,251.1 L82.9,250.8 L85.0,250.4 L87.2,250.1 L89.3,249.8 L91.5,249.4 L93.7,249.1 L95.8,248.7 L98.0,248.4 L100.1,248.0 L102.2,247.7 L104.4,247.3 L106.6,246.9 L108.7,246.6 L110.8,246.2 L113.0,245.8 L115.2,245.5 L117.3,245.1 L119.5,244.7 L121.6,244.3 L123.8,243.9 L125.9,243.5 L128.1,243.2 L130.2,242.8 L132.3,242.4 L134.5,242.0 L136.7,241.6 L138.8,241.2 L140.9,240.8 L143.1,240.3 L145.2,239.9 L147.4,239.5 L149.6,239.1 L151.7,238.7 L153.9,238.2 L156.0,237.8 L158.1,237.4 L160.3,236.9 L162.4,236.5 L164.6,236.1 L166.8,235.6 L168.9,235.2 L171.1,234.7 L173.2,234.2 L175.3,233.8 L177.5,233.3 L179.7,232.9 L181.8,232.4 L183.9,231.9 L186.1,231.4 L188.2,230.9 L190.4,230.5 L192.5,230.0 L194.7,229.5 L196.8,229.0 L199.0,228.5 L201.2,228.0 L203.3,227.4 L205.4,226.9 L207.6,226.4 L209.8,225.9 L211.9,225.3 L214.1,224.8 L216.2,224.3 L218.3,223.7 L220.5,223.2 L222.7,222.6 L224.8,222.1 L226.9,221.5 L229.1,220.9 L231.2,220.4 L233.4,219.8 L235.6,219.2 L237.7,218.6 L239.8,218.0 L242.0,217.4 L244.2,216.8 L246.3,216.2 L248.4,215.6 L250.6,215.0 L252.8,214.3 L254.9,213.7 L257.1,213.1 L259.2,212.4 L261.4,211.8 L263.5,211.1 L265.6,210.4 L267.8,209.8 L270.0,209.1 L272.1,208.4 L274.2,207.7 L276.4,207.0 L278.5,206.3 L280.7,205.6 L282.9,204.9 L285.0,204.2 L287.1,203.4 L289.3,202.7 L291.5,201.9 L293.6,201.2 L295.8,200.4 L297.9,199.6 L300.1,198.9 L302.2,198.1 L304.4,197.3 L306.5,196.5 L308.7,195.7 L310.8,194.8 L312.9,194.0 L315.1,193.2 L317.2,192.3 L319.4,191.5 L321.5,190.6 L323.7,189.7 L325.9,188.8 L328.0,187.9 L330.1,187.0 L332.3,186.1 L334.4,185.2 L336.6,184.3 L338.8,183.3 L340.9,182.4 L343.1,181.4 L345.2,180.4 L347.4,179.4 L349.5,178.4 L351.7,177.4 L353.8,176.4 L355.9,175.3 L358.1,174.3 L360.2,173.2 L362.4,172.1 L364.6,171.0 L366.7,169.9 L368.8,168.8 L371.0,167.7 L373.1,166.5 L375.3,165.4 L377.4,164.2 L379.6,163.0 L381.8,161.8 L383.9,160.6 L386.1,159.4 L388.2,158.1 L390.4,156.8 L392.5,155.5 L394.6,154.2 L396.8,152.9 L398.9,151.6 L401.1,150.2 L403.2,148.8 L405.4,147.4 L407.6,146.0 L409.7,144.6 L411.9,143.1 L414.0,141.6 L416.2,140.1 L418.3,138.6 L420.4,137.1 L422.6,135.5 L424.8,133.9 L426.9,132.3 L429.1,130.7 L431.2,129.0 L433.3,127.3 L435.5,125.6 L437.6,123.9 L439.8,122.1 L441.9,120.3 L444.1,118.5 L446.2,116.6 L448.4,114.8 L450.6,112.9 L452.7,110.9 L454.9,108.9 L457.0,106.9 L459.2,104.9 L461.3,102.8 L463.4,100.7 L465.6,98.5 L467.8,96.4 L469.9,94.1 L472.1,91.9 L474.2,89.6 L476.3,87.2 L478.5,84.8 L480.6,82.4 L482.8,79.9 L484.9,77.4 L487.1,74.8 L489.2,72.2 L491.4,69.5 L493.6,66.8 L495.7,64.0 L497.9,61.2 L500.0,58.3" fill="none" stroke="#c0392b" stroke-width="2.6"/>
+<line x1="199.0" y1="106.9" x2="199.0" y2="264.9" stroke="#888" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#n18m1)"/>
+<circle cx="199.0" cy="106.9" r="3.5" fill="#1f2430" stroke="#1f2430" stroke-width="1.5"/>
+<text x="191.0" y="110.9" fill="#1f2430" font-size="11" text-anchor="end">20 kPa, 액체만</text>
+<line x1="199.0" y1="194.4" x2="311.9" y2="194.4" stroke="#888" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="199.0" cy="194.4" r="4" fill="#2563a8" stroke="#2563a8" stroke-width="1.5"/>
+<circle cx="311.9" cy="194.4" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/>
+<line x1="177.5" y1="204.2" x2="285.0" y2="204.2" stroke="#1f2430" stroke-width="2.0"/>
+<circle cx="177.5" cy="204.2" r="4" fill="#2563a8" stroke="#2563a8" stroke-width="1.5"/>
+<circle cx="285.0" cy="204.2" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/>
+<line x1="123.8" y1="228.5" x2="199.0" y2="228.5" stroke="#888" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="123.8" cy="228.5" r="4" fill="#2563a8" stroke="#2563a8" stroke-width="1.5"/>
+<circle cx="199.0" cy="228.5" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/>
+<circle cx="199.0" cy="204.2" r="3" fill="#ffffff" stroke="#1f2430" stroke-width="1.5"/>
+<text x="319.9" y="197.4" fill="#c0392b" font-size="11">(a) 12.8 kPa, 첫 기포 y<tspan dy="4" font-size="8">A</tspan><tspan dy="-4"> = 9/16</tspan></text>
+<text x="291.0" y="221.2" fill="#1f2430" font-size="11">(c) 12 kPa: x<tspan dy="4" font-size="8">A</tspan><tspan dy="-4"> = 0.25, y</tspan><tspan dy="4" font-size="8">A</tspan><tspan dy="-4"> = 0.50</tspan></text>
+<text x="207.0" y="244.5" fill="#1f2430" font-size="11">(b) 10 kPa: 마지막 방울 x<tspan dy="4" font-size="8">A</tspan><tspan dy="-4"> = 1/8</tspan></text>
+<text x="117.8" y="232.5" fill="#2563a8" font-size="11" text-anchor="end">1/8</text>
+<text x="171.5" y="208.2" fill="#2563a8" font-size="11" text-anchor="end">0.25</text>
+<text x="188.2" y="218.2" fill="#1f2430" font-size="10" text-anchor="middle">0.05</text>
+<text x="242.0" y="218.2" fill="#1f2430" font-size="10" text-anchor="middle">0.20</text>
+<text x="414.0" y="87.2" fill="#2563a8" font-size="12" text-anchor="end">bubble line p = 8 + 16x<tspan dy="4" font-size="9">A</tspan></text>
+<text x="495.7" y="277.1" fill="#c0392b" font-size="12" text-anchor="end">dew line p = 192/(24 − 16y<tspan dy="4" font-size="9">A</tspan><tspan dy="-4">)</tspan></text>
+<text x="121.6" y="82.6" fill="#1f2430" font-size="14">액체</text>
+<text x="263.5" y="313.5" fill="#1f2430" font-size="14">기체</text>
+<text x="353.8" y="155.5" fill="#1f2430" font-size="12" text-anchor="middle">액체 + 기체</text>
+<line x1="70.0" y1="350.0" x2="70.0" y2="354.0" stroke="#1f2430" stroke-width="1"/>
+<text x="70.0" y="366.0" fill="#1f2430" font-size="11" text-anchor="middle">0</text>
+<line x1="199.0" y1="350.0" x2="199.0" y2="354.0" stroke="#1f2430" stroke-width="1"/>
+<text x="199.0" y="366.0" fill="#1f2430" font-size="11" text-anchor="middle">0.3</text>
+<line x1="285.0" y1="350.0" x2="285.0" y2="354.0" stroke="#1f2430" stroke-width="1"/>
+<text x="285.0" y="366.0" fill="#1f2430" font-size="11" text-anchor="middle">0.5</text>
+<line x1="500.0" y1="350.0" x2="500.0" y2="354.0" stroke="#1f2430" stroke-width="1"/>
+<text x="500.0" y="366.0" fill="#1f2430" font-size="11" text-anchor="middle">1</text>
+</svg>
+<figcaption>가로축 A의 mole fraction(0~1), 세로축 압력/kPa. 파랑은 거품점 선 $p = 8 + 16x_A$(직선, 8 → 24), 빨강은 이슬점 선 $p = 192/(24 - 16y_A)$(아래로 볼록한 곡선, 8 → 24). 위가 액체, 아래가 기체, 두 선 사이가 액체 + 기체. 회색 점선 화살표는 계의 경로($z_A$ = 0.30, 20 kPa에서 아래로). 세 가로선은 tie-line: 12.8 kPa(첫 기포), 12 kPa(검정, 지렛대의 팔 0.05와 0.20), 10 kPa(마지막 방울). 파란 점은 그 압력의 액체 조성, 빨간 점은 기체 조성, 흰 점은 계 전체의 조성이다.</figcaption>
+</figure>
+
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>선 두 개 세우기.</b> 거품점 선(액체 조성과 압력):
+$$p = p_B^* + (p_A^* - p_B^*)x_A = 8 + (24 - 8)x_A = 8 + 16x_A\ \text{kPa}$$
+기체 조성은 Dalton과 Raoult를 이어 $y_A = \dfrac{p_A}{p} = \dfrac{x_Ap_A^*}{p} = \dfrac{24x_A}{8 + 16x_A} = \dfrac{3x_A}{1 + 2x_A}$.</li>
+<li><b>(a) 첫 기포.</b> 압력을 낮추다 처음 기포가 생기는 순간, 기체는 아직 거의 없으므로 액체의 조성은 처음 그대로 $x_A = z_A$ = 0.30이다.
+$$p = 8 + 16\times0.30 = 8 + 4.8 = 12.8\ \text{kPa}$$
+$$y_A = \frac{x_Ap_A^*}{p} = \frac{0.30\times24}{12.8} = \frac{7.2}{12.8} = \frac{72}{128} = \frac{9}{16} \approx 0.56$$
+(72와 128을 8로 나누면 9/16, 9 ÷ 16 = 0.5625) <b>$y_A$ &gt; $z_A$</b>: A의 vapour pressure(24 kPa)가 B(8 kPa)보다 커서 A가 기체로 더 잘 나가기 때문이다.</li>
+<li><b>(b) $p$를 $y_A$로.</b> 1단계의 $y_A$ 식을 $x_A$에 대해 푼다.
+$$y_A\left[p_B^* + (p_A^* - p_B^*)x_A\right] = x_Ap_A^* \;\Rightarrow\; p_B^*y_A = x_A\left[p_A^* - (p_A^* - p_B^*)y_A\right]$$
+$$x_A = \frac{p_B^*y_A}{p_A^* + (p_B^* - p_A^*)y_A}$$
+이것을 $p = p_B^* + (p_A^* - p_B^*)x_A$에 넣고 통분하면
+$$p = \frac{p_B^*\left[p_A^* + (p_B^* - p_A^*)y_A\right] + (p_A^* - p_B^*)p_B^*y_A}{p_A^* + (p_B^* - p_A^*)y_A} = \frac{p_A^*p_B^*}{p_A^* + (p_B^* - p_A^*)y_A}$$
+(분자에서 $p_B^*(p_B^* - p_A^*)y_A$와 $(p_A^* - p_B^*)p_B^*y_A$가 지워져 $p_A^*p_B^*$만 남는다.) 숫자를 넣으면
+$$p = \frac{24\times8}{24 + (8 - 24)y_A} = \frac{192}{24 - 16y_A}\ \text{kPa}$$
+검산: $y_A$ = 0이면 192/24 = 8 = $p_B^*$, $y_A$ = 1이면 192/8 = 24 = $p_A^*$. (a)의 $y_A$ = 9/16을 넣으면 $16\times9/16$ = 9, 192/(24 − 9) = 192/15 = 12.8 kPa로 (a)와 같다.</li>
+<li><b>(b) 마지막 방울.</b> 액체가 마지막 한 방울만 남으면 물질은 거의 모두 기체에 있으므로 기체의 조성이 계 전체와 같다: $y_A = z_A$ = 0.30.
+$$p = \frac{192}{24 - 16\times0.30} = \frac{192}{24 - 4.8} = \frac{192}{19.2} = 10\ \text{kPa}$$
+$$x_A = \frac{y_Ap}{p_A^*} = \frac{0.30\times10}{24} = \frac{3}{24} = \frac{1}{8} = 0.125$$
+검산: 거품점 선에 넣으면 $8 + 16\times\frac{1}{8} = 8 + 2 = 10$ kPa로 같다.</li>
+<li><b>(c) 12 kPa의 두 조성.</b> 같은 압력에서 액체는 거품점 선 위에, 기체는 이슬점 선 위에 있다.
+$$12 = 8 + 16x_A \;\Rightarrow\; 16x_A = 4 \;\Rightarrow\; x_A = 0.25$$
+$$y_A = \frac{0.25\times24}{12} = \frac{6}{12} = 0.50$$
+검산: $192/(24 - 16\times0.50) = 192/16 = 12$ kPa.</li>
+<li><b>(c) 두 상의 mol 수 — 지렛대 규칙.</b> 계 전체의 점($z_A$ = 0.30)에서 tie-line의 두 끝까지의 길이가 지렛대의 팔이다. 액체 쪽 팔은 $z_A - x_A$ = 0.30 − 0.25 = 0.05, 기체 쪽 팔은 $y_A - z_A$ = 0.50 − 0.30 = 0.20.
+$$n_\ell(z_A - x_A) = n_g(y_A - z_A) \;\Rightarrow\; n_\ell\times0.05 = n_g\times0.20 \;\Rightarrow\; n_\ell = 4n_g$$
+$n_\ell + n_g$ = 50이므로 $5n_g$ = 50, <b>$n_g$ = 10 mol, $n_\ell$ = 40 mol</b>. 짧은 팔(0.05) 쪽의 상(액체)이 많다 — 계의 점이 액체 조성에 가까이 있기 때문이다.<br>
+A의 mol 수: 액체 $40\times0.25$ = <b>10 mol</b>, 기체 $10\times0.50$ = <b>5 mol</b>. 합 15 mol = $50\times0.30$으로 처음 넣은 A와 같다.<br>
+(지렛대 규칙은 A의 물질 수지에서 나온다: $n_\ell x_A + n_gy_A = (n_\ell + n_g)z_A$를 정리하면 $n_\ell(z_A - x_A) = n_g(y_A - z_A)$. 위 15 mol 검산이 바로 이 식이다.)</li>
+<li><b>(d) 크기 비교.</b> 세 압력은 12.8(a) &gt; 12(c) &gt; 10(b) kPa 순서로 감압된다.
+<ul><li>$x_A$: 0.30 &gt; 0.25 &gt; 0.125</li>
+<li>$y_A$: 9/16(≈ 0.56) &gt; 0.50 &gt; 0.30</li></ul>
+둘 다 감압이 진행될수록 줄어든다.</li>
+<li><b>(d) $y_A$가 줄어드는 이유.</b> 어느 압력에서든 기체는 같은 압력의 액체보다 A가 많다($y_A &gt; x_A$). 그런데 A가 먼저 기체로 빠져나가므로 남은 액체는 점점 B 쪽으로 간다($x_A$ 감소). 그 액체와 평형인 기체도 B가 많아진다. 게다가 감압할수록 기화가 진행되어 B까지 기체로 들어오고, 마지막에는 모든 물질이 기체가 되므로 기체의 조성은 계 전체의 0.30까지 내려온다. "A가 잘 나간다"는 같은 순간의 $y_A$와 $x_A$의 비교이지, 시간에 따라 $y_A$가 커진다는 뜻이 아니다.</li>
+<li><b>(d) 학생 갑.</b> 틀린 곳: "조성이 0.30인 액체와 기체". 두 선 사이의 점 $z_A$ = 0.30은 <b>계 전체의 조성</b>일 뿐, 어느 상의 조성도 아니다. 12 kPa에서 실린더 안에는 tie-line의 두 끝에 있는 <b>$x_A$ = 0.25인 액체 40 mol</b>과 <b>$y_A$ = 0.50인 기체 10 mol</b>이 있다. 두 상을 합쳐야 0.30이 된다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) <b>12.8 kPa</b>, $y_A$ = <b>9/16 ≈ 0.56</b> &gt; $z_A$ — A의 $p^*$가 커서 기체로 더 잘 나간다. (b) <b>$p = p_A^*p_B^*/[p_A^* + (p_B^* - p_A^*)y_A] = 192/(24 - 16y_A)$ kPa</b>. 마지막 방울은 $y_A = z_A$ = 0.30일 때 <b>10 kPa</b>, 그 방울의 $x_A$ = <b>1/8</b>. (c) <b>$x_A$ = 0.25, $y_A$ = 0.50</b>. 지렛대 규칙 $n_\ell(z_A - x_A) = n_g(y_A - z_A)$로 $n_\ell : n_g$ = 0.20 : 0.05 = 4 : 1 → <b>액체 40 mol, 기체 10 mol</b>. A는 <b>액체 10 mol, 기체 5 mol</b>(합 15 = 50 × 0.30). (d) $x_A$: 0.30 &gt; 0.25 &gt; 0.125, $y_A$: 9/16 &gt; 0.50 &gt; 0.30. A가 먼저 빠져 액체가 B 쪽으로 가고 그 액체와 평형인 기체도 B가 늘며, 끝에는 모두 기체가 되어 $y_A$가 $z_A$까지 내려온다. 갑: 0.30은 계 전체의 조성이고, 실제로는 $x_A$ = 0.25인 액체 40 mol과 $y_A$ = 0.50인 기체 10 mol이 tie-line의 두 끝에 있다.</p>
+
+<div class="box note"><span class="bl">점검</span>
+<p>지렛대의 팔과 상을 반대로 짝지어 "액체 10 mol, 기체 40 mol"로 쓰기 쉽다. 팔 0.05는 액체 쪽 길이지만 곱하는 것은 액체의 mol 수다($n_\ell\times0.05$). 짝을 헷갈렸으면 A의 mol 수로 검산한다: 반대로 짝지으면 $10\times0.25 + 40\times0.50$ = 22.5 mol이 되어 처음의 15 mol과 맞지 않는다. 마지막 방울에서 $x_A = z_A$로, 첫 기포에서 $y_A = z_A$로 놓는 것도 흔한 실수다. 처음에는 액체가 계 전체이고, 끝에는 기체가 계 전체다. 이 문항의 (a)는 N14(b)의 한 점 계산과 같은 종류다.</p></div>
+<p class="lect-note">관련 강의: 1207 사전학습 영상 — $y_A$ 식에서 $x_A$를 없애 이슬점 선 $p = p_A^*p_B^*/[p_A^* + (p_B^* - p_A^*)y_A]$를 유도(아래로 볼록), 실린더를 당기는 등온 감압의 다섯 단계(액체 → 첫 기포 → 두 상 → 마지막 방울 → 기체)와 $x_A$, $y_A$의 크기 비교(끝에 $y_A = z_A$), "두 선 사이 공간은 한 상의 조성으로는 의미가 없고 선이 의미 있다", tie-line과 lever rule로 각 상의 mol 수와 A의 mol 수.</p>
+</div>

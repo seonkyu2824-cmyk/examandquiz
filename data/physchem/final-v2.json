@@ -1,9 +1,9 @@
 {
   "id": "final-v2",
   "subject": "physchem",
-  "title": "기말 대비 예상 문제 v2 — 17문항 (열화학 1 · 3장 6 · 3·4장 연결 3 · 4장 3 · 5장 4)",
+  "title": "기말 대비 예상 문제 v2 — 19문항 (열화학 1 · 3장 6 · 3·4장 연결 3 · 4장 3 · 5장 6)",
   "verified": true,
-  "note": "물리화학팀이 출제한 예상 문제입니다. 각 20점, 소문항 4~5개로 실제 시험의 한 문항보다 큽니다. 범위는 10/26~12/2 강의이고 12/7 강의분은 들어 있지 않습니다. 시험은 12/14(월) 16:35~17:45, 70분, 계산기를 쓸 수 없습니다. 70분 모의로 풀 때는 N16 · N04 · N02 · N01 · N17 · N09 · N10 · N12 · N13 · N14 10문항을 고릅니다. 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "note": "물리화학팀이 출제한 예상 문제입니다. 각 20점, 소문항 4~5개로 실제 시험의 한 문항보다 큽니다. 범위는 10/26 열화학 ~ 12/7 강의(5장)이고, 6장 화학 평형은 12/7에 도입만 되어 문항이 없습니다. 시험은 12/14(월) 16:35~17:45, 70분, 계산기를 쓸 수 없습니다. 70분 모의로 풀 때는 N16 · N04 · N02 · N01 · N17 · N09 · N10 · N12 · N13 · N18 10문항을 고릅니다. 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
   "format": "html",
   "base": "data/physchem/final-v2/",
   "source": {
@@ -202,7 +202,7 @@
       "chapter": 5,
       "area": "5장 두 성분 liquid–vapour 평형",
       "points": 20,
-      "mock10": true,
+      "mock10": false,
       "bodyFile": "q/N14.html",
       "solutionFile": "s/N14.html"
     },
@@ -247,6 +247,34 @@
       "mock10": true,
       "bodyFile": "q/N17.html",
       "solutionFile": "s/N17.html"
+    },
+    {
+      "no": 18,
+      "id": "N18",
+      "type": "essay",
+      "label": "N18",
+      "topic": "실린더를 천천히 당기면 — bubble point에서 dew point까지, 지렛대 규칙 (1207)",
+      "exam": null,
+      "chapter": 5,
+      "area": "5장 두 성분 liquid–vapour 평형",
+      "points": 20,
+      "mock10": true,
+      "bodyFile": "q/N18.html",
+      "solutionFile": "s/N18.html"
+    },
+    {
+      "no": 19,
+      "id": "N19",
+      "type": "essay",
+      "label": "N19",
+      "topic": "섞을 때 열을 흡수하는 두 액체 — 아무리 증류해도 순수한 A가 위로 나오지 않는 이유 (1207)",
+      "exam": null,
+      "chapter": 5,
+      "area": "5장 non-ideal solution과 증류",
+      "points": 20,
+      "mock10": false,
+      "bodyFile": "q/N19.html",
+      "solutionFile": "s/N19.html"
     }
   ]
 }
