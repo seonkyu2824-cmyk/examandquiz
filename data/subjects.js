@@ -6,7 +6,7 @@ window.EXAM_SUBJECTS = [
       count: 19, verified: true,
       note: "물리화학팀이 출제한 예상 문제입니다. 각 20점, 범위 10/26 열화학~12/7 강의(5장). 6장 화학 평형은 문항이 없습니다. 70분 모의용 10문항: N16 · N04 · N02 · N01 · N17 · N09 · N10 · N12 · N13 · N18. 스스로 푼 뒤 풀이를 펼쳐 봅니다." }
   ] },
-  { id: "thermofluid", name: "열유체역학개론", examDate: null, sets: [
+  { id: "thermofluid", name: "열유체역학개론", examDate: "2026-12-16", sets: [
     { id: "fluid31", title: "유체 31문항 (기출 11 + 교재 지정 20)", group: "기말 대비",
       count: 31, verified: true,
       note: "White 유체역학 1장 7문항, 3장 24문항. 2023~2025 기말 기출 11문항 포함. 문제는 영어 원문이고, 한국어 번역은 풀이를 열면 보입니다. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." },
