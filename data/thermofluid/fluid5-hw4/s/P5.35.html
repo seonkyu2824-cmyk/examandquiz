@@ -5,7 +5,7 @@
 <div class="tbl-wrap"><table class="gv">
 <tbody><tr><td>주어진 것</td><td>토크 $M$이 반지름 $R$, 회전 속도 $\Omega$, 점성계수 $\mu$, 원뿔 각 $\theta$의 함수다. $M = fcn(R, \Omega, \mu, \theta)$. 숫자는 없다.</td></tr>
 <tr><td>구할 것</td><td>(1) 무차원 꼴의 관계식, (2) $M \propto \theta$일 때 간단해진 꼴</td></tr>
-<tr><td>쓰는 식</td><td>파이 정리 $k = n - j$(§53 식 53.1)와 그 절차(§53), 반복 변수 고르기(§54), 지수 연립(§55, §56), 점성계수를 반복 변수로 쓰기(§57 예제 5.4), 이미 무차원인 변수는 그대로 $\Pi$가 된다(§59 예제 5.6)</td></tr></tbody></table></div>
+<tr><td>쓰는 식</td><td>파이 정리 $k = n - j$(§53 식 53.1)와 그 절차(§53), 반복 변수 고르기(§54), 지수 연립(§55, §56), 점성계수를 반복 변수로 쓰기(§57 예제 5.4), 이미 무차원인 변수는 그대로 $\Pi$가 된다(§59 예제 5.6), Ipsen의 단계별 방법(§58, §59 예제 5.6)</td></tr></tbody></table></div>
 
 <div class="psol"><p class="sl">풀이 그림</p>
 <figure class="sv">
@@ -79,6 +79,20 @@ $$f(\theta) = C\theta \quad\Rightarrow\quad \frac{M}{\mu\Omega R^3} = C\theta \q
 $C$는 차원이 없는 상수이고 실험이나 이론으로 정한다. 함수 하나를 몰랐던 문제가 상수 하나를 정하는 문제로 바뀐다.</li>
 </ol>
 <p class="ans"><b>답</b> $n = 5$, $j = 3$, $k = 2$. 반복 변수 $R$, $\Omega$, $\mu$. $\Pi_1 = \dfrac{M}{\mu\Omega R^3}$ ($a = -3$, $b = -1$, $c = -1$), $\Pi_2 = \theta$. 관계식은 $\dfrac{M}{\mu\Omega R^3} = f(\theta)$이다. $M$이 $\theta$에 비례하면 $M = C\,\mu\Omega R^3\theta$ ($C$는 무차원 상수)로 간단해진다.</p>
+
+<div class="box note"><span class="bl">Ipsen 방법으로 풀면</span>
+<p>§58처럼 변수 아래에 차원을 적고, 질량, 시간, 길이 순으로 하나씩 지운다. 나누는 데 쓴 변수는 괄호에서 뺀다.</p>
+<div class="tbl-wrap"><table>
+<thead><tr><th>단계</th><th>함수</th><th>각 묶음의 차원(왼쪽부터)</th><th>뺀 변수</th></tr></thead>
+<tbody><tr><td>처음</td><td>$M = fcn(R,\ \Omega,\ \mu,\ \theta)$</td><td>$\{ML^2T^{-2}\}$, $\{L\}$, $\{T^{-1}\}$, $\{ML^{-1}T^{-1}\}$, $\{1\}$</td><td>-</td></tr>
+<tr><td>$\mu$로 나눔(질량)</td><td>$\dfrac{M}{\mu} = fcn(R,\ \Omega,\ \theta)$</td><td>$\{L^3T^{-1}\}$, $\{L\}$, $\{T^{-1}\}$, $\{1\}$</td><td>$\mu$</td></tr>
+<tr><td>$\Omega$로 나눔(시간)</td><td>$\dfrac{M}{\mu\Omega} = fcn(R,\ \theta)$</td><td>$\{L^3\}$, $\{L\}$, $\{1\}$</td><td>$\Omega$</td></tr>
+<tr><td>$R$로 나눔(길이)</td><td>$\dfrac{M}{\mu\Omega R^3} = fcn(\theta)$</td><td>$\{1\}$, $\{1\}$</td><td>$R$</td></tr></tbody></table></div>
+<p><b>질량.</b> 밀도 $\rho$가 없으므로 질량은 $\mu$로 지운다. 질량을 가진 것은 $M$과 $\mu$뿐이고 $M$이 $M$의 1승이라 $\mu$로 한 번 나눈다. $\{ML^2T^{-2}\}/\{ML^{-1}T^{-1}\} = \{L^3T^{-1}\}$이다.</p>
+<p><b>시간.</b> $M/\mu$에 $T^{-1}$이 남았으므로 $\Omega$($T^{-1}$)로 한 번 나눈다. $R$에는 시간이 없어 그대로 둔다.</p>
+<p><b>길이.</b> $M/(\mu\Omega)$가 $\{L^3\}$이므로 $R^3$으로 나눈다. $\theta$는 처음부터 차원이 없으므로 세 단계 내내 건드리지 않는다(§59의 $\alpha$, $k$와 같다).</p>
+$$\frac{M}{\mu\Omega R^3} = fcn(\theta)$$
+<p>본문 답과 같은 묶음이다. 이 문제는 나눌 수 있는 변수가 단계마다 하나뿐이라 누가 풀어도 이 꼴이 나온다.</p></div>
 
 <div class="box note"><span class="bl">다른 꼴 — 반복 변수를 바꿀 수 있는가</span>
 <p>이 문제는 반복 변수를 다르게 고를 여지가 없다. 질량을 가진 변수가 $M$과 $\mu$뿐이고 $M$은 출력이므로 $\mu$는 반드시 들어간다. 시간은 $\Omega$, 길이는 $R$만 가지고 있다. 그래서 누가 풀어도 $\Pi_1 = M/(\mu\Omega R^3)$이 나온다. 다만 역수 $\mu\Omega R^3/M$으로 써도 같은 정보다(§55 “역수로 들어갔죠? 상관없어요”).</p></div>

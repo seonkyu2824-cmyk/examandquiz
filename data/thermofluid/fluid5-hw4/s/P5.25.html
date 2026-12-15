@@ -5,7 +5,7 @@
 <div class="tbl-wrap"><table class="gv">
 <tbody><tr><td>주어진 것</td><td>추력 $F$가 지름 $D$, 각속도 $\Omega$, 전진 속도 $V$, 밀도 $\rho$, 점성계수 $\mu$의 함수다. $F = fcn(D, \Omega, V, \rho, \mu)$. 숫자는 없다.</td></tr>
 <tr><td>구할 것</td><td>이 관계를 무차원 묶음($\Pi$)으로 쓴 함수</td></tr>
-<tr><td>쓰는 식</td><td>파이 정리 $k = n - j$(§53 식 53.1)와 그 절차(§53), 반복 변수 고르기(§54), 지수 연립으로 $\Pi$ 만들기와 회전 기계의 반복 변수 $D$, $\rho$, $\Omega$(§56 예제 5.3)</td></tr></tbody></table></div>
+<tr><td>쓰는 식</td><td>파이 정리 $k = n - j$(§53 식 53.1)와 그 절차(§53), 반복 변수 고르기(§54), 지수 연립으로 $\Pi$ 만들기와 회전 기계의 반복 변수 $D$, $\rho$, $\Omega$(§56 예제 5.3), Ipsen의 단계별 방법(§58, §59 예제 5.6)</td></tr></tbody></table></div>
 
 <div class="psol"><p class="sl">풀이 그림</p>
 <figure class="sv">
@@ -85,6 +85,20 @@ $$\Pi_1 = \frac{\{MLT^{-2}\}}{\{ML^{-3}\}\{T^{-2}\}\{L^4\}} = \{1\}, \qquad \Pi_
 $$\frac{F}{\rho\Omega^2D^4} = f\left(\frac{V}{\Omega D},\ \frac{\mu}{\rho\Omega D^2}\right)$$</li>
 </ol>
 <p class="ans"><b>답</b> $n = 6$, $j = 3$, $k = 3$. 반복 변수 $D$, $\rho$, $\Omega$. $\Pi_1 = \dfrac{F}{\rho\Omega^2D^4}$ ($a = -4$, $b = -2$, $c = -1$), $\Pi_2 = \dfrac{V}{\Omega D}$ ($a = -1$, $b = -1$, $c = 0$), $\Pi_3 = \dfrac{\mu}{\rho\Omega D^2}$ ($a = -2$, $b = -1$, $c = -1$). 관계식은 $\dfrac{F}{\rho\Omega^2D^4} = f\left(\dfrac{V}{\Omega D},\ \dfrac{\mu}{\rho\Omega D^2}\right)$이다.</p>
+
+<div class="box note"><span class="bl">Ipsen 방법으로 풀면</span>
+<p>§58처럼 변수 아래에 차원을 적고, 질량, 시간, 길이 순으로 하나씩 지운다. 나누는 데 쓴 변수는 괄호에서 뺀다.</p>
+<div class="tbl-wrap"><table>
+<thead><tr><th>단계</th><th>함수</th><th>각 묶음의 차원(왼쪽부터)</th><th>뺀 변수</th></tr></thead>
+<tbody><tr><td>처음</td><td>$F = fcn(D,\ \Omega,\ V,\ \rho,\ \mu)$</td><td>$\{MLT^{-2}\}$, $\{L\}$, $\{T^{-1}\}$, $\{LT^{-1}\}$, $\{ML^{-3}\}$, $\{ML^{-1}T^{-1}\}$</td><td>-</td></tr>
+<tr><td>$\rho$로 나눔(질량)</td><td>$\dfrac{F}{\rho} = fcn\left(D,\ \Omega,\ V,\ \dfrac{\mu}{\rho}\right)$</td><td>$\{L^4T^{-2}\}$, $\{L\}$, $\{T^{-1}\}$, $\{LT^{-1}\}$, $\{L^2T^{-1}\}$</td><td>$\rho$</td></tr>
+<tr><td>$\Omega$로 나눔(시간)</td><td>$\dfrac{F}{\rho\Omega^2} = fcn\left(D,\ \dfrac{V}{\Omega},\ \dfrac{\mu}{\rho\Omega}\right)$</td><td>$\{L^4\}$, $\{L\}$, $\{L\}$, $\{L^2\}$</td><td>$\Omega$</td></tr>
+<tr><td>$D$로 나눔(길이)</td><td>$\dfrac{F}{\rho\Omega^2D^4} = fcn\left(\dfrac{V}{\Omega D},\ \dfrac{\mu}{\rho\Omega D^2}\right)$</td><td>$\{1\}$, $\{1\}$, $\{1\}$</td><td>$D$</td></tr></tbody></table></div>
+<p><b>질량.</b> 질량을 가진 것은 $F$, $\rho$, $\mu$다. $F$와 $\mu$가 둘 다 $M$의 1승이라 $\rho$로 한 번씩 나눈다(§58과 같다). $D$, $\Omega$, $V$는 질량이 없어 그대로 둔다.</p>
+<p><b>시간.</b> 본문처럼 회전 기계의 시간 척도 $\Omega$($T^{-1}$)로 지운다. $F/\rho$는 $T^{-2}$라 $\Omega^2$으로, $V$와 $\mu/\rho$는 $T^{-1}$이라 $\Omega$로 한 번 나눈다. 지수를 보고 거듭제곱을 정한다.</p>
+<p><b>길이.</b> 남은 $\{L^4\}$, $\{L\}$, $\{L^2\}$을 각각 $D^4$, $D$, $D^2$으로 나눈다.</p>
+$$\frac{F}{\rho\Omega^2D^4} = fcn\left(\frac{V}{\Omega D},\ \frac{\mu}{\rho\Omega D^2}\right)$$
+<p>본문 답과 같은 세 묶음이다. 나누는 변수를 $\rho$, $\Omega$, $D$로 고른 것이 본문의 반복 변수와 같기 때문이다. 시간을 $\Omega$ 대신 $V$로 지우면 아래 “다른 꼴”의 묶음이 나온다.</p></div>
 
 <div class="box note"><span class="bl">다른 꼴 — 반복 변수 D, ρ, V</span>
 <p>§54 규칙 4의 “밀도, 길이, 속도”를 따라 $\Omega$ 대신 $V$를 반복 변수로 고를 수도 있다. 같은 지수 연립으로 다음을 얻는다.

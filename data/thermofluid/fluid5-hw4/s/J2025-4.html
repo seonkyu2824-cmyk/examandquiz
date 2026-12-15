@@ -7,7 +7,7 @@ $$\Omega = fcn\left(D,\ V,\ \rho,\ \frac{H}{L},\ N\right)$$
 <div class="tbl-wrap"><table class="gv">
 <tbody><tr><td>주어진 것</td><td>풍차의 각속도 $\Omega$가 지름 $D$, 바람 속도 $V$, 공기 밀도 $\rho$, 높이 비 $H/L$, 날개 수 $N$의 함수다. 점성 효과 무시. (배점 5점)</td></tr>
 <tr><td>구할 것</td><td>알맞은 파이 그룹들, 그리고 그것으로 다시 쓴 무차원 함수</td></tr>
-<tr><td>쓰는 식</td><td>파이 정리 $k = n - j$(§53 식 53.1)와 그 절차(§53), 반복 변수 고르기(§54), 지수 연립으로 $\Pi$ 만들기(§56 예제 5.3), 이미 무차원인 변수는 그대로 $\Pi$가 된다(§59 예제 5.6)</td></tr></tbody></table></div>
+<tr><td>쓰는 식</td><td>파이 정리 $k = n - j$(§53 식 53.1)와 그 절차(§53), 반복 변수 고르기(§54), 지수 연립으로 $\Pi$ 만들기(§56 예제 5.3), 이미 무차원인 변수는 그대로 $\Pi$가 된다(§59 예제 5.6), Ipsen의 단계별 방법(§58, §59 예제 5.6)</td></tr></tbody></table></div>
 
 <div class="psol"><p class="sl">풀이</p>
 <ol class="steps">
@@ -54,6 +54,20 @@ $\Pi_2$, $\Pi_3$은 처음부터 무차원이다.</li>
 $$\frac{\Omega D}{V} = f\left(\frac{H}{L},\ N\right)$$</li>
 </ol>
 <p class="ans"><b>답</b> $n = 6$, $j = 3$, $k = 3$. 반복 변수 $D$, $V$, $\rho$. 파이 그룹은 $\Pi_1 = \dfrac{\Omega D}{V}$ ($a = 1$, $b = -1$, $c = 0$), $\Pi_2 = \dfrac{H}{L}$, $\Pi_3 = N$이고, 관계식은 $\dfrac{\Omega D}{V} = f\left(\dfrac{H}{L},\ N\right)$이다. 밀도 $\rho$는 결과에 들어가지 않는다.</p>
+
+<div class="box note"><span class="bl">Ipsen 방법으로 풀면</span>
+<p>§58처럼 변수 아래에 차원을 적고, 질량, 시간, 길이 순으로 하나씩 지운다. 나누는 데 쓴 변수는 괄호에서 뺀다.</p>
+<div class="tbl-wrap"><table>
+<thead><tr><th>단계</th><th>함수</th><th>각 묶음의 차원(왼쪽부터)</th><th>뺀 변수</th></tr></thead>
+<tbody><tr><td>처음</td><td>$\Omega = fcn\left(D,\ V,\ \rho,\ \dfrac{H}{L},\ N\right)$</td><td>$\{T^{-1}\}$, $\{L\}$, $\{LT^{-1}\}$, $\{ML^{-3}\}$, $\{1\}$, $\{1\}$</td><td>-</td></tr>
+<tr><td>질량(나눌 것이 없음)</td><td>$\Omega = fcn\left(D,\ V,\ \dfrac{H}{L},\ N\right)$</td><td>$\{T^{-1}\}$, $\{L\}$, $\{LT^{-1}\}$, $\{1\}$, $\{1\}$</td><td>$\rho$</td></tr>
+<tr><td>$V$로 나눔(시간)</td><td>$\dfrac{\Omega}{V} = fcn\left(D,\ \dfrac{H}{L},\ N\right)$</td><td>$\{L^{-1}\}$, $\{L\}$, $\{1\}$, $\{1\}$</td><td>$V$</td></tr>
+<tr><td>$D^{-1}$로 나눔(길이)</td><td>$\dfrac{\Omega D}{V} = fcn\left(\dfrac{H}{L},\ N\right)$</td><td>$\{1\}$, $\{1\}$, $\{1\}$</td><td>$D$</td></tr></tbody></table></div>
+<p><b>질량.</b> 질량을 가진 변수는 $\rho$ 하나뿐이다. §58에서는 $\rho$로 $F$와 $\mu$를 나눴지만, 여기서는 $\rho$로 나눌 다른 변수가 없다. 그래서 질량을 지우는 방법은 $\rho$를 빼는 것뿐이고, $\rho$는 결과에 들어가지 못한다. 본문 6–7단계에서 $c = 0$이 나온 것과 같은 이유다. [보충] 이 경우는 강의 예제에 없었다.</p>
+<p><b>시간.</b> 시간을 가진 것은 $\Omega$($T^{-1}$)와 $V$($T^{-1}$)다. $V$로 $\Omega$를 한 번 나눈다. $\{T^{-1}\}/\{LT^{-1}\} = \{L^{-1}\}$이다.</p>
+<p><b>길이.</b> $\Omega/V$가 $\{L^{-1}\}$이므로 $D^{-1}$로 나눈다. 곧 $D$를 곱한다. $H/L$과 $N$은 처음부터 차원이 없으므로 세 단계 내내 건드리지 않는다.</p>
+$$\frac{\Omega D}{V} = fcn\left(\frac{H}{L},\ N\right)$$
+<p>본문 답과 같은 묶음이다. 나누는 변수 $V$, $D$와 뺀 $\rho$가 본문의 반복 변수 $D$, $V$, $\rho$와 같다.</p></div>
 
 <div class="box note"><span class="bl">점검</span>
 <p><b>묶음의 개수.</b> 변수 6개, 차원 3개라 $\Pi$는 3개다. 답에 $\Omega D/V$, $H/L$, $N$ 세 개가 있다. $\rho$가 빠져도 개수는 그대로다. $\rho$는 반복 변수로 쓰였을 뿐 어느 묶음에도 나타나지 않는다.</p>
