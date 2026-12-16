@@ -1,0 +1,12 @@
+<!-- F2021-5 · 2021 기말 #5 (20점, (a) 6/(b) 7/(c) 7) · 개념 빈칸 — 핀치오프 조건, MOSFET 동작 영역, 소스 폴로어의 R_o와 이득 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>MOSFET 동작 영역 정의, 소스 폴로어의 $R_o \approx 1/g_m$, $A_{vo} \approx 1$</td></tr></tbody></table></div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a)</b> 드레인 쪽 채널 깊이가 0이 되는 것은 게이트–드레인 전압이 문턱 전압까지 내려갈 때다: $v_{GD} = V_t$, 곧 $v_{DS} = v_{GS} - V_t = V_{OV}$. 그보다 $v_{DS}$가 크면 핀치오프된 채로 포화 영역에 있다. 따라서 빈칸은 $v_{DS} \ge v_{GS} - V_t$ (경계는 $v_{DS} = v_{GS} - V_t$).</li>
+<li><b>(b)</b> 증폭기는 $i_D$가 $v_{GS}$로만 정해지는 포화(saturation) 영역을 쓴다. 스위치는 꺼진 상태인 차단(cutoff) 영역과 켜진 상태인 트라이오드(triode) 영역을 쓴다.</li>
+<li><b>(c)</b> 소스 폴로어의 출력 저항은 $R_o \approx 1/g_m$($r_o$를 무시하면)로 작다(low). 개방 회로 전압 이득은 $A_{vo} = \dfrac{r_o}{r_o + 1/g_m} \approx 1$이다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $v_{DS} \ge v_{GS} - V_t$ ($v_{GD} \le V_t$) (b) 포화(saturation) / 차단(cutoff), 트라이오드(triode) (c) 작다(low, $\approx 1/g_m$) / 1</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>(b)의 스위치 두 영역은 순서가 바뀌어도 된다.</li></ul>

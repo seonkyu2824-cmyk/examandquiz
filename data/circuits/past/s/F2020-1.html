@@ -1,0 +1,88 @@
+<!-- F2020-1 · 2020 기말 #1 (20점, (a) 10/(b) 10) · 다이오드 VTC — 정전압 모델(분로 다이오드, 직렬 저항에 병렬인 다이오드) — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>다이오드 OFF = 개방, ON = 0.7 V 전지. 분압 $V_O = \dfrac{2}{1+2}V_I$. 켜지는 조건(애노드 − 캐소드 ≥ 켜지는 전압)</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 560 360" style="max-width:560px" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<line x1="40" y1="162.4" x2="548" y2="162.4" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<line x1="238.0" y1="338" x2="238.0" y2="12" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="546" y="154.4" text-anchor="end" font-style="italic">V<tspan dy="4" font-size="10">I</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<text x="246.0" y="22" font-style="italic">V<tspan dy="4" font-size="10">O</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<line x1="50.0" y1="158.4" x2="50.0" y2="166.4" stroke="#1f2430"/>
+<text x="50.0" y="180.4" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−4</text>
+<line x1="144.0" y1="158.4" x2="144.0" y2="166.4" stroke="#1f2430"/>
+<text x="144.0" y="180.4" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−2</text>
+<line x1="336.7" y1="158.4" x2="336.7" y2="166.4" stroke="#1f2430"/>
+<text x="336.7" y="180.4" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">2.1</text>
+<line x1="426.0" y1="158.4" x2="426.0" y2="166.4" stroke="#1f2430"/>
+<text x="426.0" y="180.4" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">4</text>
+<line x1="520.0" y1="158.4" x2="520.0" y2="166.4" stroke="#1f2430"/>
+<text x="520.0" y="180.4" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">6</text>
+<line x1="234.0" y1="271.5" x2="242.0" y2="271.5" stroke="#1f2430"/>
+<text x="230.0" y="275.5" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−2</text>
+<line x1="234.0" y1="216.9" x2="242.0" y2="216.9" stroke="#1f2430"/>
+<text x="230.0" y="220.9" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−1</text>
+<line x1="234.0" y1="86.0" x2="242.0" y2="86.0" stroke="#1f2430"/>
+<text x="230.0" y="90.0" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">1.4</text>
+<line x1="234.0" y1="53.3" x2="242.0" y2="53.3" stroke="#1f2430"/>
+<text x="230.0" y="57.3" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">2</text>
+<line x1="336.7" y1="86.0" x2="336.7" y2="162.4" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="336.7" y1="86.0" x2="238.0" y2="86.0" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<path d="M50.0,307.8 L336.7,86.0 L520.0,86.0" fill="none" stroke="#2563a8" stroke-width="2.6"/>
+<circle cx="336.7" cy="86.0" r="4" fill="#c0392b"/>
+<text x="344.7" y="76.0" text-anchor="start" fill="#c0392b" font-weight="700">(2.1, 1.4)</text>
+<text x="101.7" y="200.5" text-anchor="middle" fill="#2563a8">기울기 2/3</text>
+<text x="454.2" y="61.5" text-anchor="middle" fill="#2563a8">기울기 0</text>
+</svg>
+<figcaption>(a)의 VTC. $V_I \le 2.1$ V에서 기울기 2/3, 그 위에서는 $V_O = 1.4$ V로 고정된다.</figcaption>
+</figure>
+<figure class="sv">
+<svg viewBox="0 0 560 360" style="max-width:560px" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<line x1="40" y1="126.0" x2="548" y2="126.0" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<line x1="363.3" y1="338" x2="363.3" y2="12" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="546" y="118.0" text-anchor="end" font-style="italic">V<tspan dy="4" font-size="10">I</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<text x="371.3" y="22" font-style="italic">V<tspan dy="4" font-size="10">O</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<line x1="50.0" y1="122.0" x2="50.0" y2="130.0" stroke="#1f2430"/>
+<text x="50.0" y="144.0" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−8</text>
+<line x1="128.3" y1="122.0" x2="128.3" y2="130.0" stroke="#1f2430"/>
+<text x="128.3" y="144.0" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−6</text>
+<line x1="198.8" y1="122.0" x2="198.8" y2="130.0" stroke="#1f2430"/>
+<text x="198.8" y="117.0" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−4.2</text>
+<line x1="285.0" y1="122.0" x2="285.0" y2="130.0" stroke="#1f2430"/>
+<text x="285.0" y="144.0" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−2</text>
+<line x1="441.7" y1="122.0" x2="441.7" y2="130.0" stroke="#1f2430"/>
+<text x="441.7" y="144.0" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">2</text>
+<line x1="520.0" y1="122.0" x2="520.0" y2="130.0" stroke="#1f2430"/>
+<text x="520.0" y="144.0" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">4</text>
+<line x1="359.3" y1="297.4" x2="367.3" y2="297.4" stroke="#1f2430"/>
+<text x="355.3" y="301.4" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−6</text>
+<line x1="359.3" y1="240.3" x2="367.3" y2="240.3" stroke="#1f2430"/>
+<text x="355.3" y="244.3" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−4</text>
+<line x1="359.3" y1="206.0" x2="367.3" y2="206.0" stroke="#1f2430"/>
+<text x="371.3" y="210.0" text-anchor="start" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−2.8</text>
+<line x1="359.3" y1="183.1" x2="367.3" y2="183.1" stroke="#1f2430"/>
+<text x="355.3" y="187.1" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−2</text>
+<line x1="359.3" y1="68.9" x2="367.3" y2="68.9" stroke="#1f2430"/>
+<text x="355.3" y="72.9" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">2</text>
+<line x1="198.8" y1="206.0" x2="198.8" y2="126.0" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="198.8" y1="206.0" x2="363.3" y2="206.0" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<path d="M50.0,314.6 L198.8,206.0 L520.0,49.8" fill="none" stroke="#2563a8" stroke-width="2.6"/>
+<circle cx="198.8" cy="206.0" r="4" fill="#c0392b"/>
+<text x="208.8" y="226.0" text-anchor="start" fill="#c0392b" font-weight="700">(−4.2, −2.8)</text>
+<text x="426.0" y="57.4" text-anchor="middle" fill="#2563a8">기울기 2/3</text>
+<text x="89.2" y="240.3" text-anchor="middle" fill="#2563a8">기울기 1</text>
+</svg>
+<figcaption>(b)의 VTC. $V_I \ge -4.2$ V에서 기울기 2/3, 그 아래에서는 기울기 1로 바뀐다(눌리는 것이 아니라 기울기가 커진다).</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 다이오드 OFF 가정.</b> $D_1$, $D_2$가 개방이면 1 kΩ과 2 kΩ의 분압만 남는다. $$V_O = \frac{2}{1+2}V_I = \frac{2}{3}V_I$$</li>
+<li><b>(a) 켜지는 경계.</b> $D_1$, $D_2$는 애노드가 $V_O$ 마디, 캐소드가 접지 쪽이고 둘이 직렬이므로 $V_O \ge 2(0.7) = 1.4$ V일 때 켜진다. $$\frac{2}{3}V_I = 1.4 \;\Rightarrow\; V_I = 2.1\ \text{V}$$</li>
+<li><b>(a) ON 구간.</b> $V_I \ge 2.1$ V이면 두 다이오드가 1.4 V 전지가 되어 $V_O = 1.4$ V로 고정된다(기울기 0). 확인: 다이오드 전류 $= \dfrac{V_I - 1.4}{1} - \dfrac{1.4}{2} \ge 0 \Leftrightarrow V_I \ge 2.1$ V로 가정과 맞는다.</li>
+<li><b>(b) 다이오드 OFF 가정.</b> 이때도 분압 $V_O = \dfrac{2}{3}V_I$이다. $D_3$, $D_4$는 애노드가 $V_O$, 캐소드가 $V_I$ 쪽이므로 켜지는 조건은 $V_O - V_I \ge 1.4$ V다. $$V_O - V_I = -\frac{1}{3}V_I \ge 1.4 \;\Rightarrow\; V_I \le -4.2\ \text{V}$$</li>
+<li><b>(b) ON 구간.</b> $V_I \le -4.2$ V이면 1 kΩ이 1.4 V 전지로 우회되어 $V_O = V_I + 1.4$(기울기 1)이다. 경계에서 $V_O = -2.8$ V. 확인: 다이오드 전류 $= -1.4 - \dfrac{V_I + 1.4}{2} \ge 0 \Leftrightarrow V_I \le -4.2$ V로 가정과 맞는다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $V_I \le 2.1$ V: $V_O = \tfrac{2}{3}V_I$(기울기 2/3), $V_I \ge 2.1$ V: $V_O = 1.4$ V(기울기 0). 꺾이는 점 $(2.1,\ 1.4)$.<br>(b) $V_I \ge -4.2$ V: $V_O = \tfrac{2}{3}V_I$(기울기 2/3), $V_I \le -4.2$ V: $V_O = V_I + 1.4$(기울기 1). 꺾이는 점 $(-4.2,\ -2.8)$.</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>두 식이 꺾이는 점에서 같은 값을 준다(연속). 불연속이면 켜지는 조건을 잘못 잡은 것이다.</li><li>(b)는 $D_3$, $D_4$의 방향 때문에 음의 입력에서만 켜진다. 방향을 반대로 읽으면 꺾이는 점이 $(+4.2,\ +2.8)$로 바뀐다.</li></ul>

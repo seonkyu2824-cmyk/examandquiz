@@ -1,0 +1,38 @@
+<!-- F2021-4 · 2021 기말 #4 (20점) · BJT CE 완성 증폭기(2020 #5와 같은 회로, R_E·R_L 변경) — R_o, v_o/v_sig — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>2020 #5와 같다. $R_o = R_C\parallel r_o$($R_L$ 제외)</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 850 250" style="max-width:850px" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<line x1="50" y1="70" x2="50" y2="119.0" stroke="#1f2430" stroke-width="1.6"/><line x1="50" y1="151.0" x2="50" y2="200" stroke="#1f2430" stroke-width="1.6"/><circle cx="50" cy="135.0" r="16" fill="#fff" stroke="#1f2430" stroke-width="1.6"/><text x="50" y="132.0" text-anchor="middle" font-size="12">+</text><text x="50" y="146.0" text-anchor="middle" font-size="12">−</text><text x="28" y="139.0" text-anchor="end">v<tspan dy='4' font-size='10'>sig</tspan></text>
+<path d="M50,70 L88.0,70 L91.1,78 L97.4,62 L103.7,78 L110.0,62 L116.3,78 L122.6,62 L128.9,78 L132.0,70 L170,70" fill="none" stroke="#1f2430" stroke-width="1.6"/><text x="110.0" y="56" text-anchor="middle" fill="#1f2430">R<tspan dy='4' font-size='10'>sig</tspan></text>
+<path d="M255,70 L255,113.0 L263,116.1 L247,122.4 L263,128.7 L247,135.0 L263,141.3 L247,147.6 L263,153.9 L255,157.0 L255,200" fill="none" stroke="#1f2430" stroke-width="1.6"/><text x="268" y="139.0" fill="#1f2430">R<tspan dy='4' font-size='10'>B1</tspan><tspan dy='-4'>∥R</tspan><tspan dy='4' font-size='10'>B2</tspan></text>
+<path d="M340,70 L340,113.0 L348,116.1 L332,122.4 L348,128.7 L332,135.0 L348,141.3 L332,147.6 L348,153.9 L340,157.0 L340,200" fill="none" stroke="#1f2430" stroke-width="1.6"/><text x="353" y="139.0" fill="#1f2430">r<tspan dy='4' font-size='10'>π</tspan></text>
+<line x1="170" y1="70" x2="340" y2="70" stroke="#1f2430" stroke-width="1.6"/>
+<circle cx="340" cy="70" r="3.5" fill="#1f2430"/>
+<text x="340" y="56" text-anchor="middle" fill="#2563a8">B (v<tspan dy='4' font-size='10'>π</tspan><tspan dy='-4'>)</tspan></text>
+<line x1="490" y1="70" x2="490" y2="119.0" stroke="#1f2430" stroke-width="1.6"/><line x1="490" y1="151.0" x2="490" y2="200" stroke="#1f2430" stroke-width="1.6"/><circle cx="490" cy="135.0" r="16" fill="#fff" stroke="#c0392b" stroke-width="1.6"/><line x1="490" y1="125.0" x2="490" y2="145.0" stroke="#c0392b" stroke-width="1.6" marker-end="url(#mk-r)"/><text x="512" y="139.0" fill="#c0392b">g<tspan dy='4' font-size='10'>m</tspan><tspan dy='-4'>v</tspan><tspan dy='4' font-size='10'>π</tspan></text>
+<path d="M580,70 L580,113.0 L588,116.1 L572,122.4 L588,128.7 L572,135.0 L588,141.3 L572,147.6 L588,153.9 L580,157.0 L580,200" fill="none" stroke="#1f2430" stroke-width="1.6"/><text x="593" y="139.0" fill="#1f2430">r<tspan dy='4' font-size='10'>o</tspan></text>
+<path d="M670,70 L670,113.0 L678,116.1 L662,122.4 L678,128.7 L662,135.0 L678,141.3 L662,147.6 L678,153.9 L670,157.0 L670,200" fill="none" stroke="#1f2430" stroke-width="1.6"/><text x="683" y="139.0" fill="#1f2430">R<tspan dy='4' font-size='10'>C</tspan></text>
+<path d="M760,70 L760,113.0 L768,116.1 L752,122.4 L768,128.7 L752,135.0 L768,141.3 L752,147.6 L768,153.9 L760,157.0 L760,200" fill="none" stroke="#1f2430" stroke-width="1.6"/><text x="773" y="139.0" fill="#1f2430">R<tspan dy='4' font-size='10'>L</tspan></text>
+<line x1="490" y1="70" x2="800" y2="70" stroke="#1f2430" stroke-width="1.6"/>
+<circle cx="800" cy="70" r="4" fill="#fff" stroke="#1f2430" stroke-width="1.6"/>
+<text x="808" y="74" fill="#2563a8">v<tspan dy='4' font-size='10'>o</tspan></text>
+<line x1="50" y1="200" x2="800" y2="200" stroke="#1f2430" stroke-width="1.6"/>
+<path d="M413.0,208 L437.0,208 M418.0,213 L432.0,213 M423.0,218 L427.0,218" stroke="#1f2430"/><line x1="425.0" y1="200" x2="425.0" y2="208" stroke="#1f2430"/>
+<text x="430" y="236" fill="#c0392b" font-size="12">R_o: R_L을 떼고 v_sig = 0일 때 본 저항 = r_o ∥ R_C</text>
+</svg>
+<figcaption>하이브리드 π 소신호 등가회로(2020 #5와 같은 구조). $R_o$를 구할 때는 $v_{sig} = 0$이면 $v_\pi = 0$이라 $g_mv_\pi$가 꺼진다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>DC.</b> $V_{BB} = 5.319$ V, $R_{BB} = 64.54$ kΩ(2020 #5와 같다). $$I_E = \frac{5.319 - 0.7}{8.6 + 64.54/101} = 0.5000\ \text{mA},\qquad I_C = 0.4950\ \text{mA}$$</li>
+<li><b>영역 확인.</b> $V_E = 8.6I_E = 4.300$ V, $V_B = 5.000$ V, $V_C = 15 - 18I_C = 6.090$ V $> V_B$이므로 활성 영역이 맞다.</li>
+<li><b>소신호 파라미터.</b> $$g_m = 19.80\ \text{mA/V},\quad r_\pi = 5.050\ \text{k}\Omega,\quad r_o = \frac{100}{0.4950} = 202.0\ \text{k}\Omega$$</li>
+<li><b>(a) 출력 저항.</b> $v_{sig} = 0$이면 $v_\pi = 0$, 전류원 $g_mv_\pi = 0$. $R_L$을 떼고 본 저항은 $$R_o = R_C\parallel r_o = 18\parallel202.0 = 16.53\ \text{k}\Omega$$</li>
+<li><b>(b) 전체 전압 이득.</b> $R_{in} = 64.54\parallel5.050 = 4.684$ kΩ, $r_o\parallel R_C\parallel R_L = 9.049$ kΩ. $$A_v = -19.80\times9.049 = -179.2\ \text{V/V},\qquad G_v = \frac{4.684}{4.684+10}\times(-179.2) = -57.16\ \text{V/V}$$</li>
+</ol>
+<p class="ans"><b>답</b> (a) $R_o = 16.53$ kΩ (b) $v_o/v_{sig} = -57.16$ V/V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>$R_o$에 $R_L$을 넣지 않는다. 그림의 $R_o$ 화살표가 $R_L$ 왼쪽을 가리킨다.</li><li>입력 분압 0.3190을 빼면 $A_v$와 $G_v$를 혼동한 것이다.</li></ul>

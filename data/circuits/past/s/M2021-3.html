@@ -1,0 +1,48 @@
+<!-- M2021-3 · 2021 중간 #3 (20점) · 다이오드 브리지 + 제너 리미터 VTC (±8.2 V) — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>다이오드 ON/OFF 가정, 클램프 전압 $= 2V_D + V_Z$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 560 360" style="max-width:560px" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<line x1="40" y1="176.0" x2="548" y2="176.0" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<line x1="285.0" y1="338" x2="285.0" y2="12" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="546" y="168.0" text-anchor="end" font-style="italic">v<tspan dy="4" font-size="10">I</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<text x="293.0" y="22" font-style="italic">v<tspan dy="4" font-size="10">O</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<line x1="64.7" y1="172.0" x2="64.7" y2="180.0" stroke="#1f2430"/>
+<text x="64.7" y="194.0" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−15</text>
+<line x1="164.6" y1="172.0" x2="164.6" y2="180.0" stroke="#1f2430"/>
+<text x="164.6" y="167.0" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−8.2</text>
+<line x1="405.4" y1="172.0" x2="405.4" y2="180.0" stroke="#1f2430"/>
+<text x="405.4" y="194.0" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">8.2</text>
+<line x1="505.3" y1="172.0" x2="505.3" y2="180.0" stroke="#1f2430"/>
+<text x="505.3" y="194.0" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">15</text>
+<line x1="281.0" y1="287.8" x2="289.0" y2="287.8" stroke="#1f2430"/>
+<text x="293.0" y="291.8" text-anchor="start" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−8.2</text>
+<line x1="281.0" y1="64.2" x2="289.0" y2="64.2" stroke="#1f2430"/>
+<text x="277.0" y="68.2" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">8.2</text>
+<line x1="405.4" y1="64.2" x2="405.4" y2="176.0" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="405.4" y1="64.2" x2="285.0" y2="64.2" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="164.6" y1="287.8" x2="164.6" y2="176.0" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="164.6" y1="287.8" x2="285.0" y2="287.8" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<path d="M64.7,287.8 L164.6,287.8 L405.4,64.2 L505.3,64.2" fill="none" stroke="#2563a8" stroke-width="2.6"/>
+<circle cx="405.4" cy="64.2" r="4" fill="#c0392b"/>
+<text x="413.4" y="54.2" text-anchor="start" fill="#c0392b" font-weight="700">(8.2, 8.2)</text>
+<circle cx="164.6" cy="287.8" r="4" fill="#c0392b"/>
+<text x="156.6" y="305.8" text-anchor="end" fill="#c0392b" font-weight="700">(−8.2, −8.2)</text>
+<text x="332.0" y="101.0" text-anchor="middle" fill="#2563a8">기울기 1</text>
+<text x="468.6" y="81.9" text-anchor="middle" fill="#2563a8">기울기 0</text>
+<text x="101.4" y="271.5" text-anchor="middle" fill="#2563a8">기울기 0</text>
+</svg>
+<figcaption>VTC. 가운데는 기울기 1, $|v_I| > 8.2$ V에서는 $v_O = \pm 8.2$ V로 고정된다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>작은 $|v_I|$.</b> 브리지 경로가 켜지려면 다이오드 두 개와 제너 항복이 필요하다. 그보다 작으면 모든 소자가 OFF이고 1 kΩ에 전류가 없어 $v_O = v_I$(기울기 1)다.</li>
+<li><b>양의 입력.</b> 전류 경로: 위 마디 → $D_1$ → 오른쪽 마디 → 제너(캐소드→애노드, 항복) → 왼쪽 마디 → $D_2$ → 아래(접지). $$v_O = V_D + V_Z + V_D = 0.7 + 6.8 + 0.7 = 8.2\ \text{V}$$</li>
+<li><b>음의 입력.</b> 접지 → $D_3$ → 오른쪽 마디 → 제너(같은 방향으로 항복) → 왼쪽 마디 → $D_4$ → 위 마디. 브리지가 어느 극성에서도 제너를 같은 방향으로 흐르게 하므로 $v_O = -8.2$ V.</li>
+<li><b>클램프 구간.</b> $r_Z = 0$이므로 클램프된 뒤 기울기는 0이다. $v_I = \pm15$ V에서 $v_O = \pm8.2$ V, 1 kΩ의 전류는 $(15 - 8.2)/1 = 6.8$ mA.</li>
+</ol>
+<p class="ans"><b>답</b> $-8.2 \le v_I \le 8.2$ V: $v_O = v_I$(기울기 1). $v_I > 8.2$ V: $v_O = 8.2$ V. $v_I < -8.2$ V: $v_O = -8.2$ V(기울기 0). 꺾이는 점 $(\pm8.2,\ \pm8.2)$</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>클램프 전압에 다이오드 두 개(2 × 0.7 V)를 모두 넣는다. 하나만 넣으면 7.5 V가 된다.</li></ul>

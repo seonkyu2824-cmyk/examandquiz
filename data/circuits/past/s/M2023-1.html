@@ -1,0 +1,12 @@
+<!-- M2023-1 · 2023 중간 #1 (20점) · op-amp 비반전 증폭기 — 부하 전류 I_L — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>비반전 이득 $1 + R_f/R_i$, $I_L = V_o/R_L$</td></tr></tbody></table></div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>회로 판별.</b> 입력이 + 단자로 들어가고 $R_i$가 − 단자와 접지 사이, $R_f$가 귀환이므로 비반전 증폭기다.</li>
+<li><b>출력 전압.</b> $$V_o = \left(1 + \frac{R_f}{R_i}\right)V_i = \left(1 + \frac{10}{2}\right)(5) = 6 \times 5 = 30\ \text{V}$$</li>
+<li><b>부하 전류.</b> 출력 임피던스가 0이므로 $R_L$에는 $V_o$가 그대로 걸린다. $$I_L = \frac{V_o}{R_L} = \frac{30}{10} = 3\ \text{mA}$$</li>
+</ol>
+<p class="ans"><b>답</b> $I_L = 3$ mA ($V_o = 30$ V)</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>$R_L$은 이득에 영향을 주지 않는다(이상 op-amp). 이상적이라고 했으므로 포화는 고려하지 않는다.</li></ul>

@@ -1,0 +1,86 @@
+{
+  "id": "past-f2020",
+  "subject": "circuits",
+  "title": "기말 2020 봄 원본 (5문항)",
+  "verified": true,
+  "note": "시험지 원본 그림과 한국어 번역, 주어진 값 표가 함께 나옵니다. 5문항, 각 20점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "format": "html",
+  "base": "data/circuits/past/",
+  "preamble": "preamble.html",
+  "source": {
+    "bundle": "04_전자전기공학실험/06_fin_project/사이트인계/기출원본/",
+    "set": "F2020"
+  },
+  "items": [
+    {
+      "no": 1,
+      "id": "F2020-1",
+      "type": "essay",
+      "label": "2020 기말 #1",
+      "topic": "다이오드 VTC — 정전압 모델(분로 다이오드, 직렬 저항에 병렬인 다이오드)",
+      "exam": {
+        "year": 2020,
+        "no": 1,
+        "points": 20
+      },
+      "bodyFile": "q/F2020-1.html",
+      "solutionFile": "s/F2020-1.html"
+    },
+    {
+      "no": 2,
+      "id": "F2020-2",
+      "type": "essay",
+      "label": "2020 기말 #2",
+      "topic": "pnp BJT DC 바이어스 — 분압 바이어스(±6 V)",
+      "exam": {
+        "year": 2020,
+        "no": 2,
+        "points": 20
+      },
+      "bodyFile": "q/F2020-2.html",
+      "solutionFile": "s/F2020-2.html"
+    },
+    {
+      "no": 3,
+      "id": "F2020-3",
+      "type": "essay",
+      "label": "2020 기말 #3",
+      "topic": "NMOS 소스 폴로어 + 다이오드 접속 부하 — W/L 비와 V_dd 최솟값",
+      "exam": {
+        "year": 2020,
+        "no": 3,
+        "points": 20
+      },
+      "bodyFile": "q/F2020-3.html",
+      "solutionFile": "s/F2020-3.html"
+    },
+    {
+      "no": 4,
+      "id": "F2020-4",
+      "type": "essay",
+      "label": "2020 기말 #4",
+      "topic": "NMOS DC — 분압 바이어스, 포화를 유지하는 R_D 최댓값",
+      "exam": {
+        "year": 2020,
+        "no": 4,
+        "points": 20
+      },
+      "bodyFile": "q/F2020-4.html",
+      "solutionFile": "s/F2020-4.html"
+    },
+    {
+      "no": 5,
+      "id": "F2020-5",
+      "type": "essay",
+      "label": "2020 기말 #5",
+      "topic": "BJT CE 완성 증폭기(R_E 바이패스, V_A 포함) — R_in, v_o/v_sig",
+      "exam": {
+        "year": 2020,
+        "no": 5,
+        "points": 20
+      },
+      "bodyFile": "q/F2020-5.html",
+      "solutionFile": "s/F2020-5.html"
+    }
+  ]
+}

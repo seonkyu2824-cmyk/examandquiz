@@ -1,0 +1,41 @@
+<!-- F2020-5 · 2020 기말 #5 (20점) · BJT CE 완성 증폭기(R_E 바이패스, V_A 포함) — R_in, v_o/v_sig — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>DC: 테브난 $V_{BB}$, $R_{BB}$, $I_E = \dfrac{V_{BB} - V_{BE}}{R_E + R_{BB}/(\beta+1)}$. 소신호: $g_m = I_C/V_T$, $r_\pi = \beta/g_m$, $r_o = V_A/I_C$. $R_{in} = R_{B1}\parallel R_{B2}\parallel r_\pi$, $G_v = -\dfrac{R_{in}}{R_{in}+R_{sig}}g_m(r_o\parallel R_C\parallel R_L)$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 850 250" style="max-width:850px" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<line x1="50" y1="70" x2="50" y2="119.0" stroke="#1f2430" stroke-width="1.6"/><line x1="50" y1="151.0" x2="50" y2="200" stroke="#1f2430" stroke-width="1.6"/><circle cx="50" cy="135.0" r="16" fill="#fff" stroke="#1f2430" stroke-width="1.6"/><text x="50" y="132.0" text-anchor="middle" font-size="12">+</text><text x="50" y="146.0" text-anchor="middle" font-size="12">−</text><text x="28" y="139.0" text-anchor="end">v<tspan dy='4' font-size='10'>sig</tspan></text>
+<path d="M50,70 L88.0,70 L91.1,78 L97.4,62 L103.7,78 L110.0,62 L116.3,78 L122.6,62 L128.9,78 L132.0,70 L170,70" fill="none" stroke="#1f2430" stroke-width="1.6"/><text x="110.0" y="56" text-anchor="middle" fill="#1f2430">R<tspan dy='4' font-size='10'>sig</tspan></text>
+<path d="M255,70 L255,113.0 L263,116.1 L247,122.4 L263,128.7 L247,135.0 L263,141.3 L247,147.6 L263,153.9 L255,157.0 L255,200" fill="none" stroke="#1f2430" stroke-width="1.6"/><text x="268" y="139.0" fill="#1f2430">R<tspan dy='4' font-size='10'>B1</tspan><tspan dy='-4'>∥R</tspan><tspan dy='4' font-size='10'>B2</tspan></text>
+<path d="M340,70 L340,113.0 L348,116.1 L332,122.4 L348,128.7 L332,135.0 L348,141.3 L332,147.6 L348,153.9 L340,157.0 L340,200" fill="none" stroke="#1f2430" stroke-width="1.6"/><text x="353" y="139.0" fill="#1f2430">r<tspan dy='4' font-size='10'>π</tspan></text>
+<line x1="170" y1="70" x2="340" y2="70" stroke="#1f2430" stroke-width="1.6"/>
+<circle cx="340" cy="70" r="3.5" fill="#1f2430"/>
+<text x="340" y="56" text-anchor="middle" fill="#2563a8">B (v<tspan dy='4' font-size='10'>π</tspan><tspan dy='-4'>)</tspan></text>
+<line x1="490" y1="70" x2="490" y2="119.0" stroke="#1f2430" stroke-width="1.6"/><line x1="490" y1="151.0" x2="490" y2="200" stroke="#1f2430" stroke-width="1.6"/><circle cx="490" cy="135.0" r="16" fill="#fff" stroke="#c0392b" stroke-width="1.6"/><line x1="490" y1="125.0" x2="490" y2="145.0" stroke="#c0392b" stroke-width="1.6" marker-end="url(#mk-r)"/><text x="512" y="139.0" fill="#c0392b">g<tspan dy='4' font-size='10'>m</tspan><tspan dy='-4'>v</tspan><tspan dy='4' font-size='10'>π</tspan></text>
+<path d="M580,70 L580,113.0 L588,116.1 L572,122.4 L588,128.7 L572,135.0 L588,141.3 L572,147.6 L588,153.9 L580,157.0 L580,200" fill="none" stroke="#1f2430" stroke-width="1.6"/><text x="593" y="139.0" fill="#1f2430">r<tspan dy='4' font-size='10'>o</tspan></text>
+<path d="M670,70 L670,113.0 L678,116.1 L662,122.4 L678,128.7 L662,135.0 L678,141.3 L662,147.6 L678,153.9 L670,157.0 L670,200" fill="none" stroke="#1f2430" stroke-width="1.6"/><text x="683" y="139.0" fill="#1f2430">R<tspan dy='4' font-size='10'>C</tspan></text>
+<path d="M760,70 L760,113.0 L768,116.1 L752,122.4 L768,128.7 L752,135.0 L768,141.3 L752,147.6 L768,153.9 L760,157.0 L760,200" fill="none" stroke="#1f2430" stroke-width="1.6"/><text x="773" y="139.0" fill="#1f2430">R<tspan dy='4' font-size='10'>L</tspan></text>
+<line x1="490" y1="70" x2="800" y2="70" stroke="#1f2430" stroke-width="1.6"/>
+<circle cx="800" cy="70" r="4" fill="#fff" stroke="#1f2430" stroke-width="1.6"/>
+<text x="808" y="74" fill="#2563a8">v<tspan dy='4' font-size='10'>o</tspan></text>
+<line x1="50" y1="200" x2="800" y2="200" stroke="#1f2430" stroke-width="1.6"/>
+<path d="M413.0,208 L437.0,208 M418.0,213 L432.0,213 M423.0,218 L427.0,218" stroke="#1f2430"/><line x1="425.0" y1="200" x2="425.0" y2="208" stroke="#1f2430"/>
+<text x="175" y="236" fill="#2563a8" font-size="12">R_in → (R_sig 오른쪽에서 본 저항)</text>
+<text x="470" y="236" fill="#1f2430" font-size="12">이미터는 C_E로 접지</text>
+</svg>
+<figcaption>하이브리드 π 소신호 등가회로. $C_E$가 $R_E$를 단락하므로 이미터가 접지되고, 결합 커패시터는 단락이다. $V_{CC}$는 교류 접지다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>DC — 테브난 등가.</b> $$V_{BB} = 15\times\frac{100}{182+100} = 5.319\ \text{V},\qquad R_{BB} = 182\parallel100 = 64.54\ \text{k}\Omega$$</li>
+<li><b>DC — 이미터 전류(활성 가정).</b> $$I_E = \frac{5.319 - 0.7}{3.9 + 64.54/101} = 1.018\ \text{mA},\qquad I_C = \alpha I_E = 1.008\ \text{mA}$$</li>
+<li><b>소신호 파라미터.</b> $$g_m = \frac{I_C}{V_T} = 40.30\ \text{mA/V},\quad r_\pi = \frac{\beta}{g_m} = 2.481\ \text{k}\Omega,\quad r_o = \frac{V_A}{I_C} = 99.25\ \text{k}\Omega$$</li>
+<li><b>소신호 등가회로.</b> 위 그림과 같다. 입력 쪽은 $R_{B1}\parallel R_{B2}$와 $r_\pi$가 병렬, 출력 쪽은 $g_mv_\pi$ 전류원에 $r_o$, $R_C$, $R_L$이 병렬이다.</li>
+<li><b>(a) 입력 저항.</b> $$R_{in} = R_{B1}\parallel R_{B2}\parallel r_\pi = 64.54\parallel2.481 = 2.389\ \text{k}\Omega$$</li>
+<li><b>(b) 전체 전압 이득.</b> $v_\pi = \dfrac{R_{in}}{R_{in}+R_{sig}}v_{sig}$, $v_o = -g_mv_\pi(r_o\parallel R_C\parallel R_L)$. $$r_o\parallel R_C\parallel R_L = 99.25\parallel18\parallel40 = 11.03\ \text{k}\Omega$$ $$A_v = -g_m(11.03) = -444.7\ \text{V/V},\qquad G_v = \frac{2.389}{2.389+10}\times(-444.7) = -85.76\ \text{V/V}$$</li>
+<li><b>영역 확인.</b> 활성 가정에서 $R_C$ 전압 강하는 $I_CR_C = 18.14$ V로 $V_{CC} = 15$ V보다 크다. 그러면 $V_C = 15 - 18.14 = -3.136$ V가 되어 $V_B = 4.669$ V보다 낮다. <b>주어진 수치 그대로라면 이 트랜지스터는 활성 영역이 아니라 포화에 있다.</b> 문제는 활성 영역의 소신호 해석을 묻고 있으므로 위 답은 활성 영역을 가정한 값이다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $R_{in} = 2.389$ kΩ (b) $v_o/v_{sig} = -85.76$ V/V (활성 영역 가정. 영역 확인 참고)</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>같은 회로가 기말 2021 #4에 $R_E = 8.6$ kΩ, $R_L = 20$ kΩ으로 바뀌어 나왔다. 그 수치에서는 $V_C > V_B$로 활성 영역이 맞는다.</li><li>$A_v$와 $G_v$를 구분한다. $R_{in}/(R_{in}+R_{sig}) = 0.1929$이 곱해진다.</li></ul>

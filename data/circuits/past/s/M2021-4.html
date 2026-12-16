@@ -1,0 +1,14 @@
+<!-- M2021-4 · 2021 중간 #4 (20점) · npn DC 설계 — v_BE 환산(0.8 V @ 1 mA)으로 R_C, R_E — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>$V_{BE2} = V_{BE1} + V_T\ln(I_{C2}/I_{C1})$, $I_E = I_C(\beta+1)/\beta$, 옴의 법칙</td></tr></tbody></table></div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>$R_C$.</b> $R_C$ 양단 전압 $= 1.5 - 0.5 = 1.0$ V, 전류 $= I_C = 0.2$ mA. $$R_C = \frac{1.0}{0.2} = 5\ \text{k}\Omega$$</li>
+<li><b>새 동작점의 $V_{BE}$.</b> 주어진 0.8 V는 1 mA에서의 값이므로 0.2 mA로 환산한다($V_T = 25$ mV). $$V_{BE} = 0.8 + 0.025\ln\frac{0.2}{1} = 0.8 + 0.025(-1.609) = 0.7598\ \text{V}$$</li>
+<li><b>이미터 전압과 전류.</b> 베이스가 접지이므로 $V_E = -V_{BE} = -0.7598$ V. $I_E = 0.2 \times \dfrac{101}{100} = 0.202$ mA.</li>
+<li><b>$R_E$.</b> $$R_E = \frac{V_E - (-1.5)}{I_E} = \frac{-0.7598 + 1.5}{0.202} = 3.665\ \text{k}\Omega$$</li>
+<li><b>영역 확인.</b> $V_C = 0.5$ V $> V_B = 0$ V이므로 컬렉터–베이스 접합이 역바이어스, 활성 영역이다.</li>
+</ol>
+<p class="ans"><b>답</b> $R_C = 5$ kΩ, $R_E = 3.665$ kΩ</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>0.8 V를 그대로 쓰면 $R_E = 3.465$ kΩ으로 답이 달라진다. 문제가 '1 mA에서 0.8 V'라고 준 것은 환산하라는 뜻이다.</li><li>$V_T$는 문제에 없어 이 과목의 관례값 25 mV를 썼다.</li></ul>

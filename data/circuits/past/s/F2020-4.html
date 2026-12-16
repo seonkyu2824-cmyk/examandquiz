@@ -1,0 +1,14 @@
+<!-- F2020-4 · 2020 기말 #4 (20점) · NMOS DC — 분압 바이어스, 포화를 유지하는 R_D 최댓값 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>$I_D = \tfrac12\kappa'(W/L)V_{OV}^2$, $V_{GS} = V_G - I_DR_S$, 포화 조건 $V_D \ge V_G - V_t$</td></tr></tbody></table></div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>게이트 전압.</b> 게이트 전류가 0이므로 $V_G = 20 \times \dfrac{10}{10+10} = 10$ V.</li>
+<li><b>가정과 식.</b> 포화로 가정한다. $R_D$는 포화인 동안 $I_D$에 영향을 주지 않는다. $V_{GS} = 10 - 6I_D$를 전류식에 넣는다. $$I_D = \tfrac12(1)(10 - 6I_D - 1)^2 \;\Rightarrow\; 18I_D^2 - 55I_D + 40.5 = 0$$</li>
+<li><b>근 고르기.</b> $$I_D = \frac{55 \pm \sqrt{55^2 - 4(18)(40.5)}}{36} = 1.238\ \text{mA}\ \text{또는}\ 1.818\ \text{mA}$$ $I_D = 1.818$ mA이면 $V_{GS} = 10 - 6(1.818) = -0.9067$ V $< V_t$로 채널이 없으므로 버린다. $I_D = 1.238$ mA.</li>
+<li><b>동작점.</b> $V_S = 6I_D = 7.427$ V, $V_{GS} = 2.573$ V, $V_{OV} = 1.573$ V. 확인: $\tfrac12(1)(1.573)^2 = 1.238$ mA.</li>
+<li><b>포화 경계.</b> $V_{DS} \ge V_{OV}$ ⇔ $V_D \ge V_G - V_t = 9$ V. $$20 - R_D I_D \ge 9 \;\Rightarrow\; R_D \le \frac{11}{1.238} = 8.887\ \text{k}\Omega$$</li>
+</ol>
+<p class="ans"><b>답</b> $R_{D,\max} = 8.887$ kΩ ($I_D = 1.238$ mA)</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>$R_D$가 이보다 크면 $V_D < 9$ V가 되어 트라이오드로 들어간다.</li><li>$\kappa'(W/L)$는 ½이 붙는 식 $I_D = \tfrac12\kappa'(W/L)V_{OV}^2$의 계수다.</li></ul>

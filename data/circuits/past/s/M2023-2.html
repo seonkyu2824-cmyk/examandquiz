@@ -1,0 +1,12 @@
+<!-- M2023-2 · 2023 중간 #2 (20점) · op-amp 2단(반전 → 반전 가산) — V_o(V1, V2) — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>반전 이득 $-R_2/R_1$, 반전 가산 $V_o = -R_f(V_x/R_A + V_2/R_B)$</td></tr></tbody></table></div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>1단(반전 증폭기).</b> $$V_x = -\frac{R_2}{R_1}V_1 = -\frac{2.5}{1}V_1 = -2.5V_1$$</li>
+<li><b>2단(반전 가산기).</b> $R_A$와 $R_B$의 오른쪽 끝이 같은 − 단자에 모이고 + 단자는 접지다. $$V_o = -R_f\left(\frac{V_x}{R_A} + \frac{V_2}{R_B}\right) = -2(V_x + V_2)$$</li>
+<li><b>대입.</b> $$V_o = -2(-2.5V_1 + V_2) = 5V_1 -2V_2$$</li>
+</ol>
+<p class="ans"><b>답</b> $V_o = 5V_1 -2V_2$</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>2단을 차동 증폭기로 읽지 않는다. $R_B$는 + 단자가 아니라 − 단자로 들어간다.</li></ul>

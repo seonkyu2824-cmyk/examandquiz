@@ -1,0 +1,14 @@
+<!-- M2023-5 · 2023 중간 #5 (20점) · pnp BJT DC 바이어스 — 2020 기말 #2의 전원을 ±3 V로 바꾼 회로 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>기말 2020 #2와 같다</td></tr></tbody></table></div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>가정.</b> pnp, 활성 영역. $V_E = V_B + 0.7$, 베이스 전류는 베이스에서 흘러나온다.</li>
+<li><b>테브난 등가.</b> $$V_{BB} = \frac{3/180 + (-3)/300}{1/180 + 1/300} = 0.75\ \text{V},\qquad R_{BB} = 180\parallel300 = 112.5\ \text{k}\Omega$$</li>
+<li><b>KVL.</b> $$3 - 6.2I_E - 0.7 = 0.75 + \frac{I_E}{101}(112.5) \;\Rightarrow\; I_E = \frac{1.55}{7.314} = 0.2119\ \text{mA}$$</li>
+<li><b>컬렉터 전압.</b> $I_C = \tfrac{100}{101}I_E = 0.2098$ mA. $$V_o = -3 + 10I_C = -0.9017\ \text{V}$$</li>
+<li><b>영역 확인.</b> $V_E = 3 - 6.2I_E = 1.686$ V, $V_B = 0.9861$ V. $V_C = -0.9017$ V $< V_B$이므로 활성 영역이 맞다.</li>
+</ol>
+<p class="ans"><b>답</b> $I_E = 0.2119$ mA, $V_o = -0.9017$ V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>베이스 전류를 무시하면 $I_E = 0.25$ mA로 틀린다.</li></ul>

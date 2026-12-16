@@ -1,0 +1,12 @@
+<!-- M2021-1 · 2021 중간 #1 (20점) · op-amp — + 단자를 R3로 출력에 연결한 반전 증폭기(함정) — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>이상 op-amp: 입력 전류 0, 가상 단락 $V_- = V_+$. − 단자 KCL</td></tr></tbody></table></div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>입력 전류 0.</b> + 단자로 전류가 들어가지 않으므로 $R_3$에 전류가 없고 전압 강하도 없다. $V_+ = V_{OUT}$.</li>
+<li><b>가상 단락.</b> $V_- = V_+ = V_{OUT}$.</li>
+<li><b>− 단자 KCL.</b> $$\frac{V_{IN} - V_-}{R_1} + \frac{V_{OUT} - V_-}{R_2} = 0 \;\Rightarrow\; \frac{V_{IN} - V_{OUT}}{R_1} + 0 = 0$$</li>
+</ol>
+<p class="ans"><b>답</b> $V_{OUT} = V_{IN}$ ($R_1$, $R_2$, $R_3$와 무관)</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>$R_3$에 전류가 흐른다고 보고 KCL에 넣으면 $R_1$, $R_2$가 남는 틀린 식이 나온다.</li><li>참고: 이 회로는 + 단자로 가는 귀환(비율 1)이 − 단자로 가는 귀환보다 커서 실제 op-amp에서는 이 동작점이 안정하지 않다. 시험은 이상 op-amp의 식만 묻는다.</li></ul>

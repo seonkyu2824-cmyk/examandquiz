@@ -1,0 +1,93 @@
+<!-- M2023-4 · 2023 중간 #4 (20점, (a) 10/(b) 10) · 다이오드 VTC 두 개 — 분로 다이오드 / 직렬 저항에 병렬인 다이오드 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>분압 $V_o = V_I/2$, 다이오드 켜지는 조건</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 560 360" style="max-width:560px" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<line x1="40" y1="154.6" x2="548" y2="154.6" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<line x1="251.4" y1="338" x2="251.4" y2="12" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="546" y="146.6" text-anchor="end" font-style="italic">V<tspan dy="4" font-size="10">I</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<text x="259.4" y="22" font-style="italic">V<tspan dy="4" font-size="10">o</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<line x1="50.0" y1="150.6" x2="50.0" y2="158.6" stroke="#1f2430"/>
+<text x="50.0" y="172.6" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−3</text>
+<line x1="117.1" y1="150.6" x2="117.1" y2="158.6" stroke="#1f2430"/>
+<text x="117.1" y="172.6" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−2</text>
+<line x1="184.3" y1="150.6" x2="184.3" y2="158.6" stroke="#1f2430"/>
+<text x="184.3" y="172.6" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−1</text>
+<line x1="318.6" y1="150.6" x2="318.6" y2="158.6" stroke="#1f2430"/>
+<text x="318.6" y="172.6" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">1</text>
+<line x1="345.4" y1="150.6" x2="345.4" y2="158.6" stroke="#1f2430"/>
+<text x="345.4" y="172.6" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">1.4</text>
+<line x1="452.9" y1="150.6" x2="452.9" y2="158.6" stroke="#1f2430"/>
+<text x="452.9" y="172.6" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">3</text>
+<line x1="520.0" y1="150.6" x2="520.0" y2="158.6" stroke="#1f2430"/>
+<text x="520.0" y="172.6" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">4</text>
+<line x1="247.4" y1="283.1" x2="255.4" y2="283.1" stroke="#1f2430"/>
+<text x="243.4" y="287.1" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−1.5</text>
+<line x1="247.4" y1="240.3" x2="255.4" y2="240.3" stroke="#1f2430"/>
+<text x="243.4" y="244.3" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−1</text>
+<line x1="247.4" y1="197.4" x2="255.4" y2="197.4" stroke="#1f2430"/>
+<text x="243.4" y="201.4" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−0.5</text>
+<line x1="247.4" y1="94.6" x2="255.4" y2="94.6" stroke="#1f2430"/>
+<text x="243.4" y="98.6" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">0.7</text>
+<line x1="247.4" y1="68.9" x2="255.4" y2="68.9" stroke="#1f2430"/>
+<text x="243.4" y="72.9" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">1</text>
+<line x1="345.4" y1="94.6" x2="345.4" y2="154.6" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="345.4" y1="94.6" x2="251.4" y2="94.6" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<path d="M50.0,283.1 L345.4,94.6 L520.0,94.6" fill="none" stroke="#2563a8" stroke-width="2.6"/>
+<circle cx="345.4" cy="94.6" r="4" fill="#c0392b"/>
+<text x="353.4" y="84.6" text-anchor="start" fill="#c0392b" font-weight="700">(1.4, 0.7)</text>
+<text x="170.9" y="257.4" text-anchor="middle" fill="#2563a8">기울기 1/2</text>
+<text x="452.9" y="68.9" text-anchor="middle" fill="#2563a8">기울기 0</text>
+</svg>
+<figcaption>(a)의 VTC. 기울기 1/2로 올라가다가 0.7 V에서 고정된다.</figcaption>
+</figure>
+<figure class="sv">
+<svg viewBox="0 0 560 360" style="max-width:560px" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<line x1="40" y1="133.1" x2="548" y2="133.1" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<line x1="318.6" y1="338" x2="318.6" y2="12" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="546" y="125.1" text-anchor="end" font-style="italic">V<tspan dy="4" font-size="10">I</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<text x="326.6" y="22" font-style="italic">V<tspan dy="4" font-size="10">o</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<line x1="50.0" y1="129.1" x2="50.0" y2="137.1" stroke="#1f2430"/>
+<text x="50.0" y="151.1" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−4</text>
+<line x1="117.1" y1="129.1" x2="117.1" y2="137.1" stroke="#1f2430"/>
+<text x="117.1" y="151.1" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−3</text>
+<line x1="184.3" y1="129.1" x2="184.3" y2="137.1" stroke="#1f2430"/>
+<text x="184.3" y="151.1" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−2</text>
+<line x1="224.6" y1="129.1" x2="224.6" y2="137.1" stroke="#1f2430"/>
+<text x="224.6" y="124.1" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−1.4</text>
+<line x1="385.7" y1="129.1" x2="385.7" y2="137.1" stroke="#1f2430"/>
+<text x="385.7" y="151.1" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">1</text>
+<line x1="452.9" y1="129.1" x2="452.9" y2="137.1" stroke="#1f2430"/>
+<text x="452.9" y="151.1" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">2</text>
+<line x1="520.0" y1="129.1" x2="520.0" y2="137.1" stroke="#1f2430"/>
+<text x="520.0" y="151.1" text-anchor="middle" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">3</text>
+<line x1="314.6" y1="293.9" x2="322.6" y2="293.9" stroke="#1f2430"/>
+<text x="310.6" y="297.9" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−3</text>
+<line x1="314.6" y1="240.3" x2="322.6" y2="240.3" stroke="#1f2430"/>
+<text x="310.6" y="244.3" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−2</text>
+<line x1="314.6" y1="170.6" x2="322.6" y2="170.6" stroke="#1f2430"/>
+<text x="326.6" y="174.6" text-anchor="start" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">−0.7</text>
+<line x1="314.6" y1="79.6" x2="322.6" y2="79.6" stroke="#1f2430"/>
+<text x="310.6" y="83.6" text-anchor="end" font-size="11" fill="#1f2430" stroke="#fff" stroke-width="3" paint-order="stroke">1</text>
+<line x1="224.6" y1="170.6" x2="224.6" y2="133.1" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="224.6" y1="170.6" x2="318.6" y2="170.6" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<path d="M50.0,309.9 L224.6,170.6 L520.0,52.8" fill="none" stroke="#2563a8" stroke-width="2.6"/>
+<circle cx="224.6" cy="170.6" r="4" fill="#c0392b"/>
+<text x="230.6" y="190.6" text-anchor="start" fill="#c0392b" font-weight="700">(−1.4, −0.7)</text>
+<text x="426.0" y="66.2" text-anchor="middle" fill="#2563a8">기울기 1/2</text>
+<text x="117.1" y="208.1" text-anchor="middle" fill="#2563a8">기울기 1</text>
+</svg>
+<figcaption>(b)의 VTC. $V_I \le -1.4$ V에서 기울기가 1/2에서 1로 바뀐다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) OFF 구간.</b> $D_1$이 꺼지면 1 kΩ : 1 kΩ 분압으로 $V_o = V_I/2$(기울기 1/2). 이 가정은 $V_o < 0.7$ V, 곧 $V_I < 1.4$ V에서 성립한다.</li>
+<li><b>(a) ON 구간.</b> $V_I \ge 1.4$ V이면 $D_1$이 0.7 V 전지가 되어 $V_o = 0.7$ V(기울기 0). 경계에서 두 식 모두 $V_o = 0.7$ V로 연속이다.</li>
+<li><b>(b) OFF 구간.</b> $D_2$가 꺼지면 역시 $V_o = V_I/2$. $D_2$는 애노드가 출력, 캐소드가 $v_I$ 쪽이므로 켜지는 조건은 $V_o - V_I \ge 0.7$ ⇒ $-V_I/2 \ge 0.7$ ⇒ $V_I \le -1.4$ V.</li>
+<li><b>(b) ON 구간.</b> $V_I \le -1.4$ V이면 직렬 1 kΩ이 0.7 V로 우회되어 $V_o = V_I + 0.7$(기울기 1). 경계에서 $V_o = -0.7$ V로 연속이다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $V_I < 1.4$ V: $V_o = V_I/2$, $V_I \ge 1.4$ V: $V_o = 0.7$ V. 꺾이는 점 $(1.4,\ 0.7)$<br>(b) $V_I > -1.4$ V: $V_o = V_I/2$, $V_I \le -1.4$ V: $V_o = V_I + 0.7$. 꺾이는 점 $(-1.4,\ -0.7)$</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>기말 2020 #1과 같은 유형이다(저항 2 kΩ → 1 kΩ, 다이오드 두 개 → 한 개).</li><li>(a)는 클리핑, (b)는 기울기 변화다.</li></ul>

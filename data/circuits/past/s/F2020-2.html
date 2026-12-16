@@ -1,0 +1,14 @@
+<!-- F2020-2 · 2020 기말 #2 (20점) · pnp BJT DC 바이어스 — 분압 바이어스(±6 V) — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>베이스 쪽 테브난 등가 $V_{BB}$, $R_{BB}$. 활성 영역: $V_E = V_B + 0.7$, $I_B = I_E/(\beta+1)$, $I_C = \alpha I_E$. KVL</td></tr></tbody></table></div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>가정.</b> 이미터 화살표가 베이스 쪽으로 들어가므로 pnp이고, 활성 영역으로 가정한다. pnp에서는 $V_E = V_B + 0.7$이고 베이스 전류는 베이스에서 <i>흘러나온다</i>.</li>
+<li><b>베이스 쪽 테브난 등가.</b> $$V_{BB} = \frac{6/180 + (-6)/300}{1/180 + 1/300} = 1.5\ \text{V},\qquad R_{BB} = 180 \parallel 300 = 112.5\ \text{k}\Omega$$</li>
+<li><b>KVL(+6 V → 이미터 → 베이스 → $V_{BB}$).</b> 베이스 전류가 $R_{BB}$를 지나 $V_{BB}$ 쪽으로 흐르므로 $V_B = V_{BB} + I_B R_{BB}$다. $$6 - 6.2I_E - 0.7 = V_{BB} + \frac{I_E}{101}R_{BB}$$ $$I_E = \frac{6 - 0.7 - 1.5}{6.2 + 112.5/101} = \frac{3.8}{7.314} = 0.5196\ \text{mA}$$</li>
+<li><b>컬렉터 전압.</b> $I_C = \alpha I_E = \tfrac{100}{101}(0.5196) = 0.5144$ mA. $$V_o = V_C = -6 + I_C(10\ \text{k}\Omega) = -0.8558\ \text{V}$$</li>
+<li><b>영역 확인.</b> $V_E = 6 - 6.2I_E = 2.779$ V, $V_B = V_E - 0.7 = 2.079$ V. $V_C = -0.8558$ V $< V_B$이므로 컬렉터–베이스 접합이 역바이어스다. 활성 영역 가정이 맞다.</li>
+</ol>
+<p class="ans"><b>답</b> $I_E = 0.5196$ mA, $V_o = -0.8558$ V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>$R_{BB}/(\beta+1) = 1.114$ kΩ은 6.2 kΩ에 비해 작지 않다. 베이스 전류를 무시하면 $I_E = 0.6129$ mA로 크게 틀린다.</li><li>같은 회로가 중간 2023 #5에 전원만 ±3 V로 바뀌어 다시 나왔다.</li></ul>

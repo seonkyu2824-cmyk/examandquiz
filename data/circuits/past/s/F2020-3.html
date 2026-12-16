@@ -1,0 +1,13 @@
+<!-- F2020-3 · 2020 기말 #3 (20점) · NMOS 소스 폴로어 + 다이오드 접속 부하 — W/L 비와 V_dd 최솟값 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td>쓰는 식</td><td>포화 전류 $I_D = \tfrac12\mu_nC_{ox}(W/L)V_{OV}^2$, $V_{OV} = V_{GS} - V_t$. 포화 조건 $V_{DS} \ge V_{OV}$</td></tr></tbody></table></div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>같은 전류.</b> $Q_1$과 $Q_2$는 직렬이라 드레인 전류가 같다. $Q_2$는 게이트와 드레인이 묶여 $V_{DS} = V_{GS} > V_{OV}$이므로 항상 포화다. $Q_1$도 포화로 가정한다.</li>
+<li><b>과구동 전압.</b> $$V_{GS1} = V_{in} - V_{out} = 8 - 3 = 5\ \text{V} \;\Rightarrow\; V_{OV1} = 4\ \text{V}$$ $$V_{GS2} = V_{out} = 3\ \text{V} \;\Rightarrow\; V_{OV2} = 2\ \text{V}$$</li>
+<li><b>(a) 전류식의 비.</b> $\mu_nC_{ox}$가 같으므로 $$\tfrac12\mu_nC_{ox}\left(\tfrac WL\right)_1(4)^2 = \tfrac12\mu_nC_{ox}\left(\tfrac WL\right)_2(2)^2 \;\Rightarrow\; \frac{(W/L)_2}{(W/L)_1} = \frac{16}{4} = 4$$</li>
+<li><b>(b) $Q_1$의 포화 조건.</b> $V_{DS1} = V_{dd} - V_{out} \ge V_{OV1}$ $$V_{dd} - 3 \ge 4 \;\Rightarrow\; V_{dd} \ge 7\ \text{V}$$</li>
+</ol>
+<p class="ans"><b>답</b> (a) $(W/L)_2/(W/L)_1 = 4$ (b) $V_{dd,\min} = 7$ V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>(a)에서 $V_{dd}$가 식에 나오지 않는다. 힌트와 맞는다.</li><li>$V_{dd} = 7$ V는 $Q_1$이 포화와 트라이오드의 경계($V_{DS1} = V_{OV1}$)에 있는 값이다.</li></ul>
