@@ -1,0 +1,19 @@
+<!-- N3-2 · 모의 3회 #2 (25점, (a) 9/(b) 6/(c) 10) · npn DC 설계 — v_BE 환산과 R_C, R_E — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td>$i_C = I_Se^{v_{BE}/V_T}$에서 $v_{BE2} - v_{BE1} = V_T\ln\dfrac{I_{C2}}{I_{C1}}$, $I_E = \dfrac{I_C}{\alpha} = \dfrac{\beta+1}{\beta}I_C$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/N3-2_s.svg" alt="N3-2 풀이 그림" style="width:min(100%,302px);height:auto"></p>
+<figcaption>베이스가 0 V이므로 이미터는 $-v_{BE}$이다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) $v_{BE}$ 환산.</b> 전류가 절반이 되므로 $v_{BE}$가 조금 줄어든다. $$v_{BE} = 0.7 + 0.025\ln\frac{0.5}{1} = 0.7 -0.01733 = 0.6827\ \text{V}$$</li>
+<li><b>(b) $R_C$.</b> $$R_C = \frac{2.5 - V_C}{I_C} = \frac{2.5 - 1}{0.5} = 3\ \text{k}\Omega$$</li>
+<li><b>(c) $R_E$.</b> $V_E = 0 - v_{BE} = -0.6827$ V, $I_E = \dfrac{101}{100}(0.5) = 0.505$ mA이므로 $$R_E = \frac{-0.6827 - (-2.5)}{0.505} = \frac{1.817}{0.505} = 3.599\ \text{k}\Omega$$</li>
+<li><b>활성 확인.</b> $V_C = 1$ V > $V_B = 0$ V이므로 컬렉터–베이스 접합은 역방향이고, 이미터–베이스 접합은 순방향이다. 활성 영역이다($V_{CE} = 1.683$ V).</li>
+</ol>
+<p class="ans"><b>답</b> (a) $v_{BE} = 0.6827$ V (b) $R_C = 3$ kΩ (c) $R_E = 3.599$ kΩ, 활성 영역</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>$v_{BE} = 0.7$ V를 환산하지 않고 쓰면 $R_E = 3.564$ kΩ이 된다. 차이는 작지만, 기준 전류를 따로 준 문제는 환산을 요구하는 것이다.</li><li>$R_E$에는 $I_C$가 아니라 $I_E$가 흐른다.</li></ul>

@@ -1,0 +1,56 @@
+{
+  "id": "new-n3",
+  "subject": "circuits",
+  "title": "새 문제 모의 3회 (4문항)",
+  "verified": true,
+  "note": "기출 유형을 따라 회로도와 수치를 새로 만든 문제입니다. 4문항, 각 25점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "format": "html",
+  "base": "data/circuits/new/",
+  "preamble": "preamble.html",
+  "source": {
+    "bundle": "04_전자전기공학실험/06_fin_project/사이트인계/새문제/",
+    "set": "N3"
+  },
+  "items": [
+    {
+      "no": 1,
+      "id": "N3-1",
+      "type": "essay",
+      "label": "모의 3회 #1",
+      "topic": "op-amp와 다이오드 — 귀환이 걸릴 때와 끊길 때",
+      "exam": null,
+      "bodyFile": "q/N3-1.html",
+      "solutionFile": "s/N3-1.html"
+    },
+    {
+      "no": 2,
+      "id": "N3-2",
+      "type": "essay",
+      "label": "모의 3회 #2",
+      "topic": "npn DC 설계 — v_BE 환산과 R_C, R_E",
+      "exam": null,
+      "bodyFile": "q/N3-2.html",
+      "solutionFile": "s/N3-2.html"
+    },
+    {
+      "no": 3,
+      "id": "N3-3",
+      "type": "essay",
+      "label": "모의 3회 #3",
+      "topic": "전류원 부하 CS 증폭기 — 드레인과 게이트 사이의 R_G",
+      "exam": null,
+      "bodyFile": "q/N3-3.html",
+      "solutionFile": "s/N3-3.html"
+    },
+    {
+      "no": 4,
+      "id": "N3-4",
+      "type": "essay",
+      "label": "모의 3회 #4",
+      "topic": "[예상 유형] CS 완성 증폭기(R_S 바이패스) — I_D, R_in, R_o, G_v",
+      "exam": null,
+      "bodyFile": "q/N3-4.html",
+      "solutionFile": "s/N3-4.html"
+    }
+  ]
+}

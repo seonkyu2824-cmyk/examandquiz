@@ -1,0 +1,49 @@
+<!-- N6-1 · 보충 #1 (25점, (a) 17/(b) 8) · 다이오드 VTC — 직렬 저항에 병렬인 다이오드 한 쌍 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td>다이오드의 전압은 2 kΩ의 전압 $V_I - V_O$이다. 모두 off이면 분압 $V_O = \dfrac{3}{2+3}V_I$, $D_1$이 켜지면 $V_O = V_I - V_D$, $D_2$가 켜지면 $V_O = V_I + V_D$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<svg viewBox="0 0 560 360" style="max-width:560px" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<line x1="40" y1="176.0" x2="548" y2="176.0" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<line x1="285.0" y1="338" x2="285.0" y2="12" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="546" y="168.0" text-anchor="end" font-style="italic">V<tspan dy="4" font-size="10">I</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<text x="293.0" y="22" font-style="italic">V<tspan dy="4" font-size="10">O</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<line x1="75.2" y1="172.0" x2="75.2" y2="180.0" stroke="#1f2430"/>
+<text x="75.2" y="194.0" text-anchor="middle" font-size="11" fill="#1f2430">−5</text>
+<line x1="494.8" y1="172.0" x2="494.8" y2="180.0" stroke="#1f2430"/>
+<text x="494.8" y="194.0" text-anchor="middle" font-size="11" fill="#1f2430">5</text>
+<line x1="281.0" y1="291.4" x2="289.0" y2="291.4" stroke="#1f2430"/>
+<text x="277.0" y="295.4" text-anchor="end" font-size="11" fill="#1f2430">−4</text>
+<line x1="281.0" y1="233.7" x2="289.0" y2="233.7" stroke="#1f2430"/>
+<text x="277.0" y="237.7" text-anchor="end" font-size="11" fill="#1f2430">−2</text>
+<line x1="281.0" y1="118.3" x2="289.0" y2="118.3" stroke="#1f2430"/>
+<text x="277.0" y="122.3" text-anchor="end" font-size="11" fill="#1f2430">2</text>
+<line x1="281.0" y1="60.6" x2="289.0" y2="60.6" stroke="#1f2430"/>
+<text x="277.0" y="64.6" text-anchor="end" font-size="11" fill="#1f2430">4</text>
+<line x1="358.4" y1="145.7" x2="358.4" y2="176.0" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="358.4" y1="145.7" x2="285.0" y2="145.7" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="211.6" y1="206.3" x2="211.6" y2="176.0" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="211.6" y1="206.3" x2="285.0" y2="206.3" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<path d="M75.2,300.0 L211.6,206.3 L358.4,145.7 L494.8,52.0" fill="none" stroke="#2563a8" stroke-width="2.6"/>
+<circle cx="358.4" cy="145.7" r="4" fill="#c0392b"/>
+<text x="366.4" y="163.7" text-anchor="start" fill="#c0392b" font-weight="700">(1.75, 1.05)</text>
+<circle cx="211.6" cy="206.3" r="4" fill="#c0392b"/>
+<text x="203.6" y="198.3" text-anchor="end" fill="#c0392b" font-weight="700">(−1.75, −1.05)</text>
+<text x="238.8" y="138.5" text-anchor="middle" fill="#2563a8">기울기 3/5</text>
+<text x="465.4" y="106.8" text-anchor="middle" fill="#2563a8">기울기 1</text>
+<text x="100.4" y="248.1" text-anchor="middle" fill="#2563a8">기울기 1</text>
+</svg>
+<figcaption>전달 특성. 가운데 구간은 분압(기울기 3/5)이고, 바깥 구간은 출력이 입력을 0.7 V 차이로 따라간다(기울기 1).</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>모두 off로 가정.</b> 전류는 2 kΩ과 3 kΩ을 차례로 지난다. $V_O = \dfrac{3}{2+3}V_I = 0.6V_I$이고, 다이오드에 걸리는 전압은 2 kΩ의 전압 $V_I - V_O = 0.4V_I$이다.</li>
+<li><b>위쪽 경계.</b> $D_1$은 $V_I - V_O = 0.7$ V에서 켜진다. $V_I = 0.7/0.4 = 1.75$ V이고 $V_O = 0.6\times 1.75 = 1.05$ V이다. $V_I > 1.75$ V에서는 2 kΩ의 전압이 0.7 V로 고정되어 $V_O = V_I - 0.7$이다.</li>
+<li><b>아래쪽 경계.</b> $D_2$는 $V_O - V_I = 0.7$ V에서 켜진다. $V_I = -0.7/0.4 = -1.75$ V이고 $V_O = -1.05$ V이다. $V_I < -1.75$ V에서는 $V_O = V_I + 0.7$이다.</li>
+<li><b>(a) 정리.</b> $$V_O = \begin{cases} V_I + 0.7\ \text{V} & V_I \le -1.75\ \text{V} \\ 0.6V_I & -1.75\ \text{V} \le V_I \le 1.75\ \text{V} \\ V_I - 0.7\ \text{V} & V_I \ge 1.75\ \text{V} \end{cases}$$</li>
+<li><b>(b) $V_I = 5$ V.</b> $V_I > 1.75$ V이므로 $D_1$이 켜진다. $V_O = 5 - 0.7 = 4.3$ V이고, 3 kΩ의 전류 $4.3/3 = 1.433$ mA는 2 kΩ의 전류 $0.7/2 = 0.35$ mA와 $D_1$의 전류를 더한 것이다. $$I_{D1} = 1.433 - 0.35 = 1.083\ \text{mA}$$ 애노드에서 캐소드로 흐르는 양의 전류이므로 켜졌다는 가정이 맞다. $D_2$에는 역방향으로 0.7 V가 걸려 꺼져 있다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) 꺾이는 점 $(-1.75, -1.05)$ V와 $(1.75, 1.05)$ V, 기울기 1 → 3/5 → 1 (b) $D_1$, $I_{D1} = 1.083$ mA</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>경계에서 식이 이어져야 한다. $V_I = 1.75$ V에서 $V_I - 0.7 = 1.05$ V로 분압 값과 같다.</li><li>다이오드가 출력과 접지 사이에 있으면 켜진 뒤의 기울기가 0이지만, 직렬 저항에 병렬이면 1이다. 다이오드가 고정하는 전압이 $V_O$가 아니라 $V_I - V_O$이기 때문이다.</li><li>꺾이는 점은 $V_I = 0.7$ V가 아니다. 0.7 V가 되어야 하는 것은 2 kΩ의 전압이다.</li></ul>

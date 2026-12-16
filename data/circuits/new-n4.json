@@ -1,0 +1,56 @@
+{
+  "id": "new-n4",
+  "subject": "circuits",
+  "title": "새 문제 모의 4회 (4문항)",
+  "verified": true,
+  "note": "기출 유형을 따라 회로도와 수치를 새로 만든 문제입니다. 4문항, 각 25점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "format": "html",
+  "base": "data/circuits/new/",
+  "preamble": "preamble.html",
+  "source": {
+    "bundle": "04_전자전기공학실험/06_fin_project/사이트인계/새문제/",
+    "set": "N4"
+  },
+  "items": [
+    {
+      "no": 1,
+      "id": "N4-1",
+      "type": "essay",
+      "label": "모의 4회 #1",
+      "topic": "+ 단자에 저항과 전원이 있는 반전 증폭기",
+      "exam": null,
+      "bodyFile": "q/N4-1.html",
+      "solutionFile": "s/N4-1.html"
+    },
+    {
+      "no": 2,
+      "id": "N4-2",
+      "type": "essay",
+      "label": "모의 4회 #2",
+      "topic": "맞댄 제너 다이오드 리미터 VTC",
+      "exam": null,
+      "bodyFile": "q/N4-2.html",
+      "solutionFile": "s/N4-2.html"
+    },
+    {
+      "no": 3,
+      "id": "N4-3",
+      "type": "essay",
+      "label": "모의 4회 #3",
+      "topic": "[예상 유형] 공통 게이트(CG) 증폭기 — 전류원 바이어스",
+      "exam": null,
+      "bodyFile": "q/N4-3.html",
+      "solutionFile": "s/N4-3.html"
+    },
+    {
+      "no": 4,
+      "id": "N4-4",
+      "type": "essay",
+      "label": "모의 4회 #4",
+      "topic": "[예상 유형] 이미터 저항 일부만 바이패스한 CE 증폭기",
+      "exam": null,
+      "bodyFile": "q/N4-4.html",
+      "solutionFile": "s/N4-4.html"
+    }
+  ]
+}

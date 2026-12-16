@@ -34,7 +34,26 @@ window.EXAM_SUBJECTS = [
     { id: "b-mc", title: "B급 객관식", group: "B급 객관식",
       count: 33, verified: true, note: "B급: 교안에는 있으나 강의에서 말로 다루지 않은 내용(중요도 낮음). 범위 5~10장." }
   ] },
-  { id: "circuits", name: "전자전기공학실험", examDate: null, sets: [] },
+  { id: "circuits", name: "전자전기공학실험", examDate: null, sets: [
+    { id: "new-n1", title: "새 문제 모의 1회 (4문항)", group: "새 문제 (기출 유형)",
+      count: 4, verified: true,
+      note: "기출 유형을 따라 회로도와 수치를 새로 만든 문제입니다. 4문항, 각 25점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." },
+    { id: "new-n2", title: "새 문제 모의 2회 (4문항)", group: "새 문제 (기출 유형)",
+      count: 4, verified: true,
+      note: "기출 유형을 따라 회로도와 수치를 새로 만든 문제입니다. 4문항, 각 25점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." },
+    { id: "new-n3", title: "새 문제 모의 3회 (4문항)", group: "새 문제 (기출 유형)",
+      count: 4, verified: true,
+      note: "기출 유형을 따라 회로도와 수치를 새로 만든 문제입니다. 4문항, 각 25점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." },
+    { id: "new-n4", title: "새 문제 모의 4회 (4문항)", group: "새 문제 (기출 유형)",
+      count: 4, verified: true,
+      note: "기출 유형을 따라 회로도와 수치를 새로 만든 문제입니다. 4문항, 각 25점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." },
+    { id: "new-n5", title: "새 문제 모의 5회 (4문항)", group: "새 문제 (기출 유형)",
+      count: 4, verified: true,
+      note: "기출 유형을 따라 회로도와 수치를 새로 만든 문제입니다. 4문항, 각 25점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." },
+    { id: "new-n6", title: "새 문제 보충 (2문항)", group: "새 문제 (기출 유형)",
+      count: 2, verified: true,
+      note: "기출 유형을 따라 회로도와 수치를 새로 만든 문제입니다. 2문항, 각 25점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." }
+  ] },
   { id: "dataai", name: "데이터분석과AI기초", examDate: "2026-12-12", sets: [
     { id: "mock-01", title: "1회 모의고사 (범위: 1~11주차)", group: "모의고사",
       count: 24, verified: true, note: "시간 50분, 100점. T/F 12, 모두 고르기 4, 빈칸·실행 결과·계산 8문항." },

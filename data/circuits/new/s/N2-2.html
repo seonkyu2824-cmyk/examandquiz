@@ -1,0 +1,19 @@
+<!-- N2-2 · 모의 2회 #2 (25점, (a) 12/(b) 6/(c) 7) · pnp 분압 바이어스 DC — I_E, V_C, 활성 확인 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td>테브난 등가 $V_{BB}$, $R_{BB}$. 이미터–베이스 고리 $5 = I_ER_E + 0.7 + \dfrac{I_E}{\beta+1}R_{BB} + V_{BB}$. $I_C = \alpha I_E$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/N2-2_s.svg" alt="N2-2 풀이 그림" style="width:min(100%,470px);height:auto"></p>
+<figcaption>베이스 분압을 테브난 등가로 바꾼 회로. pnp의 베이스 전류는 베이스에서 $V_{BB}$ 쪽으로 나간다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>테브난 등가.</b> $$\begin{gathered} V_{BB} = -5 + 10\times\frac{150}{100+150} = 1\ \text{V} \\[6pt] R_{BB} = 100\parallel 150 = 60\ \text{k}\Omega \end{gathered}$$</li>
+<li><b>(a) 이미터 전류.</b> +5 V에서 $R_E$, 이미터–베이스 접합, $R_{BB}$를 지나 $V_{BB}$까지 KVL을 세운다. $I_B = I_E/101$이므로 $$I_E = \frac{5 - 0.7 - 1}{4.3 + 60/101} = 0.6743\ \text{mA}$$</li>
+<li><b>(b) 컬렉터 전압.</b> $I_C = \dfrac{100}{101}I_E = 0.6676$ mA가 $R_C$를 지나 −5 V로 흐른다. $$V_C = -5 + 5.1\times 0.6676 = -1.595\ \text{V}$$</li>
+<li><b>(c) 활성 확인.</b> $V_E = 5 - 4.3I_E = 2.101$ V, $V_B = V_E - 0.7 = 1.401$ V이므로 $$V_{EC} = 2.101 - (-1.595) = 3.696\ \text{V}$$ 이미터–베이스 접합은 순방향이고, $V_C$가 $V_B$보다 2.996 V 낮아 컬렉터–베이스 접합은 역방향이다. 따라서 활성 영역이라는 가정이 맞다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $I_E = 0.6743$ mA (b) $V_C = -1.595$ V (c) $V_{EC} = 3.696$ V, 활성 영역</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>베이스 전류를 무시하면 $I_E = 3.3/4.3 = 0.7674$ mA로 약 13.82 % 크다. $R_{BB}/(\beta+1)$ 항을 빼면 안 되는 크기이다.</li><li>pnp는 활성 영역에서 $V_E > V_B > V_C$이다. 전압의 순서가 이와 다르면 부호를 잘못 잡은 것이다.</li></ul>

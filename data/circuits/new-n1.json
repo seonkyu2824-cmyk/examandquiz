@@ -1,0 +1,56 @@
+{
+  "id": "new-n1",
+  "subject": "circuits",
+  "title": "새 문제 모의 1회 (4문항)",
+  "verified": true,
+  "note": "기출 유형을 따라 회로도와 수치를 새로 만든 문제입니다. 4문항, 각 25점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "format": "html",
+  "base": "data/circuits/new/",
+  "preamble": "preamble.html",
+  "source": {
+    "bundle": "04_전자전기공학실험/06_fin_project/사이트인계/새문제/",
+    "set": "N1"
+  },
+  "items": [
+    {
+      "no": 1,
+      "id": "N1-1",
+      "type": "essay",
+      "label": "모의 1회 #1",
+      "topic": "2단 op-amp — 반전 증폭기와 가중 가산기",
+      "exam": null,
+      "bodyFile": "q/N1-1.html",
+      "solutionFile": "s/N1-1.html"
+    },
+    {
+      "no": 2,
+      "id": "N1-2",
+      "type": "essay",
+      "label": "모의 1회 #2",
+      "topic": "다이오드 VTC — 양쪽에서 잘리는 분로 클램프",
+      "exam": null,
+      "bodyFile": "q/N1-2.html",
+      "solutionFile": "s/N1-2.html"
+    },
+    {
+      "no": 3,
+      "id": "N1-3",
+      "type": "essay",
+      "label": "모의 1회 #3",
+      "topic": "NMOS 분압 바이어스 — 포화를 유지하는 R_D의 최댓값",
+      "exam": null,
+      "bodyFile": "q/N1-3.html",
+      "solutionFile": "s/N1-3.html"
+    },
+    {
+      "no": 4,
+      "id": "N1-4",
+      "type": "essay",
+      "label": "모의 1회 #4",
+      "topic": "CE 완성 증폭기(R_E 바이패스) — DC, R_in, R_o, G_v",
+      "exam": null,
+      "bodyFile": "q/N1-4.html",
+      "solutionFile": "s/N1-4.html"
+    }
+  ]
+}

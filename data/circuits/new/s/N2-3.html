@@ -1,0 +1,21 @@
+<!-- N2-3 · 모의 2회 #3 (25점, (a) 13/(b) 5/(c) 7) · 다이오드 접속 NMOS 두 개의 직렬 — W/L이 다른 경우 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td>$I_D = \dfrac12 k'_n\dfrac WL V_{OV}^2$ (두 소자의 전류가 같다), $6 = 1.5I_D + V_{GS1} + V_{GS2}$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/N2-3_s.svg" alt="N2-3 풀이 그림" style="width:min(100%,357px);height:auto"></p>
+<figcaption>같은 전류가 저항, $Q_1$, $Q_2$를 차례로 지난다. $V_{D2} = V_{GS2}$, $V_{D1} = V_{GS1} + V_{GS2}$이다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>영역.</b> 게이트와 드레인이 연결되어 $V_{DS} = V_{GS} > V_{GS} - V_t$이므로 켜져 있으면 항상 포화 영역이다.</li>
+<li><b>전류가 같다.</b> $\dfrac12(2)V_{OV1}^2 = \dfrac12(8)V_{OV2}^2$에서 $V_{OV1} = 2V_{OV2}$이다. $W/L$이 4배이면 $V_{OV}$는 절반이면 된다.</li>
+<li><b>KVL.</b> $y = V_{OV2}$로 두면 $I_D = 4y^2$이고 $V_{GS1} + V_{GS2} = 1.6 + 3y$이다. $$\begin{gathered} 6 = 1.5(4y^2) + 1.6 + 3y \\[4pt] \Rightarrow\ 6y^2 + 3y - 4.4 = 0 \\[4pt] \Rightarrow\ y = 0.6421\ \text{V}\ \text{또는}\ {-1.142}\ \text{V} \end{gathered}$$ $y < 0$이면 $V_{GS2} < V_t$로 꺼진 상태이므로 −1.142 V는 버린다.</li>
+<li><b>(a) 전류.</b> $$I_D = 4(0.6421)^2 = 1.649\ \text{mA}$$</li>
+<li><b>(b) $V_{D1}$.</b> $$V_{D1} = 6 - 1.5\times 1.649 = 3.526\ \text{V}$$</li>
+<li><b>(c) $V_{GS}$와 포화 확인.</b> $V_{OV1} = 2y = 1.284$ V이므로 $$\begin{gathered} V_{GS1} = 0.8 + 1.284 = 2.084\ \text{V} \\[6pt] V_{GS2} = 0.8 + 0.6421 = 1.442\ \text{V} \end{gathered}$$ 두 소자 모두 $V_{GS} > V_t$이고 $V_{DS} = V_{GS} > V_{OV}$이므로 포화 영역이다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $I_D = 1.649$ mA (b) $V_{D1} = 3.526$ V (c) $V_{GS1} = 2.084$ V, $V_{GS2} = 1.442$ V, 모두 포화</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>$V_{GS1} + V_{GS2} = 2.084 + 1.442 = 3.526$ V로 (b)와 같다.</li><li>$V_{GS1} = V_{GS2}$로 두면 틀린다. 그것은 두 소자의 $W/L$이 같을 때만 맞다.</li><li>주어진 값은 $k'_n(W/L)$이다. $W/L$을 한 번 더 곱하지 않는다.</li></ul>

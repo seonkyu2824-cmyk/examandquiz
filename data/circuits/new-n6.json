@@ -1,0 +1,36 @@
+{
+  "id": "new-n6",
+  "subject": "circuits",
+  "title": "새 문제 보충 (2문항)",
+  "verified": true,
+  "note": "기출 유형을 따라 회로도와 수치를 새로 만든 문제입니다. 2문항, 각 25점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "format": "html",
+  "base": "data/circuits/new/",
+  "preamble": "preamble.html",
+  "source": {
+    "bundle": "04_전자전기공학실험/06_fin_project/사이트인계/새문제/",
+    "set": "N6"
+  },
+  "items": [
+    {
+      "no": 1,
+      "id": "N6-1",
+      "type": "essay",
+      "label": "보충 #1",
+      "topic": "다이오드 VTC — 직렬 저항에 병렬인 다이오드 한 쌍",
+      "exam": null,
+      "bodyFile": "q/N6-1.html",
+      "solutionFile": "s/N6-1.html"
+    },
+    {
+      "no": 2,
+      "id": "N6-2",
+      "type": "essay",
+      "label": "보충 #2",
+      "topic": "[예상 유형] R_S를 바이패스하지 않은 CS 증폭기 — I_D, R_in, G_v",
+      "exam": null,
+      "bodyFile": "q/N6-2.html",
+      "solutionFile": "s/N6-2.html"
+    }
+  ]
+}

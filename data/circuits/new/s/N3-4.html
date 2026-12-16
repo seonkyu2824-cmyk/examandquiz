@@ -1,0 +1,25 @@
+<!-- N3-4 · 모의 3회 #4 (25점, (a) 10/(b) 4/(c) 4/(d) 7) · [예상 유형] CS 완성 증폭기(R_S 바이패스) — I_D, R_in, R_o, G_v — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td>$I_D = \dfrac12 k'_n\dfrac WL V_{OV}^2$, $g_m = k'_n\dfrac WL V_{OV}$, $r_o = \dfrac{V_A}{I_D}$, $G_v = -\dfrac{R_{in}}{R_{in}+R_{sig}}\,g_m(r_o\parallel R_D\parallel R_L)$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/N3-4_dc.svg" alt="N3-4 DC 회로" style="width:min(100%,376px);height:auto"></p>
+<figcaption>DC 회로. 커패시터를 모두 개방한 것이다.</figcaption>
+</figure>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/N3-4_ss.svg" alt="N3-4 소신호 등가회로" style="width:min(100%,850px);height:auto"></p>
+<figcaption>소신호 등가회로. $C_S$가 단락이므로 소스가 접지이다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) DC.</b> $V_G = 15\times\dfrac{3}{6+3} = 5$ V이고 $V_{OV} = V_G - V_t - 3I_D = 4 - 3\left(\dfrac12V_{OV}^2\right)$이다. $$\begin{gathered} 1.5V_{OV}^2 + V_{OV} - 4 = 0 \\[4pt] \Rightarrow\ V_{OV} = 1.333\ \text{V}\ \text{또는}\ {-2}\ \text{V} \end{gathered}$$ 음의 근은 $V_{GS} < V_t$이므로 버린다. $$I_D = \frac12(1.333)^2 = 0.8889\ \text{mA}$$</li>
+<li><b>포화 확인.</b> $V_S = 3I_D = 2.667$ V, $V_D = 15 - 6I_D = 9.667$ V이므로 $V_{DS} = 7$ V > $V_{OV} = 1.333$ V이다. 포화 영역이다.</li>
+<li><b>소신호 파라미터.</b> $$\begin{gathered} g_m = 1\times 1.333 = 1.333\ \text{mA/V} \\[6pt] r_o = \frac{60}{0.8889} = 67.5\ \text{k}\Omega \end{gathered}$$</li>
+<li><b>(b) 입력 저항.</b> $R_{in} = R_{G1}\parallel R_{G2} = 6\parallel 3 = 2$ MΩ.</li>
+<li><b>(c) 출력 저항.</b> $v_{sig} = 0$이면 $g_mv_{gs} = 0$이므로 $$R_o = R_D\parallel r_o = 6\parallel 67.5 = 5.510\ \text{k}\Omega$$</li>
+<li><b>(d) 전체 이득.</b> $r_o\parallel R_D\parallel R_L = 3.776$ kΩ이므로 $A_v = -1.333\times 3.776 = -5.035$ V/V이고 $$G_v = \frac{2000}{2000+100}\times(-5.035) = -4.795\ \text{V/V}$$</li>
+</ol>
+<p class="ans"><b>답</b> (a) $I_D = 0.8889$ mA, $V_{DS} = 7$ V > $V_{OV}$로 포화 (b) $R_{in} = 2$ MΩ (c) $R_o = 5.510$ kΩ (d) $G_v = -4.795$ V/V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>$g_m = 2I_D/V_{OV}$로 다시 구해도 $2(0.8889)/1.333 = 1.333$ mA/V로 같다.</li><li>게이트 저항이 MΩ 단위라 $R_{sig} = 100$ kΩ에서도 입력 신호가 5 %쯤만 줄어든다.</li><li>$R_S$는 바이패스되므로 이득 식에 들어가지 않는다. DC 식에는 들어간다.</li></ul>

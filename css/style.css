@@ -231,6 +231,8 @@ textarea.essay {
   background: var(--soft); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0;
 }
 .frag .q-kr img.jfig, .frag img.jfig { max-width: min(100%, 360px); }
+/* 새로 그린 회로도(SVG)는 조각이 정한 너비(width:min(100%,…px))를 그대로 쓴다 */
+.frag .q-orig img.jfig[src$=".svg"] { max-width: 100%; }
 .frag .const { font-size: 0.88rem; color: #555; }
 .frag .lect-note { font-size: 0.88rem; color: var(--muted); }
 .frag .mdisp { overflow-x: auto; }

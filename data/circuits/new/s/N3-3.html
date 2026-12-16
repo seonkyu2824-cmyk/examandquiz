@@ -1,0 +1,20 @@
+<!-- N3-3 · 모의 3회 #3 (25점, (a) 7/(b) 5/(c) 13) · 전류원 부하 CS 증폭기 — 드레인과 게이트 사이의 R_G — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td>$I_G = 0$이므로 $V_{GS} = V_D$, $g_m = \dfrac{2I_D}{V_{OV}}$, $r_o = \dfrac{V_A}{I_D}$, 드레인 노드의 KCL</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/N3-3_ss.svg" alt="N3-3 소신호 등가회로" style="width:min(100%,604px);height:auto"></p>
+<figcaption>소신호 등가회로. 이상 전류원은 교류에서 개방이고 $V_{DD}$는 접지이다. $R_G$는 입력과 출력 사이에 놓인다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>DC.</b> 게이트 전류가 0이므로 $R_G$에 DC 전류가 없고 전압 강하도 없다. 따라서 $V_{GS} = V_G = V_D = 2.5$ V이고 전류원의 1 mA가 모두 드레인으로 흐른다. $V_{DS} = V_{GS} > V_{GS} - V_t$이므로 포화 영역이다.</li>
+<li><b>(a)</b> $$\begin{gathered} V_{OV} = 2.5 - 1 = 1.5\ \text{V} \\[6pt] g_m = \frac{2(1)}{1.5} = 1.333\ \text{mA/V} \end{gathered}$$</li>
+<li><b>(b)</b> $$r_o = \frac{40}{1} = 40\ \text{k}\Omega$$</li>
+<li><b>(c) 드레인 노드의 KCL.</b> $v_{gs} = v_i$이므로 $$\begin{gathered} \frac{v_o - v_i}{R_G} + g_mv_i + \frac{v_o}{r_o} + \frac{v_o}{R_L} = 0 \\[4pt] \Rightarrow\ \frac{v_o}{v_i} = -\left(g_m - \frac1{R_G}\right)(R_G\parallel r_o\parallel R_L) \end{gathered}$$ $R_G\parallel r_o\parallel R_L = 4700\parallel 40\parallel 20 = 13.30$ kΩ이므로 $$\frac{v_o}{v_i} = -(1.333 - 0.0002128)\times 13.30 = -17.72\ \text{V/V}$$</li>
+<li><b>$R_G$를 무시한 근사.</b> $-g_m(r_o\parallel R_L) = -1.333\times 13.33 = -17.78$ V/V로 차이가 0.2997 %이다. $R_G$가 $r_o\parallel R_L$보다 훨씬 크기 때문이다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $V_{OV} = 1.5$ V, $g_m = 1.333$ mA/V (b) $r_o = 40$ kΩ (c) $v_o/v_i = -17.72$ V/V ($R_G$를 무시하면 −17.78 V/V)</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>$V_{GS} = V_D$를 알아보는 것이 첫 단계이다. $k'_n(W/L)$이 주어지지 않아도 $g_m = 2I_D/V_{OV}$로 구할 수 있다.</li><li>이상 전류원은 DC에서 1 mA이지만 교류에서는 저항이 ∞이다. 부하는 $r_o$와 $R_L$이 정한다.</li></ul>

@@ -1,0 +1,25 @@
+<!-- N2-4 · 모의 2회 #4 (25점, (a) 9/(b) 4/(c) 7/(d) 5) · [예상 유형] 소스 폴로어(CD) 완성 회로 — I_D, R_in, G_v, R_o — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td>$I_D = \dfrac12 k'_n\dfrac WL V_{OV}^2$, $g_m = k'_n\dfrac WL V_{OV}$, $r_o = \dfrac{V_A}{I_D}$, $A_v = \dfrac{R'}{R' + 1/g_m}$ ($R' = r_o\parallel R_S\parallel R_L$), $R_o = \dfrac1{g_m}\parallel R_S\parallel r_o$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/N2-4_dc.svg" alt="N2-4 DC 회로" style="width:min(100%,390px);height:auto"></p>
+<figcaption>DC 회로. 드레인이 $V_{DD}$에 바로 연결되어 $V_D = 10$ V이다.</figcaption>
+</figure>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/N2-4_ss.svg" alt="N2-4 소신호 등가회로" style="width:min(100%,833px);height:auto"></p>
+<figcaption>소신호 등가회로(T 모델). 드레인은 교류 접지이므로 $r_o$는 소스와 접지 사이에 놓인다. 게이트로는 전류가 들어가지 않는다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) DC.</b> $V_G = 10\times\dfrac{4.7}{4.7+4.7} = 5$ V이고 $I_D = V_{OV}^2$이다. $V_{OV} = V_G - V_t - 4I_D$에 넣으면 $$\begin{gathered} 4V_{OV}^2 + V_{OV} - 4 = 0 \\[4pt] \Rightarrow\ V_{OV} = 0.8828\ \text{V}\ \text{또는}\ {-1.133}\ \text{V} \end{gathered}$$ 음의 근은 $V_{GS} < V_t$이므로 버린다. $$I_D = 0.8828^2 = 0.7793\ \text{mA}$$</li>
+<li><b>포화 확인.</b> $V_S = 4I_D = 3.117$ V, $V_{DS} = 10 - 3.117 = 6.883$ V > $V_{OV}$이므로 포화 영역이다.</li>
+<li><b>소신호 파라미터.</b> $$\begin{gathered} g_m = 2\times 0.8828 = 1.766\ \text{mA/V}\ \left(\frac1{g_m} = 566.4\ \Omega\right) \\[6pt] r_o = \frac{50}{0.7793} = 64.16\ \text{k}\Omega \end{gathered}$$</li>
+<li><b>(b) 입력 저항.</b> 게이트 전류가 0이므로 바이어스 저항만 보인다. $$R_{in} = 4.7\parallel 4.7 = 2.35\ \text{M}\Omega$$</li>
+<li><b>(c) 전체 이득.</b> 소스에서 본 저항은 $R' = 64.16\parallel 4\parallel 2 = 1.306$ kΩ이다. 게이트 전압이 $1/g_m$과 $R'$에 나뉜다. $$\begin{gathered} A_v = \frac{1.306}{1.306 + 0.5664} = 0.6975 \\[6pt] G_v = \frac{2350}{2350+50}\times 0.6975 = 0.6830\ \text{V/V} \end{gathered}$$</li>
+<li><b>(d) 출력 저항.</b> $v_{sig} = 0$이면 게이트가 0 V이므로 소스에서 $1/g_m$, $R_S$, $r_o$가 병렬로 보인다. $$R_o = 0.5664\parallel 4\parallel 64.16 = 0.4923\ \text{k}\Omega\ (492.3\ \Omega)$$</li>
+</ol>
+<p class="ans"><b>답</b> (a) $I_D = 0.7793$ mA, $V_{DS} = 6.883$ V > $V_{OV}$로 포화 (b) $R_{in} = 2.35$ MΩ (c) $G_v = 0.6830$ V/V (d) $R_o = 492.3$ Ω</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>소스 폴로어의 이득은 양수이고 1보다 작다. 음수가 나오거나 1을 넘으면 식을 잘못 세운 것이다.</li><li>강의 자료의 $R_o = 1/g_m$은 트랜지스터만 본 값이다. 완성 회로에서는 $R_S$와 $r_o$가 병렬로 더해져 조금 작아진다.</li><li>$r_o$는 $R_S$보다 훨씬 커서 영향이 작지만, $V_A$가 주어졌으므로 넣는다.</li></ul>

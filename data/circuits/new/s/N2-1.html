@@ -1,0 +1,18 @@
+<!-- N2-1 · 모의 2회 #1 (25점, (a) 9/(b) 6/(c) 10) · 비반전 증폭기 — 부하 전류와 op-amp 출력 전류 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td>$V_o = \left(1 + \dfrac{R_f}{R_1}\right)V_i$, $I_L = V_o/R_L$, 출력 노드의 KCL $i_O = I_L + i_f$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/N2-1_s.svg" alt="N2-1 풀이 그림" style="width:min(100%,676px);height:auto"></p>
+<figcaption>출력 전류 $i_O$는 출력 노드에서 $R_L$과 귀환 저항 $R_f$로 나뉜다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 출력 전압.</b> 포화하지 않는다고 가정하면 $v_- = v_+ = 2$ V이다. $R_1$과 $R_f$에 같은 전류가 흐르므로 $$V_o = \left(1 + \frac{12}{4}\right)(2) = 4\times 2 = 8\ \text{V}$$ $|V_o| = 8$ V < 12 V이므로 포화하지 않는다는 가정이 맞다.</li>
+<li><b>(b) 부하 전류.</b> $$I_L = \frac{V_o}{R_L} = \frac{8}{5} = 1.6\ \text{mA}$$</li>
+<li><b>(c) op-amp 출력 전류.</b> 귀환 가지의 전류는 $i_f = \dfrac{V_o - v_-}{R_f} = \dfrac{8-2}{12} = 0.5$ mA이다. 출력 노드에서 KCL을 세우면 $$i_O = I_L + i_f = 1.6 + 0.5 = 2.1\ \text{mA}$$</li>
+</ol>
+<p class="ans"><b>답</b> (a) $V_o = 8$ V (포화 아님) (b) $I_L = 1.6$ mA (c) $i_O = 2.1$ mA</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>$R_1$의 전류 $2/4 = 0.5$ mA가 $i_f$와 같다. − 단자로 들어가는 전류가 0이라는 조건과 맞다.</li><li>$i_O$와 $I_L$은 다르다. 귀환 저항으로 가는 전류도 op-amp가 공급한다.</li></ul>

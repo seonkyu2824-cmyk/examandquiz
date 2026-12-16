@@ -1,0 +1,19 @@
+<!-- N5-2 · 모의 5회 #2 (25점, (a) 15/(b) 10) · NMOS 소스 폴로어와 다이오드 접속 부하 — W/L 비 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td>$I_{D1} = I_{D2}$, $I_D = \dfrac12\mu_nC_{ox}\dfrac WL V_{OV}^2$, 포화 조건 $V_{DS} \ge V_{OV}$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/N5-2_s.svg" alt="N5-2 풀이 그림" style="width:min(100%,360px);height:auto"></p>
+<figcaption>$Q_1$의 소스와 $Q_2$의 드레인이 $V_{out}$에서 만나므로 두 소자에 같은 전류가 흐른다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>영역.</b> $Q_2$는 게이트와 드레인이 연결되어 $V_{DS2} = V_{GS2} = 2$ V > $V_{GS2} - V_t$이므로 포화 영역이다. $Q_1$은 포화로 주어졌다.</li>
+<li><b>오버드라이브 전압.</b> $V_{GS1} = V_{in} - V_{out} = 3$ V, $V_{GS2} = V_{out} = 2$ V이므로 $$\begin{gathered} V_{OV1} = 3 - 0.5 = 2.5\ \text{V} \\[6pt] V_{OV2} = 2 - 0.5 = 1.5\ \text{V} \end{gathered}$$ 둘 다 양수이므로 두 소자 모두 켜져 있다.</li>
+<li><b>(a) 같은 전류.</b> $\left(\dfrac WL\right)_1V_{OV1}^2 = \left(\dfrac WL\right)_2V_{OV2}^2$이므로 $$\frac{(W/L)_2}{(W/L)_1} = \left(\frac{V_{OV1}}{V_{OV2}}\right)^2 = \left(\frac{2.5}{1.5}\right)^2 = 2.778$$</li>
+<li><b>(b) $Q_1$의 포화 조건.</b> $V_{DS1} = V_{dd} - V_{out} \ge V_{OV1}$이므로 $$V_{dd} \ge 2 + 2.5 = 4.5\ \text{V}$$</li>
+</ol>
+<p class="ans"><b>답</b> (a) $(W/L)_2/(W/L)_1 = 2.778$ (= 25/9), $Q_2$는 포화 (b) $V_{dd} \ge 4.5$ V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>(b)는 $V_{dd} \ge V_{in} - V_t = 5 - 0.5 = 4.5$ V로 바로 구해도 같다.</li><li>비의 방향에 주의한다. $V_{OV}$가 작은 $Q_2$의 $W/L$이 더 커야 같은 전류가 흐른다.</li><li>$Q_1$의 $V_{GS}$는 $V_{in}$이 아니라 $V_{in} - V_{out}$이다.</li></ul>
