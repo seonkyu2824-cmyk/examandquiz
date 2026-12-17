@@ -1,0 +1,19 @@
+<!-- F1-3 · 기말 모의 1회 #3 (20점, (a) 10, (b) 10) · 소오스 팔로워 — 동작점의 값을 주고 이득과 출력 저항을 묻는 형식 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:3">$A_v = \dfrac{R_S\parallel R_L}{R_S\parallel R_L + 1/g_m}$, $R_o = \dfrac1{g_m}\parallel R_S$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/F1-3_ss.svg" alt="F1-3 소신호 등가회로" style="width:min(100%,530px);height:auto"></p>
+<figcaption>소신호 등가회로(T 모델). 드레인은 신호 접지이고 게이트 전류는 0이다. $v_{sig}$가 $1/g_m$과 소오스 쪽 저항에 나뉜다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>주어진 값에서 $1/g_m$ 만들기.</b> 게이트와 소오스 사이는 신호에서 저항 $1/g_m$으로 보인다. $$\frac1{g_m} = \frac{1}{2\ \text{mA/V}} = 500\ \Omega$$</li>
+<li><b>빠지는 값 가리기.</b> $V_{DD}$와 $V_{GG}$는 DC 전압이라 신호에서 0 V이다. 드레인은 접지되고 게이트에는 $v_{sig}$가 그대로 걸린다. $I_D$는 $g_m$이 이미 주어져 있어 따로 쓰지 않는다.</li>
+<li><b>(a) 이득.</b> 커패시터가 신호에서 단락이므로 $R_S$와 $R_L$은 둘 다 소오스와 접지 사이에 있고, 병렬이다. 이 저항과 $1/g_m$이 $v_{sig}$를 나누며 출력은 아래쪽 몫이다. $$\begin{gathered} R_S\parallel R_L = 5\parallel 2 = 1.429\ \text{k}\Omega \\[6pt] A_v = \frac{1.429}{1.429+0.5} = 0.7407\ \text{V/V} \end{gathered}$$</li>
+<li><b>(b) 출력 저항.</b> $v_{sig} = 0$이면 게이트가 접지된다. 소오스에서 들여다보면 $1/g_m$을 거쳐 접지로 가는 길과 $R_S$를 거쳐 접지로 가는 길이 있으므로 병렬이다. $$R_o = 500\parallel 5000 = 454.5\ \Omega$$ 강의 자료의 $R_o = 1/g_m$은 $R_S$를 따로 두지 않은 경우이다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $A_v = 0.7407$ V/V (b) $R_o = 454.5$ Ω</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>주어진 동작점을 확인하면 $V_S = 1\times 5 = 5$ V, $V_{GS} = 7 - 5 = 2$ V이다. $V_t = 1$ V이면 $V_{OV} = 1$ V이고 $g_m = 2I_D/V_{OV} = 2$ mA/V로 주어진 값과 맞는다.</li><li style="line-height:2.4">$R_L$을 떼면 $5/5.5 = 0.9091$이다. 여기에 $R_o$와 $R_L$의 분압을 곱해도 $0.9091\times\dfrac{2000}{2000+454.5} = 0.7407$로 (a)와 같다.</li><li>소오스 팔로워의 이득은 양수이고 1보다 작다. 음수이거나 1을 넘으면 식을 잘못 세운 것이다.</li></ul>

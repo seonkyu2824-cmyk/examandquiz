@@ -1,0 +1,59 @@
+{
+  "id": "mock2-f4",
+  "subject": "circuits",
+  "title": "보충 (4문항)",
+  "verified": true,
+  "note": "푸는 순서: 1회 → 2회 → 보충 → 3회. 실험하지 않은 구성: CG, 에미터 저항이 있는 CE, CB와 에미터 팔로워. pnp 양전원의 DC. 문항당 20점이고 소문항 배점은 추정입니다. 외울 식 표가 문항 위에 있습니다. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "format": "html",
+  "base": "data/circuits/mock2/",
+  "preamble": "preamble.html",
+  "source": {
+    "bundle": "04_전자전기공학실험/06_fin_project/사이트인계/기말모의2/",
+    "set": "F4"
+  },
+  "items": [
+    {
+      "no": 1,
+      "id": "F4-1",
+      "type": "essay",
+      "label": "보충 #1",
+      "topic": "공통 게이트(CG) 증폭기 — 전류원 바이어스",
+      "exam": null,
+      "bodyFile": "q/F4-1.html",
+      "solutionFile": "s/F4-1.html"
+    },
+    {
+      "no": 2,
+      "id": "F4-2",
+      "type": "essay",
+      "label": "보충 #2",
+      "topic": "에미터 저항이 있는 CE 증폭기 — 에미터 저항의 일부만 바이패스",
+      "exam": null,
+      "bodyFile": "q/F4-2.html",
+      "solutionFile": "s/F4-2.html"
+    },
+    {
+      "no": 3,
+      "id": "F4-3",
+      "type": "essay",
+      "label": "보충 #3",
+      "topic": "공통 베이스(CB)와 에미터 팔로워(CC) — 값을 주는 형식",
+      "exam": null,
+      "bodyFile": "q/F4-3.html",
+      "solutionFile": "s/F4-3.html"
+    },
+    {
+      "no": 4,
+      "id": "F4-4",
+      "type": "essay",
+      "label": "보충 #4",
+      "topic": "pnp 회로의 DC 해석 — 양전원과 분압 바이어스",
+      "exam": null,
+      "bodyFile": "q/F4-4.html",
+      "solutionFile": "s/F4-4.html"
+    }
+  ],
+  "intro": "intro.html",
+  "introTitle": "모의를 풀기 전에 외울 식",
+  "introOpen": false
+}

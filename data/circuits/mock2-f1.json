@@ -1,0 +1,54 @@
+{
+  "id": "mock2-f1",
+  "subject": "circuits",
+  "title": "기말 모의 1회 (3문항, 50분)",
+  "verified": true,
+  "note": "푸는 순서: 1회 → 2회 → 보충 → 3회. 값을 주고 이득과 저항만 묻는 형식: CS(2020 Fall 시험 원본), CE, 소오스 팔로워. 문항당 20점이고 소문항 배점은 추정입니다. 외울 식 표가 문항 위에 있습니다. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "format": "html",
+  "base": "data/circuits/mock2/",
+  "preamble": "preamble.html",
+  "source": {
+    "bundle": "04_전자전기공학실험/06_fin_project/사이트인계/기말모의2/",
+    "set": "F1"
+  },
+  "items": [
+    {
+      "no": 1,
+      "id": "F1-1",
+      "type": "essay",
+      "label": "기말 모의 1회 #1",
+      "topic": "공통 소오스(CS) 증폭기 — 2020 Fall 시험 원본",
+      "exam": {
+        "year": 2020,
+        "no": 3,
+        "points": 20,
+        "kind": "Fall 실험 시험"
+      },
+      "bodyFile": "q/F1-1.html",
+      "solutionFile": "s/F1-1.html"
+    },
+    {
+      "no": 2,
+      "id": "F1-2",
+      "type": "essay",
+      "label": "기말 모의 1회 #2",
+      "topic": "공통 에미터(CE) 증폭기 — 컬렉터 전류를 주고 저항과 이득을 묻는 형식",
+      "exam": null,
+      "bodyFile": "q/F1-2.html",
+      "solutionFile": "s/F1-2.html"
+    },
+    {
+      "no": 3,
+      "id": "F1-3",
+      "type": "essay",
+      "label": "기말 모의 1회 #3",
+      "topic": "소오스 팔로워 — 동작점의 값을 주고 이득과 출력 저항을 묻는 형식",
+      "exam": null,
+      "bodyFile": "q/F1-3.html",
+      "solutionFile": "s/F1-3.html"
+    }
+  ],
+  "intro": "intro.html",
+  "introTitle": "모의를 풀기 전에 외울 식",
+  "introOpen": true
+}

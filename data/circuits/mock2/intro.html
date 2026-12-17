@@ -1,0 +1,15 @@
+<p><b>푸는 순서:</b> 1회 → 2회 → 보충 → 3회. 1회와 2회는 꼭 푼다. 값을 주는 형식(1회)과 DC부터 푸는 형식(2회) 가운데 어느 쪽이 나올지 알 수 없다. 시간이 없으면 3회의 1번과 2번(전달 특성)을 뺀다.</p>
+<p class="sl">모의를 풀기 전에 외울 식</p>
+<div class="tbl-wrap" style="overflow-x:auto"><table class="gv">
+<tbody>
+<tr><td style="white-space:nowrap"><b>구성</b></td><td style="white-space:nowrap"><b>$R_{in}$</b></td><td style="white-space:nowrap"><b>$R_o$</b></td><td style="white-space:nowrap"><b>$G_v$</b></td><td style="white-space:nowrap"><b>강의 자료 쪽</b></td></tr>
+<tr><td>CE</td><td>$r_\pi$</td><td>$R_C\parallel r_o$</td><td>$-\dfrac{r_\pi}{r_\pi+R_{sig}}\,g_m(R_C\parallel R_L\parallel r_o)$</td><td>bjt 12</td></tr>
+<tr><td>CE + $R_e$</td><td>$(\beta+1)(r_e+R_e)$</td><td>$R_C$</td><td>$-\dfrac{R_{in}}{R_{in}+R_{sig}}\cdot\dfrac{\alpha(R_C\parallel R_L)}{r_e+R_e}$</td><td>bjt 13–14</td></tr>
+<tr><td>CB</td><td>$r_e$</td><td>$R_C$</td><td>$\dfrac{\alpha(R_C\parallel R_L)}{R_{sig}+r_e}$</td><td>bjt 15–16</td></tr>
+<tr><td>CC</td><td>$(\beta+1)(r_e+R_L)$</td><td>$r_e$ ($R_{sig}$ 무시)</td><td>$\dfrac{(\beta+1)R_L}{(\beta+1)R_L+(\beta+1)r_e+R_{sig}}$</td><td>bjt 17</td></tr>
+<tr><td>CS</td><td>$\infty$</td><td>$R_D\parallel r_o$</td><td>$-g_m(R_D\parallel R_L\parallel r_o)$</td><td>mosfet 13</td></tr>
+<tr><td>CS + $R_s$</td><td>$\infty$</td><td>강의에 식 없음</td><td>$-\dfrac{R_D\parallel R_L}{1/g_m+R_s}$</td><td>mosfet 13, 16</td></tr>
+<tr><td>CG</td><td>$\dfrac1{g_m}$</td><td>$R_D$</td><td>$\dfrac{1/g_m}{R_{sig}+1/g_m}\,g_m(R_D\parallel R_L)$</td><td>mosfet 16</td></tr>
+<tr><td>CD</td><td>$\infty$</td><td>$\dfrac1{g_m}$</td><td>$\dfrac{R_L}{R_L+1/g_m}$</td><td>mosfet 16–17</td></tr>
+</tbody></table></div>
+<ul class="chk"><li>표는 바이어스 저항을 뺀 트랜지스터만의 값이다. 완성 회로에서는 $R_{in}$에 바이어스 저항을 병렬로 넣고, 그 $R_{in}$으로 $R_{in}/(R_{in}+R_{sig})$를 다시 계산해 $G_v$를 구한다.</li><li>얼리 효과: $V_A$를 주면 먼저 $r_o = \dfrac{V_A}{I_C}$ 또는 $\dfrac{V_A}{I_D}$를 구한다. 이득의 부하는 $r_o\parallel R_C\parallel R_L$(CS는 $r_o\parallel R_D\parallel R_L$)이고, $R_o$는 $R_L$을 뺀 $R_C\parallel r_o$(CS는 $R_D\parallel r_o$)이다. 무시하라고 하면 $r_o$를 뺀다(bjt 6, 12, mosfet 10, 13).</li><li>신호에서 빠지는 것: DC 전원은 접지, 커패시터는 단락이다. 그래서 바이패스된 $R_E$와 $R_S$는 이득에 들어가지 않는다.</li><li>소오스 팔로워(CD)의 출력 저항은 강의 식으로 $1/g_m$이고, $R_S$가 있으면 $(1/g_m)\parallel R_S$이다(교재 실험 12).</li><li>BJT: $g_m = \dfrac{I_C}{V_T}$, $r_\pi = \dfrac{\beta}{g_m} = (\beta+1)r_e$, $r_e = \dfrac{\alpha}{g_m} = \dfrac{V_T}{I_E}$. 활성 확인은 $V_C > V_B$이다(bjt 8–10).</li><li>MOSFET: $I_D = \dfrac12k_nV_{OV}^2$, $g_m = k_nV_{OV} = \dfrac{2I_D}{V_{OV}}$. 포화 확인은 $V_{DS} > V_{GS} - V_t$이다(mosfet 5, 8–10).</li></ul>

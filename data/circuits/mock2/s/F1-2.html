@@ -1,0 +1,20 @@
+<!-- F1-2 · 기말 모의 1회 #2 (20점, (a) 10, (b) 10) · 공통 에미터(CE) 증폭기 — 컬렉터 전류를 주고 저항과 이득을 묻는 형식 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:3">$g_m = \dfrac{I_C}{V_T}$, $r_\pi = \dfrac{\beta}{g_m}$, $r_o = \dfrac{V_A}{I_C}$, $R_{in} = R_{B1}\parallel R_{B2}\parallel r_\pi$, $G_v = -\dfrac{R_{in}}{R_{in}+R_{sig}}\,g_m(r_o\parallel R_C\parallel R_L)$, $R_o = R_C\parallel r_o$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/F1-2_ss.svg" alt="F1-2 소신호 등가회로" style="width:min(100%,911px);height:auto"></p>
+<figcaption>소신호 등가회로(π 모델). $V_{CC}$와 에미터가 모두 신호 접지이다. 왼쪽 저항들은 $R_{in}$을, 오른쪽 저항들은 이득의 부하를 만든다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>주어진 값에서 $g_m$, $r_\pi$, $r_o$ 만들기.</b> 세 값은 모두 $I_C$ 하나에서 나온다. $$\begin{gathered} g_m = \frac{1\ \text{mA}}{0.025\ \text{V}} = 40\ \text{mA/V} \\[6pt] r_\pi = \frac{100}{40} = 2.5\ \text{k}\Omega \\[6pt] r_o = \frac{100\ \text{V}}{1\ \text{mA}} = 100\ \text{k}\Omega \end{gathered}$$</li>
+<li><b>빠지는 값 가리기.</b> $V_{CC}$는 DC 전압이라 신호에서 접지이다. $R_E$는 $C_E$가 신호에서 단락이라 양 끝이 이어지고, 에미터가 바로 접지된다. 그래서 12 V와 3 kΩ은 답에 들어가지 않는다.</li>
+<li><b>(b) 입력 저항.</b> (a)의 분압에도 쓰이므로 먼저 구한다. $R_{B1}$은 신호 접지인 $V_{CC}$로, $R_{B2}$는 접지로, $r_\pi$는 접지된 에미터로 이어진다. 셋 다 베이스와 접지 사이에 있으므로 병렬이다. $$R_{in} = 80\parallel 40\parallel 2.5 = 2.286\ \text{k}\Omega$$ 강의 자료의 $R_{in} = r_\pi$(CE)는 바이어스 저항을 뺀 값이다.</li>
+<li><b>(a) 이득.</b> 신호원 전압은 $R_{sig}$와 $R_{in}$에 나뉘고, 전류 $g_mv_\pi$는 컬렉터와 접지 사이의 $r_o$, $R_C$, $R_L$에 함께 흐른다. $$r_o\parallel R_C\parallel R_L = 100\parallel 5\parallel 5 = 2.439\ \text{k}\Omega$$ $$\begin{gathered} G_v = -\frac{2.286}{2.286+5}\times 40\times 2.439 \\[6pt] = 0.3137\times(-97.56) = -30.61\ \text{V/V} \end{gathered}$$</li>
+<li><b>(b) 출력 저항.</b> $v_{sig} = 0$이면 $v_\pi = 0$이라 종속 전류원이 끊어진다. $R_L$ 왼쪽에서 보면 $R_C$와 $r_o$가 병렬로 남는다. $$R_o = R_C\parallel r_o = 5\parallel 100 = 4.762\ \text{k}\Omega$$</li>
+</ol>
+<p class="ans"><b>답</b> (a) $G_v = -30.61$ V/V (b) $R_{in} = 2.286$ kΩ, $R_o = 4.762$ kΩ</p>
+<p class="sl">점검</p>
+<ul class="chk"><li style="line-height:2.4">주어진 저항으로 DC를 직접 풀면 $V_{BB} = 4$ V, $R_{BB} = 26.67$ kΩ, $I_E = \dfrac{3.3}{3 + 26.67/101} = 1.011$ mA, $I_C = 1.001$ mA로 주어진 1 mA와 맞는다.</li><li>$R_E$는 바이패스되어 이득에 들어가지 않는다. DC에서만 전류를 정한다.</li><li>$r_o$를 빼고 풀면 $G_v = -31.37$ V/V가 된다. $V_A$를 주었으면 $r_o$를 넣는다.</li><li>$A_v = -97.56$ V/V를 답으로 적으면 틀린다. $R_{sig}$와 $R_{in}$의 분압 0.3137을 곱해야 $G_v$이다.</li></ul>

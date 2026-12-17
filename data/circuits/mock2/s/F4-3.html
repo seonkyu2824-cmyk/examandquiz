@@ -1,0 +1,24 @@
+<!-- F4-3 · 보충 #3 (20점, (a) 10, (b) 10) · 공통 베이스(CB)와 에미터 팔로워(CC) — 값을 주는 형식 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:3">$r_e = \dfrac{V_T}{I_E}$. CB: $R_{in} = r_e$, $G_v = \dfrac{\alpha(R_C\parallel R_L)}{R_{sig}+r_e}$. CC: $R_{in} = (\beta+1)(r_e+R_L)$, $G_v = \dfrac{(\beta+1)R_L}{(\beta+1)(r_e+R_L)+R_{sig}}$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/F4-3_ssa.svg" alt="F4-3 소신호 등가회로 (a)" style="width:min(100%,738px);height:auto"></p>
+<figcaption>(a) CB의 소신호 등가회로(T 모델). 베이스가 접지이고 전류원은 신호에서 개방이다. 에미터로 들어간 전류 $i$의 $\alpha$배가 컬렉터에서 나온다.</figcaption>
+</figure>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/F4-3_ssb.svg" alt="F4-3 소신호 등가회로 (b)" style="width:min(100%,496px);height:auto"></p>
+<figcaption>(b) 에미터 팔로워의 소신호 등가회로(T 모델). 컬렉터는 신호 접지이다. 베이스 전압이 $r_e$와 $R_L$에 나뉜다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>$r_e$ 만들기.</b> 두 회로 모두 에미터의 DC 전류가 전류원으로만 흘러 $I_E = I = 1$ mA이고, $r_e$도 같다. $$r_e = \frac{25\ \text{mV}}{1\ \text{mA}} = 25\ \Omega$$</li>
+<li><b>(a) 입력 저항.</b> 신호가 에미터로 들어가고 베이스가 접지이므로 $r_e$만 보인다. 전류원은 신호에서 개방이라 병렬로 더해지지 않는다. $$R_{in} = r_e = 25\ \Omega$$</li>
+<li><b>(a) 이득.</b> $R_{sig}$와 $r_e$가 직렬이라 들어가는 전류는 $i = v_{sig}/(R_{sig}+r_e)$이다. 그 $\alpha$배가 $R_C\parallel R_L = 10\parallel 10 = 5$ kΩ에 흐른다. $$G_v = \frac{0.9901\times 5000}{75+25} = +49.50\ \text{V/V}$$ $v_{sig}$가 오르면 컬렉터로 나오는 전류가 늘어 $v_o$도 오르므로 부호는 양이다.</li>
+<li><b>(b) 입력 저항.</b> 에미터 쪽의 $r_e$와 $R_L$에는 베이스 전류의 $\beta+1$배가 흐르므로 베이스에서는 $\beta+1$배로 보인다. 바이어스 저항이 없어 이 값이 그대로 $R_{in}$이다. $$R_{in} = 101\times(25+1000)\ \Omega = 103.5\ \text{k}\Omega$$</li>
+<li><b>(b) 이득.</b> 먼저 $v_{sig}$가 $R_{sig}$와 $R_{in}$에 나뉘고, 베이스 전압이 다시 $r_e$와 $R_L$에 나뉜다. $$\begin{gathered} G_v = \frac{103.5}{103.5+10}\times\frac{1000}{1025} \\[6pt] = 0.9119\times 0.9756 = 0.8897\ \text{V/V} \end{gathered}$$</li>
+</ol>
+<p class="ans"><b>답</b> (a) $R_{in} = 25$ Ω, $G_v = +49.50$ V/V (b) $R_{in} = 103.5$ kΩ, $G_v = 0.8897$ V/V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li style="line-height:2.4">(b)를 베이스 쪽으로 옮겨 한 번에 쓰면 $G_v = \dfrac{101\times 1}{103.5+10} = 0.8897$으로 같다.</li><li>두 회로의 쓰임은 반대이다. CB는 입력 저항이 작고 이득이 크며, 에미터 팔로워는 입력 저항이 크고 이득이 1보다 작다.</li><li>CB의 이득에서 $R_{sig}$를 빠뜨리면 198.0이 나온다. $R_{sig}$ 75 Ω이 $r_e$의 3배라 이득이 4분의 1로 준다.</li></ul>

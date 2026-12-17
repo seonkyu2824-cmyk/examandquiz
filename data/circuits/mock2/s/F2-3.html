@@ -1,0 +1,26 @@
+<!-- F2-3 · 기말 모의 2회 #3 (20점, (a) 10, (b) 10) · 소오스 팔로워 설계 — 소오스의 DC 전압을 정하는 저항과 부하에 따른 이득 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:3">$I_D = \dfrac12k_nV_{OV}^2$, $R_S = \dfrac{V_S}{I_D}$, $g_m = k_nV_{OV}$, $A_v = \dfrac{R}{R + 1/g_m}$ ($R$은 소오스와 접지 사이의 신호 저항), $R_o = \dfrac1{g_m}\parallel R_S$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/F2-3_dc.svg" alt="F2-3 DC 회로" style="width:min(100%,368px);height:auto"></p>
+<figcaption>DC 회로. 커패시터를 개방하고 $v_{sig}$를 단락한 것이다.</figcaption>
+</figure>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/F2-3_ss.svg" alt="F2-3 소신호 등가회로" style="width:min(100%,530px);height:auto"></p>
+<figcaption>소신호 등가회로(T 모델). $v_{sig}$가 $1/g_m$과 소오스 쪽 저항에 나뉜다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 전류와 $R_S$.</b> 게이트와 소오스의 전압이 정해져 있으므로 $V_{GS}$에서 전류가 나오고, 그 전류가 $R_S$에서 4 V를 만들어야 한다. $V_{GS} = 6.5 - 4 = 2.5$ V, $V_{OV} = 2.5 - 1.5 = 1$ V이다. $$\begin{gathered} I_D = \frac12(0.5)(1)^2 = 0.25\ \text{mA} \\[6pt] R_S = \frac{4\ \text{V}}{0.25\ \text{mA}} = 16\ \text{k}\Omega \end{gathered}$$</li>
+<li><b>(a) 영역 확인.</b> $V_{DS} = 12 - 4 = 8$ V > $V_{OV} = 1$ V이므로 포화 영역 가정이 맞다.</li>
+<li><b>(b) 소신호 파라미터.</b> $$\begin{gathered} g_m = k_nV_{OV} = 0.5\times 1 = 0.5\ \text{mA/V} \\[6pt] \frac1{g_m} = 2\ \text{k}\Omega \end{gathered}$$</li>
+<li><b>(b) $R_L$을 연결하지 않은 경우.</b> 소오스와 접지 사이에는 $R_S$만 있다. $$A_v = \frac{16}{16 + 2} = 0.8889\ \text{V/V}$$</li>
+<li><b>(b) $R_L$을 연결한 경우.</b> 커패시터가 신호에서 단락이므로 $R_L$이 $R_S$와 같은 두 점에 걸려 병렬이 된다. $$\begin{gathered} R_S\parallel R_L = 16\parallel 2 = 1.778\ \text{k}\Omega \\[6pt] A_v = \frac{1.778}{1.778 + 2} = 0.4706\ \text{V/V} \end{gathered}$$</li>
+<li><b>더 보기: 출력 저항.</b> $v_{sig} = 0$이면 게이트가 접지되어 소오스에서 $1/g_m$과 $R_S$가 병렬로 보인다. $$R_o = 2\parallel 16 = 1.778\ \text{k}\Omega$$ 강의 자료의 $R_o = 1/g_m$은 $R_S$를 따로 두지 않은 경우이다.</li>
+<li><b>더 보기: 두 이득이 다른 이유.</b> $R_L = 2$ kΩ이 $R_o = 1.778$ kΩ과 비슷한 크기라서 무부하 출력의 $\dfrac{2}{2+1.778} = 0.5294$배만 부하에 걸리기 때문이다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $R_S = 16$ kΩ (b) $R_L$을 연결하지 않으면 $A_v = 0.8889$ V/V, 연결하면 $A_v = 0.4706$ V/V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>무부하 이득에 분압비를 곱하면 $0.8889\times 0.5294 = 0.4706$로 $R_L$을 연결한 이득과 같다.</li><li>$R_S$를 구할 때 $V_{GG}$를 $I_D$로 나누면 틀린다. $R_S$에 걸리는 것은 소오스 전압 4 V이다.</li><li>부하를 단 이득에 $R_L$만 쓰고 $R_S$를 빠뜨리기 쉽다. 소오스와 접지 사이는 $R_S\parallel R_L$이다.</li></ul>

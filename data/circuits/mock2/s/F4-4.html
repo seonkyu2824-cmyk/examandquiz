@@ -1,0 +1,19 @@
+<!-- F4-4 · 보충 #4 (20점) · pnp 회로의 DC 해석 — 양전원과 분압 바이어스 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:3">$V_{BB} = 5 - 10\times\dfrac{R_1}{R_1+R_2}$ ($R_1$은 +5 V 쪽, $R_2$는 −5 V 쪽), $R_{BB} = R_1\parallel R_2$, $I_E = \dfrac{5 - |V_{BE}| - V_{BB}}{R_E + R_{BB}/(\beta+1)}$, $V_o = -5 + I_CR_C$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/F4-4_dc.svg" alt="F4-4 DC 회로" style="width:min(100%,476px);height:auto"></p>
+<figcaption>두 베이스 저항과 ±5 V를 테브난 등가 $V_{BB}$, $R_{BB}$로 바꾼 것이다. pnp에서는 $I_E$가 에미터로 들어가고 $I_B$가 베이스에서 나온다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>테브난 등가.</b> 베이스를 떼면 +5 V와 −5 V 사이의 10 V가 100 kΩ과 150 kΩ에 나뉜다. $$\begin{gathered} V_{BB} = 5 - 10\times\frac{100}{100+150} = 1\ \text{V} \\[6pt] R_{BB} = 100\parallel 150 = 60\ \text{k}\Omega \end{gathered}$$</li>
+<li><b>에미터 전류.</b> 활성 영역이라고 가정하면 에미터가 베이스보다 0.7 V 높다. +5 V에서 $R_E$, 에미터–베이스, $R_{BB}$를 거쳐 $V_{BB}$로 내려가며 전압을 더한다. $R_{BB}$에는 $I_B = I_E/(\beta+1)$이 흐른다. $$\begin{gathered} 5 = 3I_E + 0.7 + \frac{I_E}{101}(60) + 1 \\[4pt] \Rightarrow\ I_E = \frac{3.3}{3 + 60/101} = 0.9182\ \text{mA} \end{gathered}$$</li>
+<li><b>출력 전압.</b> 컬렉터 전류는 컬렉터에서 나와 $R_C$를 지나 −5 V로 내려간다. 그래서 $V_o$는 −5 V보다 $I_CR_C$만큼 높다. $$\begin{gathered} I_C = \frac{100}{101}I_E = 0.9091\ \text{mA} \\[6pt] V_o = -5 + 5\times 0.9091 = -0.4545\ \text{V} \end{gathered}$$</li>
+<li><b>영역 확인.</b> $V_E = 5 - 3\times 0.9182 = 2.245$ V, $V_B = V_E - 0.7 = 1.545$ V이다. pnp는 $V_C < V_B$일 때 컬렉터–베이스 접합이 역방향이고, $V_C = -0.4545$ V < 1.545 V이므로 활성 영역 가정이 맞다.</li>
+</ol>
+<p class="ans"><b>답</b> $I_E = 0.9182$ mA, $V_o = -0.4545$ V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>베이스 전류를 무시하고 $R_{BB}$를 빼면 $I_E = 3.3/3 = 1.1$ mA, $V_o ≈ +0.5$ V로 부호까지 달라진다. $R_{BB}/(\beta+1) = 0.5941$ kΩ을 넣어야 한다.</li><li>npn 식을 그대로 써서 $V_o = +5 - I_CR_C$로 적으면 틀린다. $R_C$의 아래쪽 끝이 −5 V에 있다.</li><li style="line-height:2.4">분압을 접지 기준으로 $5\times\dfrac{150}{250}$이라고 적으면 틀린다. 아래쪽 끝이 −5 V이므로 두 저항에 걸리는 전압은 10 V이다.</li></ul>

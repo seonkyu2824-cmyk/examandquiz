@@ -1,0 +1,18 @@
+<!-- F4-1 · 보충 #1 (20점, (a) 10, (b) 10) · 공통 게이트(CG) 증폭기 — 전류원 바이어스 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:3">$R_{in} = \dfrac1{g_m}$, $G_v = \dfrac{R_{in}}{R_{in}+R_{sig}}\,g_m(R_D\parallel R_L)$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/F4-1_ss.svg" alt="F4-1 소신호 등가회로" style="width:min(100%,738px);height:auto"></p>
+<figcaption>소신호 등가회로(T 모델). 게이트가 접지이고 전류원은 신호에서 개방이다. 소오스로 들어간 전류 $i$가 그대로 드레인에서 나온다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 입력 저항.</b> 신호가 소오스로 들어가고 게이트가 접지이므로 소오스에서 $1/g_m$이 보인다. 전류원은 신호에서 개방이라 병렬로 더해지지 않는다. $$R_{in} = \frac1{g_m} = \frac{1}{2.5\ \text{mA/V}} = 400\ \Omega$$</li>
+<li><b>(b) 이득.</b> $v_{sig}$가 $R_{sig}$와 $R_{in}$에 나뉘고, 소오스 전압이 만든 전류가 $R_D\parallel R_L = 8\parallel 8 = 4$ kΩ에 흐른다. $$\begin{gathered} G_v = \frac{0.4}{0.4+0.4}\times 2.5\times 4 \\[6pt] = 0.5\times 10 = 5\ \text{V/V} \end{gathered}$$ 소오스 전압이 오르면 들어가는 전류가 늘고, 그 전류가 드레인에서 나와 $v_o$도 오르므로 부호는 양이다.</li>
+<li><b>더 보기: 전류 버퍼.</b> 이 회로는 전압 증폭기보다 전류 버퍼로 쓴다. 입력 저항이 작아 신호원 저항이 크면 전압은 거의 들어오지 못하지만, 들어온 전류는 그대로 드레인으로 나와 큰 저항에 전달된다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $R_{in} = 400$ Ω (b) $G_v = +5$ V/V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li style="line-height:2.4">$R_{sig}$가 10 kΩ이면 분압만 달라져 $G_v = \dfrac{0.4}{0.4+10}\times 10 = 0.3846$ V/V로 줄어든다. 신호원 저항이 크면 전압 이득을 얻지 못한다.</li><li>출력 저항은 $v_{sig} = 0$에서 종속 전류원이 끊어지므로 $R_o = R_D = 8$ kΩ이다.</li><li>게이트 전류가 0이라고 $R_{in}$을 ∞로 쓰면 틀린다. 신호가 소오스로 들어가므로 $R_{in} = 1/g_m$이다.</li><li>$R_{sig}$ 분압을 빠뜨리면 10이 나온다. $R_{sig} = R_{in}$이라 절반인 5가 답이다.</li></ul>

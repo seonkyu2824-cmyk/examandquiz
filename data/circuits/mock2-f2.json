@@ -1,0 +1,49 @@
+{
+  "id": "mock2-f2",
+  "subject": "circuits",
+  "title": "기말 모의 2회 (3문항, 50분)",
+  "verified": true,
+  "note": "푸는 순서: 1회 → 2회 → 보충 → 3회. 동작점부터 구하는 형식: 분압 바이어스 CE, 소오스 저항이 있는 CS, 소오스 팔로워 설계. 문항당 20점이고 소문항 배점은 추정입니다. 외울 식 표가 문항 위에 있습니다. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "format": "html",
+  "base": "data/circuits/mock2/",
+  "preamble": "preamble.html",
+  "source": {
+    "bundle": "04_전자전기공학실험/06_fin_project/사이트인계/기말모의2/",
+    "set": "F2"
+  },
+  "items": [
+    {
+      "no": 1,
+      "id": "F2-1",
+      "type": "essay",
+      "label": "기말 모의 2회 #1",
+      "topic": "분압 바이어스 CE 증폭기 — 동작점부터 이득까지",
+      "exam": null,
+      "bodyFile": "q/F2-1.html",
+      "solutionFile": "s/F2-1.html"
+    },
+    {
+      "no": 2,
+      "id": "F2-2",
+      "type": "essay",
+      "label": "기말 모의 2회 #2",
+      "topic": "소오스 저항이 있는 CS 증폭기 — 소오스 저항을 바이패스하지 않음",
+      "exam": null,
+      "bodyFile": "q/F2-2.html",
+      "solutionFile": "s/F2-2.html"
+    },
+    {
+      "no": 3,
+      "id": "F2-3",
+      "type": "essay",
+      "label": "기말 모의 2회 #3",
+      "topic": "소오스 팔로워 설계 — 소오스의 DC 전압을 정하는 저항과 부하에 따른 이득",
+      "exam": null,
+      "bodyFile": "q/F2-3.html",
+      "solutionFile": "s/F2-3.html"
+    }
+  ],
+  "intro": "intro.html",
+  "introTitle": "모의를 풀기 전에 외울 식",
+  "introOpen": false
+}

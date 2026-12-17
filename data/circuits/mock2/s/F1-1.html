@@ -1,0 +1,20 @@
+<!-- F1-1 · 기말 모의 1회 #1 (20점, (a) 10, (b) 10) · 공통 소오스(CS) 증폭기 — 2020 Fall 시험 원본 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:3">$r_o = \dfrac{V_A}{I_D}$, $G_v = -\dfrac{R_G}{R_G+R_{sig}}\,g_m(r_o\parallel R_D\parallel R_L)$ ($R_G = R_{G1}\parallel R_{G2}$), $R_o = r_o\parallel R_D$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/F1-1_ss.svg" alt="F1-1 소신호 등가회로" style="width:min(100%,850px);height:auto"></p>
+<figcaption>소신호 등가회로. $V_{DD}$와 소오스가 모두 신호 접지라서 $r_o$, $R_D$, $R_L$이 드레인과 접지 사이에 나란히 놓인다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>주어진 값에서 $r_o$ 만들기.</b> $g_m$은 이미 주어졌으므로 얼리 효과의 저항만 구한다. $$\begin{gathered} r_o = \frac{V_A}{I_D} \\[6pt] = \frac{100\ \text{V}}{0.5\ \text{mA}} = 200\ \text{k}\Omega \end{gathered}$$</li>
+<li><b>빠지는 값 가리기.</b> $V_{DD}$는 변하지 않는 DC 전압이라 신호에서 0 V, 곧 접지이다. $R_S$는 $C_S$가 신호에서 단락이라 양 끝이 이어지고, 소오스가 바로 접지된다. 그래서 15 V와 7 kΩ은 답에 들어가지 않는다.</li>
+<li><b>게이트 쪽.</b> $R_{G1}$은 신호 접지인 $V_{DD}$로, $R_{G2}$는 접지로 이어지므로 둘은 병렬이다. 게이트로는 전류가 들어가지 않아 $v_{sig}$는 $R_{sig}$와 $R_G$에만 나뉜다. $$\begin{gathered} R_G = 5\parallel 2.5 = 1.667\ \text{M}\Omega \\[6pt] \frac{v_{gs}}{v_{sig}} = \frac{1.667}{1.667+0.1} = 0.9434 \end{gathered}$$</li>
+<li><b>(a) 이득.</b> 전류 $g_mv_{gs}$가 드레인과 접지 사이의 세 저항에 함께 흐르므로 셋을 병렬로 묶는다. $$r_o\parallel R_D\parallel R_L = 200\parallel 18\parallel 20 = 9.045\ \text{k}\Omega$$ $$G_v = -0.9434\times 2\times 9.045 = -17.07\ \text{V/V}$$ 전류가 드레인에서 접지로 빠져나가므로 $v_{gs}$가 오르면 $v_o$는 내려가고, 부호는 음이다.</li>
+<li><b>(b) 출력 저항.</b> $v_{sig} = 0$이면 $v_{gs} = 0$이라 종속 전류원이 끊어진다. 화살표는 $R_L$ 왼쪽에서 증폭기를 보므로 $R_L$은 빠지고 $r_o$와 $R_D$만 남는다. $$R_o = r_o\parallel R_D = 200\parallel 18 = 16.51\ \text{k}\Omega$$</li>
+</ol>
+<p class="ans"><b>답</b> (a) $G_v = -17.07$ V/V (b) $R_o = 16.51$ kΩ</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>$R_S$는 $C_S$로 바이패스되어 신호에서 0이다. 이득 식에 7 kΩ을 넣으면 틀린다.</li><li>$R_o$에 $R_L$을 넣지 않는다. 부하는 이 저항을 통해 전압을 받는 쪽이다.</li><li>$r_o$를 빼고 풀면 $G_v = -17.87$ V/V로 4.7 % 달라진다. $V_A$를 주었으면 $r_o$를 넣어야 한다.</li><li>시험지와 함께 전해진 손풀이는 −17.059 V/V, 16.514 kΩ이다. 분압을 0.943으로 반올림해 곱한 값이고, 반올림하지 않으면 −17.07 V/V이다.</li></ul>

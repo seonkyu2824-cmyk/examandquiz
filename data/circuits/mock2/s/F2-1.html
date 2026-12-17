@@ -1,0 +1,25 @@
+<!-- F2-1 · 기말 모의 2회 #1 (20점, (a) 10, (b) 10) · 분압 바이어스 CE 증폭기 — 동작점부터 이득까지 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:3">$V_{BB} = V_{CC}\dfrac{R_{B2}}{R_{B1}+R_{B2}}$, $R_{BB} = R_{B1}\parallel R_{B2}$, $I_E = \dfrac{V_{BB}-V_{BE}}{R_E + R_{BB}/(\beta+1)}$, $g_m = \dfrac{I_C}{V_T}$, $r_\pi = \dfrac{\beta}{g_m}$, $r_o = \dfrac{V_A}{I_C}$, $G_v = -\dfrac{R_{in}}{R_{in}+R_{sig}}\,g_m(r_o\parallel R_C\parallel R_L)$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/F2-1_dc.svg" alt="F2-1 DC 회로" style="width:min(100%,463px);height:auto"></p>
+<figcaption>DC 회로. 커패시터를 개방하고 $V_{CC}$, $R_{B1}$, $R_{B2}$를 테브난 등가 $V_{BB}$, $R_{BB}$로 바꾼 것이다.</figcaption>
+</figure>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/F2-1_ss.svg" alt="F2-1 소신호 등가회로" style="width:min(100%,911px);height:auto"></p>
+<figcaption>소신호 등가회로(π 모델). $V_{CC}$와 에미터가 모두 신호 접지이다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 테브난 등가.</b> 베이스에서 왼쪽을 보면 $R_{B1}$, $R_{B2}$의 분압기이다. 베이스를 떼었을 때의 전압이 $V_{BB}$이고, $V_{CC}$를 0으로 두면 두 저항이 모두 접지로 이어지므로 저항은 병렬이다. $$\begin{gathered} V_{BB} = 15\times\frac{50}{100+50} = 5\ \text{V} \\[6pt] R_{BB} = 100\parallel 50 = 33.33\ \text{k}\Omega \end{gathered}$$</li>
+<li><b>(a) 전류.</b> 활성 영역이라고 가정하면 $V_{BE} = 0.7$ V이다. $R_{BB}$에는 $I_E$가 아니라 그 $1/(\beta+1)$인 $I_B$가 흐르므로, $I_E$로 식을 쓰면 $R_{BB}$가 $\beta+1$로 나뉜다. $$\begin{gathered} 5 = \frac{I_E}{101}(33.33) + 0.7 + 3I_E \\[4pt] \Rightarrow\ I_E = \frac{4.3}{3 + 33.33/101} = 1.291\ \text{mA} \end{gathered}$$ $$I_C = \frac{100}{101}I_E = 1.278\ \text{mA}$$</li>
+<li><b>(a) 전압과 영역 확인.</b> $V_E = 3\times 1.291 = 3.874$ V, $V_B = V_E + 0.7 = 4.574$ V이다. $$V_C = 15 - 5\times 1.278 = 8.608\ \text{V}$$ $V_C > V_B$이므로 컬렉터–베이스 접합이 역방향이다. 활성 영역 가정이 맞다.</li>
+<li><b>(b) 소신호 파라미터.</b> 이득에 쓸 세 값은 모두 (a)에서 구한 $I_C$에서 나온다. $$\begin{gathered} g_m = \frac{1.278\ \text{mA}}{0.025\ \text{V}} = 51.14\ \text{mA/V} \\[6pt] r_\pi = \frac{100}{51.14} = 1.955\ \text{k}\Omega \\[6pt] r_o = \frac{100\ \text{V}}{1.278\ \text{mA}} = 78.22\ \text{k}\Omega \end{gathered}$$</li>
+<li><b>(b) 입력 저항.</b> $R_{sig}$와의 분압에 쓴다. $R_{B1}$은 신호 접지인 $V_{CC}$로, $R_{B2}$는 접지로, $r_\pi$는 $C_E$로 접지된 에미터로 이어진다. 셋 다 베이스와 접지 사이에 있으므로 병렬이다. $$R_{in} = 100\parallel 50\parallel 1.955 = 1.847\ \text{k}\Omega$$ 강의 자료의 $R_{in} = r_\pi$(CE)는 바이어스 저항을 뺀 값이다.</li>
+<li><b>(b) 이득.</b> 전류 $g_mv_\pi$는 컬렉터와 접지 사이의 $r_o$, $R_C$, $R_L$에 함께 흐르고, 앞에는 $R_{sig}$와 $R_{in}$의 분압이 붙는다. $$r_o\parallel R_C\parallel R_L = 78.22\parallel 5\parallel 5 = 2.423\ \text{k}\Omega$$ $$\begin{gathered} G_v = -\frac{1.847}{1.847+5}\times 51.14\times 2.423 \\[6pt] = -0.2698\times 51.14\times 2.423 = -33.42\ \text{V/V} \end{gathered}$$</li>
+</ol>
+<p class="ans"><b>답</b> (a) $I_E = 1.291$ mA, $V_C = 8.608$ V (b) $G_v = -33.42$ V/V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li style="line-height:2.4">베이스 저항이 하나뿐이면 $V_{BB} = V_{CC}$, $R_{BB} = R_B$로 놓고 같은 식 $I_E = \dfrac{V_{BB}-0.7}{R_E + R_{BB}/(\beta+1)}$을 쓴다.</li><li>중간값은 유효숫자 4자리로 적었고 계산은 반올림하지 않은 값으로 했다. 적힌 값을 이어 계산하면 마지막 자리가 조금 다를 수 있다.</li><li>$R_{BB}$를 $\beta+1$로 나누지 않으면 $I_E$가 크게 작아진다. $R_{BB}$에는 베이스 전류만 흐른다.</li><li>$R_E$는 DC에서 전류를 정하고, 신호에서는 $C_E$에 바이패스되어 이득에 들어가지 않는다.</li><li>이 회로의 출력 저항은 $R_o = R_C\parallel r_o = 5\parallel 78.22 = 4.700$ kΩ이다. $R_L$은 넣지 않는다.</li><li>$r_o$를 빼고 풀면 $G_v = -34.49$ V/V가 된다. $V_A$를 주었으면 $r_o$를 넣는다.</li></ul>
