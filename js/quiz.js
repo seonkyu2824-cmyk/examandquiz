@@ -356,6 +356,8 @@
     if (it.label) head.appendChild(el("span", "q-label", it.label));
     var ex = examLabel(it.exam);
     if (ex) head.appendChild(el("span", "badge exam-badge", ex));
+    // 과목 팀이 알려 준 시험 범위 표시(있을 때만)
+    if (it.scope && it.scope.text) head.appendChild(el("span", "badge " + (it.scope.in ? "scope-in" : "scope-out"), it.scope.text));
     if (it.lectured === false) head.appendChild(el("span", "badge", "강의하지 않은 범위 포함"));
     // topic은 쓸 식을 알려 주는 힌트라서 풀이를 열 때 풀이 위에 그린다(openSolution).
     li.appendChild(head);
@@ -491,6 +493,7 @@
       a.href = "#q-" + it.no;
       a.dataset.no = it.no;
       a.title = "문항 " + it.no;
+      if (it.scope) { a.classList.add(it.scope.in ? "scope-in" : "scope-out"); a.title += " · " + it.scope.text; }
       var g = state.graded[it.no];
       if (g === true) a.classList.add("right");
       else if (g === false) a.classList.add("wrong");

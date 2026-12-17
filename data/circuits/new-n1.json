@@ -3,7 +3,7 @@
   "subject": "circuits",
   "title": "새 문제 모의 1회 (4문항)",
   "verified": true,
-  "note": "[범위 재검토 중] 기말 범위는 BJT, MOSFET 앰프로 공지되었습니다. 이 묶음의 op-amp·다이오드 문항은 범위 밖이고, 회로실험팀이 범위에 맞춘 세트를 다시 만들고 있습니다. 기출 유형을 따라 회로도와 수치를 새로 만든 문제입니다. 4문항, 각 25점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "note": "기말 범위(BJT·MOSFET 앰프) 문항: 4번. [범위 재검토 중] 회로실험팀이 범위에 맞춘 세트를 다시 만들고 있습니다. 기출 유형을 따라 회로도와 수치를 새로 만든 문제입니다. 4문항, 각 25점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
   "format": "html",
   "base": "data/circuits/new/",
   "preamble": "preamble.html",
@@ -19,6 +19,10 @@
       "label": "모의 1회 #1",
       "topic": "2단 op-amp — 반전 증폭기와 가중 가산기",
       "exam": null,
+      "scope": {
+        "in": false,
+        "text": "기말 범위 밖"
+      },
       "bodyFile": "q/N1-1.html",
       "solutionFile": "s/N1-1.html"
     },
@@ -29,6 +33,10 @@
       "label": "모의 1회 #2",
       "topic": "다이오드 VTC — 양쪽에서 잘리는 분로 클램프",
       "exam": null,
+      "scope": {
+        "in": false,
+        "text": "기말 범위 밖"
+      },
       "bodyFile": "q/N1-2.html",
       "solutionFile": "s/N1-2.html"
     },
@@ -39,6 +47,10 @@
       "label": "모의 1회 #3",
       "topic": "NMOS 분압 바이어스 — 포화를 유지하는 R_D의 최댓값",
       "exam": null,
+      "scope": {
+        "in": false,
+        "text": "기말 범위 밖"
+      },
       "bodyFile": "q/N1-3.html",
       "solutionFile": "s/N1-3.html"
     },
@@ -49,6 +61,10 @@
       "label": "모의 1회 #4",
       "topic": "CE 완성 증폭기(R_E 바이패스) — DC, R_in, R_o, G_v",
       "exam": null,
+      "scope": {
+        "in": true,
+        "text": "기말 범위"
+      },
       "bodyFile": "q/N1-4.html",
       "solutionFile": "s/N1-4.html"
     }

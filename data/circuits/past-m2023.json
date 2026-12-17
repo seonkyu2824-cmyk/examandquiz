@@ -3,7 +3,7 @@
   "subject": "circuits",
   "title": "중간 2023 여름 원본 (소재부품융합공학과, 한글 시험지) (5문항)",
   "verified": true,
-  "note": "시험지 원본 그림과 한국어 번역, 주어진 값 표가 함께 나옵니다. 5문항, 각 20점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "note": "기말 범위(BJT·MOSFET 앰프) 문항 없음. 시험지 원본 그림과 한국어 번역, 주어진 값 표가 함께 나옵니다. 5문항, 각 20점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
   "format": "html",
   "base": "data/circuits/past/",
   "preamble": "preamble.html",
@@ -24,6 +24,10 @@
         "points": 20,
         "kind": "중간"
       },
+      "scope": {
+        "in": false,
+        "text": "기말 범위 밖"
+      },
       "bodyFile": "q/M2023-1.html",
       "solutionFile": "s/M2023-1.html"
     },
@@ -38,6 +42,10 @@
         "no": 2,
         "points": 20,
         "kind": "중간"
+      },
+      "scope": {
+        "in": false,
+        "text": "기말 범위 밖"
       },
       "bodyFile": "q/M2023-2.html",
       "solutionFile": "s/M2023-2.html"
@@ -54,6 +62,10 @@
         "points": 20,
         "kind": "중간"
       },
+      "scope": {
+        "in": false,
+        "text": "기말 범위 밖"
+      },
       "bodyFile": "q/M2023-3.html",
       "solutionFile": "s/M2023-3.html"
     },
@@ -69,6 +81,10 @@
         "points": 20,
         "kind": "중간"
       },
+      "scope": {
+        "in": false,
+        "text": "기말 범위 밖"
+      },
       "bodyFile": "q/M2023-4.html",
       "solutionFile": "s/M2023-4.html"
     },
@@ -83,6 +99,10 @@
         "no": 5,
         "points": 20,
         "kind": "중간"
+      },
+      "scope": {
+        "in": false,
+        "text": "증폭기 아님(DC·개념)"
       },
       "bodyFile": "q/M2023-5.html",
       "solutionFile": "s/M2023-5.html"
