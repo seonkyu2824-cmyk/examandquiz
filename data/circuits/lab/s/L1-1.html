@@ -1,0 +1,20 @@
+<!-- L1-1 · 2020 Fall 실험 시험 1번 (20점, (a) 10, (b) 10) · 반전 증폭기 — 개루프 이득이 유한한 연산 증폭기 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:3">$v_O = A(v_+ - v_-)$, $\dfrac{v_O}{v_I} = -\dfrac{R_2}{R_1}$ ($A = \infty$), $\dfrac{v_O}{v_I} = -\dfrac{R_2/R_1}{1 + (1 + R_2/R_1)/A}$ ($A$ 유한)</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/L1-1_b.svg" alt="L1-1 (b)의 회로" style="width:min(100%,533px);height:auto"></p>
+<figcaption>(b)의 회로. 입력 단자로는 전류가 들어가지 않으므로 $R_1$을 지난 전류 $i$가 모두 $R_2$로 간다. $A$가 유한하면 $v_-$는 0 V가 아니라 $-v_O/A$이다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 반전 단자의 전압.</b> $v_O = A(v_+ - v_-)$에서 $A = \infty$이고 $v_O$는 유한하므로 $v_+ - v_- = 0$이다. 비반전 단자가 접지이므로 $v_- = v_+ = 0$이다.</li>
+<li><b>(a) 이득.</b> 입력 단자로는 전류가 들어가지 않아 $R_1$의 전류가 그대로 $R_2$에 흐른다. $$\begin{gathered} \frac{v_I - 0}{R_1} = \frac{0 - v_O}{R_2} \\[4pt] \Rightarrow\ \frac{v_O}{v_I} = -\frac{R_2}{R_1} \\[6pt] = -\frac{2}{1} = -2\ \text{V/V} \end{gathered}$$</li>
+<li><b>(b) 반전 단자의 전압.</b> $A$가 유한하면 출력 $v_O$를 내기 위해 두 입력 단자 사이에 $v_O/A$만큼의 전압이 있어야 한다. $v_+ = 0$이므로 $$\begin{gathered} v_O = A(0 - v_-) \\[4pt] \Rightarrow\ v_- = -\frac{v_O}{A} \end{gathered}$$</li>
+<li><b>(b) 마디 방정식.</b> 입력 단자로 전류가 들어가지 않는 것은 그대로이므로 $R_1$과 $R_2$의 전류는 여전히 같다. 여기에 $v_- = -v_O/A$를 넣는다. $$\begin{gathered} \frac{v_I - v_-}{R_1} = \frac{v_- - v_O}{R_2} \\[4pt] \Rightarrow\ \frac{v_I + v_O/A}{R_1} = -\frac{v_O(1 + 1/A)}{R_2} \end{gathered}$$ $v_O$가 있는 항을 한쪽으로 모으면 $$\frac{v_O}{v_I} = -\frac{R_2/R_1}{1 + (1 + R_2/R_1)/A}$$</li>
+<li><b>(b) 이득.</b> $$\begin{gathered} \frac{v_O}{v_I} = -\frac{2}{1 + (1+2)/10} \\[6pt] = -\frac{2}{1.3} = -1.538\ \text{V/V} \end{gathered}$$</li>
+</ol>
+<p class="ans"><b>답</b> (a) $v_O/v_I = -2$ V/V (b) $v_O/v_I = -1.538$ V/V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>(b)의 식에서 $A \to \infty$이면 분모가 1이 되어 (a)의 $-R_2/R_1$이 된다.</li><li>이득의 크기는 이상적인 값보다 23.08 % 작다. $v_I = 1$ V이면 $v_O = -1.538$ V, $v_- = 0.1538$ V이고, 이 $v_-$ 때문에 $R_1$에 걸리는 전압과 전류가 줄어든다.</li><li>(b)에서 $v_- = 0$으로 두고 풀면 (a)의 답이 다시 나온다. 가상 접지는 $A$가 무한할 때만 쓴다.</li><li>시험지와 함께 전해진 손풀이의 답도 −2 V/V, −1.538 V/V이다.</li></ul>

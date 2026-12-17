@@ -1,0 +1,25 @@
+<!-- L1-2 · 2020 Fall 실험 시험 2번 (20점) · 차동 증폭기 — 소오스 저항이 있는 NMOS 차동 쌍 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:3">$\dfrac{v_{d1}}{v_{id}/2} = -\dfrac{R_D\parallel(R_L/2)}{1/g_m + R_S}$, $v_{od} = v_{d2} - v_{d1}$, $A_d = \dfrac{R_D\parallel(R_L/2)}{1/g_m + R_S}$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/L1-2_half.svg" alt="L1-2 반쪽 회로" style="width:min(100%,516px);height:auto"></p>
+<figcaption>$Q_1$ 쪽의 반쪽 회로(신호). 공통 마디와 $R_L$의 가운데를 신호 접지로 놓고 회로를 반으로 잘랐다. $V_{DD}$도 신호에서는 접지이다.</figcaption>
+</figure>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/L1-2_ss.svg" alt="L1-2 반쪽 회로의 소신호 등가회로" style="width:min(100%,672px);height:auto"></p>
+<figcaption>반쪽 회로의 소신호 등가회로(T 모델). $v_{id}/2$가 $1/g_m$과 $R_S$에 걸려 전류 $i$를 만들고, 같은 전류가 드레인 쪽 저항에 흐른다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>신호만 남기기.</b> $V_{CM}$, $V_{DD}$, $-V_{SS}$는 변하지 않는 DC 전압이라 신호에서 0 V이고, 전류원 $I$는 개방이다. 두 게이트에는 $+v_{id}/2$와 $-v_{id}/2$가 남는다.</li>
+<li><b>공통 마디가 신호 접지인 이유.</b> $Q_1$의 전류가 늘어난 만큼 $Q_2$의 전류가 똑같이 줄어 두 변화가 공통 마디에서 상쇄되므로, 이 마디의 전압은 움직이지 않는다.</li>
+<li><b>$R_L$의 가운데가 신호 접지인 이유.</b> 두 드레인의 신호 전압은 크기가 같고 부호가 반대이므로, 두 드레인을 잇는 $R_L$의 한가운데에서는 신호 전압이 늘 0이다. 그래서 $R_L$은 두 개의 $R_L/2 = 10$ kΩ으로 나뉘어 각 드레인과 접지 사이에 놓인다.</li>
+<li><b>반쪽 회로의 전류.</b> 게이트 전압 $v_{id}/2$가 $1/g_m$과 $R_S$의 직렬에 걸린다. $$\begin{gathered} i = \frac{v_{id}/2}{1/g_m + R_S} \\[6pt] = \frac{v_{id}/2}{0.5\ \text{k}\Omega + 1\ \text{k}\Omega} = \frac{v_{id}/2}{1.5\ \text{k}\Omega} \end{gathered}$$</li>
+<li><b>반쪽 회로의 출력.</b> 드레인과 접지 사이에는 $R_D$와 $R_L/2$가 병렬로 있다. 전류 $i$가 이 저항에서 드레인으로 흘러 들어가므로 $Q_1$의 드레인 전압은 내려간다. $$R_D\parallel\frac{R_L}{2} = 10\parallel 10 = 5\ \text{k}\Omega$$ $$v_{d1} = -\frac{5}{1.5}\times\frac{v_{id}}{2} = -3.333\times\frac{v_{id}}{2}$$</li>
+<li><b>차동 이득.</b> $Q_2$의 입력은 $-v_{id}/2$라서 $v_{d2} = +3.333\times v_{id}/2$이다. 그림에서 $v_{od}$의 + 쪽이 $Q_2$의 드레인이므로 $v_{od} = v_{d2} - v_{d1}$이다. $$\begin{gathered} v_{od} = 3.333\times\frac{v_{id}}{2} + 3.333\times\frac{v_{id}}{2} = 3.333\,v_{id} \\[4pt] \Rightarrow\ A_d = +3.333\ \text{V/V} \end{gathered}$$</li>
+</ol>
+<p class="ans"><b>답</b> $A_d = v_{od}/v_{id} = +3.333$ V/V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>부호는 $v_{od}$의 극성이 정한다. + 쪽이 $Q_1$의 드레인이었다면 $-3.333$ V/V이다.</li><li>$R_L$을 반으로 나누지 않고 $10\parallel 20$으로 계산하면 4.444이 나와 틀린다.</li><li style="line-height:2.4">한쪽 회로의 이득 $-\dfrac{R_D\parallel(R_L/2)}{1/g_m + R_S}$는 소오스 저항이 있는 공통 소오스 증폭기의 식과 같다. 이 식은 이번 범위에 든다.</li><li>$I$와 $V_{DD}$는 답에 들어가지 않는다. $g_m$이 이미 주어졌다. $R_S$가 없다면 이득은 $g_m\times 5 = 10$ V/V이다.</li><li>시험지와 함께 전해진 손풀이의 답은 3.33 V/V이다.</li></ul>

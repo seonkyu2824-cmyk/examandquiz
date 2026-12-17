@@ -1,0 +1,46 @@
+{
+  "id": "lab-l2",
+  "subject": "circuits",
+  "title": "실험 과목 중간 손풀이에서 복원한 문항과 객관식 문답",
+  "verified": true,
+  "note": "두 문항 모두 이번 기말 범위(BJT, MOSFET 앰프)에 든다. 1번은 문제지가 없어 손풀이에서 회로와 값을 되짚어 만든 것이다. 2번은 학생이 정리한 문답이고 실제 기출인지는 확인되지 않았다. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "format": "html",
+  "base": "data/circuits/lab/",
+  "preamble": "preamble.html",
+  "source": {
+    "bundle": "04_전자전기공학실험/06_fin_project/사이트인계/실험족보/",
+    "set": "L2"
+  },
+  "items": [
+    {
+      "no": 1,
+      "id": "L2-1",
+      "type": "essay",
+      "label": "중간 손풀이 3번에서 복원 · 배점 모름",
+      "topic": "베이스 저항 하나로 바이어스한 BJT의 에미터 전류",
+      "exam": null,
+      "scope": {
+        "in": true,
+        "text": "기말 범위"
+      },
+      "bodyFile": "q/L2-1.html",
+      "solutionFile": "s/L2-1.html",
+      "examSource": null
+    },
+    {
+      "no": 2,
+      "id": "L2-2",
+      "type": "essay",
+      "label": "학생 정리 문답 · 11개",
+      "topic": "MOSFET 증폭기 문답 11개",
+      "exam": null,
+      "scope": {
+        "in": true,
+        "text": "기말 범위"
+      },
+      "bodyFile": "q/L2-2.html",
+      "solutionFile": "s/L2-2.html",
+      "examSource": null
+    }
+  ]
+}

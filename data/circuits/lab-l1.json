@@ -1,0 +1,73 @@
+{
+  "id": "lab-l1",
+  "subject": "circuits",
+  "title": "실험 과목 시험 2020 Fall (3문제, 60점)",
+  "verified": true,
+  "note": "같은 교수가 타 학과 실험 과목에서 2020 Fall에 낸 시험지를 한글로 옮긴 것이다. 수치와 물음은 원본 그대로이다. 이번 기말 범위(BJT, MOSFET 앰프)에 드는 것은 3번이고, 1번(연산 증폭기)과 2번(차동 증폭기)은 범위 밖이다. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "format": "html",
+  "base": "data/circuits/lab/",
+  "preamble": "preamble.html",
+  "source": {
+    "bundle": "04_전자전기공학실험/06_fin_project/사이트인계/실험족보/",
+    "set": "L1"
+  },
+  "items": [
+    {
+      "no": 1,
+      "id": "L1-1",
+      "type": "essay",
+      "label": "2020 Fall 실험 시험 1번 · 20점",
+      "topic": "반전 증폭기 — 개루프 이득이 유한한 연산 증폭기",
+      "exam": null,
+      "scope": {
+        "in": false,
+        "text": "기말 범위 밖"
+      },
+      "bodyFile": "q/L1-1.html",
+      "solutionFile": "s/L1-1.html",
+      "examSource": {
+        "year": 2020,
+        "no": 1,
+        "points": 20
+      }
+    },
+    {
+      "no": 2,
+      "id": "L1-2",
+      "type": "essay",
+      "label": "2020 Fall 실험 시험 2번 · 20점",
+      "topic": "차동 증폭기 — 소오스 저항이 있는 NMOS 차동 쌍",
+      "exam": null,
+      "scope": {
+        "in": false,
+        "text": "기말 범위 밖"
+      },
+      "bodyFile": "q/L1-2.html",
+      "solutionFile": "s/L1-2.html",
+      "examSource": {
+        "year": 2020,
+        "no": 2,
+        "points": 20
+      }
+    },
+    {
+      "no": 3,
+      "id": "L1-3",
+      "type": "essay",
+      "label": "2020 Fall 실험 시험 3번 · 20점",
+      "topic": "공통 소오스(CS) 증폭기",
+      "exam": null,
+      "scope": {
+        "in": true,
+        "text": "기말 범위"
+      },
+      "bodyFile": "q/L1-3.html",
+      "solutionFile": "s/L1-3.html",
+      "examSource": {
+        "year": 2020,
+        "no": 3,
+        "points": 20
+      }
+    }
+  ]
+}

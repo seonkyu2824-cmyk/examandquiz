@@ -1,0 +1,18 @@
+<!-- L2-1 · 중간 손풀이 3번에서 복원 (배점 모름) · 베이스 저항 하나로 바이어스한 BJT의 에미터 전류 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:3">$I_E = (\beta+1)I_B$, $I_E = \dfrac{V_{CC} - V_{BE}}{R_E + R_B/(\beta+1)}$ ($V_{CC}$는 9.7 V, $R_B$는 100 kΩ, $R_E$는 1 kΩ)</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/L2-1_dc.svg" alt="L2-1 풀이 그림" style="width:min(100%,347px);height:auto"></p>
+<figcaption>전류의 방향과 각 단자의 전압. 100 kΩ에는 베이스 전류만 흐르고, 1 kΩ에는 그 201배인 에미터 전류가 흐른다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>식 세우기.</b> 활성 영역이라고 가정하면 $V_{BE} = 0.7$ V이고 $I_E = (\beta+1)I_B = 201I_B$이다. 9.7 V에서 100 kΩ, 베이스–에미터, 1 kΩ을 거쳐 접지로 내려가며 전압을 더한다. $$9.7 = 100I_B + 0.7 + 1\times I_E$$</li>
+<li><b>$I_E$로 정리하기.</b> $I_B = I_E/201$을 넣으면 100 kΩ이 201로 나뉜다. $$\begin{gathered} 9.0 = I_E\left(1 + \frac{100}{201}\right) \\[4pt] \Rightarrow\ I_E = \frac{9.0}{1 + 0.4975} = 6.010\ \text{mA} \end{gathered}$$</li>
+<li><b>영역 확인.</b> $V_E = 1\times 6.010 = 6.010$ V, $V_B = V_E + 0.7 = 6.710$ V이다. 컬렉터는 전원에 바로 이어져 $V_C = 9.7$ V이다. $V_C > V_B$이므로 활성 영역 가정이 맞다.</li>
+</ol>
+<p class="ans"><b>답</b> $I_E = 6.010$ mA</p>
+<p class="sl">점검</p>
+<ul class="chk"><li style="line-height:2.4">되짚어 확인하면 $I_B = \dfrac{9.7 - 6.710}{100} = 29.90$ μA이고, 201배하면 6.010 mA로 같다.</li><li>베이스 전류를 무시해 $V_B = 9.7$ V로 두면 $I_E = 9$ mA가 되어 크게 틀린다. 베이스 저항에 2.990 V가 걸린다.</li><li>β가 달라지면 $I_E$도 달라진다. 베이스 저항 하나로 만든 바이어스의 약점이고, 분압 바이어스는 $R_{BB}/(\beta+1)$을 $R_E$보다 작게 해 이 영향을 줄인다.</li><li>손풀이는 $V_B$를 먼저 구해 $V_B = 6.71$ V, $I_E = 6.01$ mA를 얻었다.</li></ul>
