@@ -1,0 +1,27 @@
+<!-- E1-3 · 기말 모의 1회 #3 (30점, (a) 9/(b) 3/(c) 7/(d) 5/(e) 6) · 소오스 팔로워 — 소스의 DC 전압을 정하는 R_S와 출력 저항 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:2.5">$I_D = \dfrac12k_nV_{OV}^2$, $R_S = \dfrac{V_S}{I_D}$, $g_m = k_nV_{OV}$, $\dfrac{v_o}{v_{sig}} = \dfrac{R}{R + 1/g_m}$ ($R$은 소스와 접지 사이의 교류 저항), $R_{out} = \dfrac1{g_m}\parallel R_S$, 부하를 달 때 이득이 남는 비 $\dfrac{R_L}{R_L+R_{out}}$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/E1-3_dc.svg" alt="E1-3 DC 회로" style="width:min(100%,368px);height:auto"></p>
+<figcaption>DC 회로. 커패시터를 개방하고 $v_{sig}$를 단락한 것이다.</figcaption>
+</figure>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/E1-3_ss.svg" alt="E1-3 소신호 등가회로" style="width:min(100%,530px);height:auto"></p>
+<figcaption>소신호 등가회로(T 모델). 드레인은 교류 접지이고 게이트 전류는 0이다. $v_{sig}$가 $1/g_m$과 소스 쪽 저항에 나뉜다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 포화 가정.</b> $V_G = 6$ V, $V_S = 4$ V이므로 $V_{GS} = 2$ V, $V_{OV} = 2 - 1 = 1$ V이다. $$\begin{gathered} I_D = \frac12(2)(1)^2 = 1\ \text{mA} \\[6pt] R_S = \frac{V_S}{I_D} = \frac{4\ \text{V}}{1\ \text{mA}} = 4\ \text{k}\Omega \end{gathered}$$</li>
+<li><b>(a) 영역 확인.</b> $V_{DS} = 12 - 4 = 8$ V > $V_{OV} = 1$ V이므로 포화 영역 가정이 맞다.</li>
+<li><b>(b) 소신호 파라미터.</b> $$\begin{gathered} g_m = k_nV_{OV} = 2\times 1 = 2\ \text{mA/V} \\[6pt] \frac1{g_m} = 500\ \Omega \end{gathered}$$</li>
+<li><b>(c) $R_L$을 떼었을 때.</b> 소스와 접지 사이에는 $R_S$만 있다. $$\frac{v_o}{v_{sig}} = \frac{R_S}{R_S + 1/g_m} = \frac{4}{4 + 0.5} = 0.8889\ \text{V/V}$$</li>
+<li><b>(c) $R_L = 1$ kΩ을 달았을 때.</b> 커패시터가 단락이므로 $R_S\parallel R_L = 4\parallel 1 = 0.8$ kΩ이다. $$\frac{v_o}{v_{sig}} = \frac{0.8}{0.8 + 0.5} = 0.6154\ \text{V/V}$$</li>
+<li><b>(d) 출력 저항.</b> $v_{sig} = 0$이면 게이트가 교류 접지이므로 소스에서 $1/g_m$과 $R_S$가 병렬로 보인다. $$R_{out} = 500\parallel 4000 = 444.4\ \Omega$$</li>
+<li><b>(e) 이득이 남는 비.</b> 부하를 달면 출력이 출력 저항과 $R_L$에 나뉜다. CS는 $R_o = 10$ kΩ으로, 소오스 팔로워는 (c)의 두 값으로 구한다. $$\begin{gathered} \text{CS: }\ \frac{R_L}{R_L+R_o} = \frac{1}{1+10} = 0.09091 \\[6pt] \text{소오스 팔로워: }\ \frac{0.6154}{0.8889} = 0.6923 \end{gathered}$$</li>
+<li><b>(e) 쓰는 이유.</b> 소오스 팔로워는 출력 저항이 444.4 Ω으로 작아서, 작은 부하를 달아도 전압이 덜 떨어지는 전압 버퍼이기 때문이다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $R_S = 4$ kΩ, $V_{DS} = 8$ V > $V_{OV} = 1$ V이므로 포화 (b) $g_m = 2$ mA/V (c) 무부하 0.8889 V/V, $R_L = 1$ kΩ일 때 0.6154 V/V (d) $R_{out} = 444.4$ Ω (e) CS는 0.09091배, 소오스 팔로워는 0.6923배. 출력 저항이 작아 작은 부하에서도 전압이 덜 떨어지는 전압 버퍼이다</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>부하를 단 이득에 $R_L$만 쓰고 $R_S$를 빠뜨리기 쉽다. 소스와 접지 사이는 $R_S\parallel R_L$이다.</li><li>무부하 이득과 $R_{out}$으로 다시 계산해도 $0.8889\times\dfrac{1000}{1000+444.4} = 0.6154$ V/V로 (c)와 같다.</li><li>소오스 팔로워의 이득은 양수이고 1보다 작다. 음수이거나 1을 넘으면 식을 잘못 세운 것이다.</li></ul>

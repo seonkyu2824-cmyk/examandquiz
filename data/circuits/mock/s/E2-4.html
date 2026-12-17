@@ -1,0 +1,66 @@
+<!-- E2-4 · 기말 모의 2회 #3 (30점, (a) 9/(b) 4/(c) 6/(d) 7/(e) 4) · 공통 이미터 증폭기의 동작 영역 — 실험 06 실험회로 1 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:2.5">$I_B = \dfrac{V_{BB}-V_{BE}}{R_{BB}}$, $I_C = \beta I_B$, $v_O = V_{CC} - I_CR_C$, $g_m = \dfrac{I_C}{V_T}$, $r_\pi = \dfrac{\beta}{g_m}$, $\dfrac{v_o}{v_{sig}} = -\dfrac{r_\pi}{r_\pi+R_{BB}}\,g_mR_C$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/E2-4_dc.svg" alt="E2-4 DC 회로" style="width:min(100%,473px);height:auto"></p>
+<figcaption>$V_{BB} = 1.7$ V의 DC 회로. $v_{sig}$를 단락한 것이다.</figcaption>
+</figure>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/E2-4_ss.svg" alt="E2-4 소신호 등가회로" style="width:min(100%,617px);height:auto"></p>
+<figcaption>소신호 등가회로(π 모델). $V_{BB}$와 $V_{CC}$는 교류에서 접지이다. $v_{sig}$가 $R_{BB}$와 $r_\pi$에 나뉜다.</figcaption>
+</figure>
+<figure class="sv">
+<svg viewBox="0 0 560 360" style="max-width:560px" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="13">
+<line x1="40" y1="308.6" x2="548" y2="308.6" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<line x1="74.2" y1="338" x2="74.2" y2="12" stroke="#1f2430" marker-end="url(#mk-k)"/>
+<text x="546" y="300.6" text-anchor="end" font-style="italic">V<tspan dy="4" font-size="10">BB</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<text x="82.2" y="22" font-style="italic">v<tspan dy="4" font-size="10">O</tspan><tspan dy="-4" font-style="normal"> (V)</tspan></text>
+<line x1="171.1" y1="304.6" x2="171.1" y2="312.6" stroke="#1f2430"/>
+<text x="171.1" y="326.6" text-anchor="middle" font-size="11" fill="#1f2430">1</text>
+<line x1="268.0" y1="304.6" x2="268.0" y2="312.6" stroke="#1f2430"/>
+<text x="268.0" y="326.6" text-anchor="middle" font-size="11" fill="#1f2430">2</text>
+<line x1="364.9" y1="304.6" x2="364.9" y2="312.6" stroke="#1f2430"/>
+<text x="364.9" y="326.6" text-anchor="middle" font-size="11" fill="#1f2430">3</text>
+<line x1="461.9" y1="304.6" x2="461.9" y2="312.6" stroke="#1f2430"/>
+<text x="461.9" y="326.6" text-anchor="middle" font-size="11" fill="#1f2430">4</text>
+<line x1="70.2" y1="265.1" x2="78.2" y2="265.1" stroke="#1f2430"/>
+<text x="66.2" y="269.1" text-anchor="end" font-size="11" fill="#1f2430">2</text>
+<line x1="70.2" y1="221.7" x2="78.2" y2="221.7" stroke="#1f2430"/>
+<text x="66.2" y="225.7" text-anchor="end" font-size="11" fill="#1f2430">4</text>
+<line x1="70.2" y1="156.4" x2="78.2" y2="156.4" stroke="#1f2430"/>
+<text x="66.2" y="160.4" text-anchor="end" font-size="11" fill="#1f2430">7</text>
+<line x1="70.2" y1="47.7" x2="78.2" y2="47.7" stroke="#1f2430"/>
+<text x="66.2" y="51.7" text-anchor="end" font-size="11" fill="#1f2430">12</text>
+<line x1="142.1" y1="47.7" x2="142.1" y2="308.6" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="142.1" y1="47.7" x2="74.2" y2="47.7" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="239.0" y1="156.4" x2="239.0" y2="308.6" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="239.0" y1="156.4" x2="74.2" y2="156.4" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="370.8" y1="304.3" x2="370.8" y2="308.6" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<line x1="370.8" y1="304.3" x2="74.2" y2="304.3" stroke="#8a8f99" stroke-dasharray="4 3"/>
+<path d="M74.2,47.7 L142.1,47.7 L370.8,304.3 L500.6,304.3" fill="none" stroke="#2563a8" stroke-width="2.6"/>
+<circle cx="142.1" cy="47.7" r="4" fill="#c0392b"/>
+<text x="150.1" y="37.7" text-anchor="start" fill="#c0392b" font-weight="700">(0.7, 12)</text>
+<circle cx="239.0" cy="156.4" r="4" fill="#c0392b"/>
+<text x="247.0" y="146.4" text-anchor="start" fill="#c0392b" font-weight="700">동작점 (1.7, 7)</text>
+<circle cx="370.8" cy="304.3" r="4" fill="#c0392b"/>
+<text x="374.8" y="292.3" text-anchor="start" fill="#c0392b" font-weight="700">(3.06, 0.2)</text>
+<text x="109.1" y="69.5" text-anchor="middle" fill="#2563a8">차단</text>
+<text x="355.3" y="217.3" text-anchor="middle" fill="#2563a8">활성</text>
+<text x="452.2" y="260.8" text-anchor="middle" fill="#2563a8">포화</text>
+</svg>
+<figcaption>전달 특성. 0.7 V까지 차단, 3.06 V부터 포화이고 그 사이가 활성이다. 증폭기는 활성 구간에서 쓴다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) DC.</b> 활성 영역이라고 가정하면 $V_{BE} = 0.7$ V이다. $$\begin{gathered} I_B = \frac{(1.7 - 0.7)\ \text{V}}{100\ \text{k}\Omega} = 10\ \mu\text{A} \\[6pt] I_C = 100\times 10\ \mu\text{A} = 1\ \text{mA} \\[6pt] v_O = 12 - 5\times 1 = 7\ \text{V} \end{gathered}$$</li>
+<li><b>(a) 영역 확인.</b> $V_C = v_O = 7$ V > $V_B = 0.7$ V이므로 활성 영역 가정이 맞다.</li>
+<li><b>(b) 소신호 파라미터.</b> $$\begin{gathered} g_m = \frac{1\ \text{mA}}{0.025\ \text{V}} = 40\ \text{mA/V} \\[6pt] r_\pi = \frac{100}{40} = 2.5\ \text{k}\Omega \end{gathered}$$</li>
+<li><b>(c) 이득.</b> 등가회로에서 $v_{sig}$가 $R_{BB}$와 $r_\pi$에 나뉘고, $g_mv_\pi$가 $R_C$에 흐른다. $$\frac{v_o}{v_{sig}} = -\frac{2.5}{2.5+100}\times 40\times 5 = -4.878\ \text{V/V}$$</li>
+<li><b>(d) 포화의 시작.</b> $V_{CE}$가 0.2 V까지 내려간 순간에는 아직 $I_C = \beta I_B$가 성립한다. $$\begin{gathered} I_C = \frac{12 - 0.2}{5} = 2.36\ \text{mA} \\[6pt] I_B = \frac{2.36\ \text{mA}}{100} = 23.6\ \mu\text{A} \end{gathered}$$ $$V_{BB} = 0.7\ \text{V} + 100\ \text{k}\Omega\times 23.6\ \mu\text{A} = 3.06\ \text{V}$$</li>
+<li><b>(e) 차단.</b> $V_{BB} < 0.7$ V이면 베이스 전류가 흐르지 않아 $I_C = 0$이다. $R_C$에 전압이 걸리지 않으므로 $v_O = V_{CC} = 12$ V이다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $I_B = 10$ μA, $I_C = 1$ mA, $v_O = 7$ V > $V_B = 0.7$ V이므로 활성 (b) $g_m = 40$ mA/V, $r_\pi = 2.5$ kΩ (c) $v_o/v_{sig} = -4.878$ V/V (d) $V_{BB} = 3.06$ V (e) $V_{BB} < 0.7$ V, $v_O = 12$ V</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>(c)에서 $R_{BB}$와 $r_\pi$의 분압을 빠뜨리면 $-g_mR_C = -200$이 나온다.</li><li>한 번에 계산해도 $-\dfrac{\beta R_C}{R_{BB}+r_\pi} = -\dfrac{100\times 5}{102.5} = -4.878$ V/V로 같다.</li><li>(d)의 포화 기준은 문제에 준 0.2 V이다. $v_O = 0$으로 두고 풀면 답이 달라진다.</li></ul>

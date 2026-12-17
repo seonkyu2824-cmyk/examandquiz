@@ -1,0 +1,27 @@
+<!-- E2-1 · 기말 모의 2회 #1 (40점, (a) 10/(b) 4/(c) 10/(d) 8/(e) 8) · 이미터 저항이 있는 CE 증폭기 — R_e는 바이패스하지 않음 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:2.5">$I_E = \dfrac{V_{BB}-V_{BE}}{R_e + R_{E2} + R_{BB}/(\beta+1)}$, $r_e = \dfrac{V_T}{I_E}$, $R_{in} = R_{B1}\parallel R_{B2}\parallel(\beta+1)(r_e + R_e)$, $G_v = \dfrac{R_{in}}{R_{in}+R_{sig}}\left[-\alpha\dfrac{R_C\parallel R_L}{r_e + R_e}\right]$</td></tr></tbody></table></div>
+<div class="psol"><p class="sl">풀이 그림</p>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/E2-1_dc.svg" alt="E2-1 DC 회로" style="width:min(100%,549px);height:auto"></p>
+<figcaption>DC 회로. 커패시터가 개방이므로 이미터 저항은 $R_e + R_{E2} = 3.75$ kΩ이다.</figcaption>
+</figure>
+<figure class="sv">
+<p class="c" style="text-align:center"><img src="img/E2-1_ss.svg" alt="E2-1 소신호 등가회로" style="width:min(100%,781px);height:auto"></p>
+<figcaption>소신호 등가회로(T 모델). $C_E$가 $R_{E2}$만 단락하므로 이미터에 $R_e$가 남는다.</figcaption>
+</figure>
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(a) 가정과 테브난 등가.</b> 활성 영역이라고 가정하면 $V_{BE} = 0.7$ V이다. $$\begin{gathered} V_{BB} = 15\times\frac{47}{100+47} = 4.796\ \text{V} \\[6pt] R_{BB} = 100\parallel 47 = 31.97\ \text{k}\Omega \end{gathered}$$</li>
+<li><b>(a) 전류.</b> DC에서는 두 이미터 저항이 모두 들어간다. $$\begin{gathered} I_E = \frac{4.796 - 0.7}{3.75 + 31.97/101} = 1.007\ \text{mA} \\[6pt] I_C = \frac{100}{101}I_E = 0.9972\ \text{mA} \end{gathered}$$</li>
+<li><b>(a) 전압과 영역 확인.</b> $V_E = 3.75\times 1.007 = 3.777$ V, $V_B = 4.477$ V이고 $V_C = 15 - 6.8\times 0.9972 = 8.219$ V이다. $V_C > V_B$이므로 활성 영역 가정이 맞다.</li>
+<li><b>(b) 소신호 파라미터.</b> $$\begin{gathered} r_e = \frac{V_T}{I_E} = \frac{25\ \text{mV}}{1.007\ \text{mA}} = 24.82\ \Omega \\[6pt] \alpha = \frac{100}{101} = 0.9901 \end{gathered}$$</li>
+<li><b>(c) 입력 저항.</b> 이미터 쪽 저항 $r_e + R_e = 174.8$ Ω은 베이스에서 $(\beta+1)$배로 보인다. $$R_{ib} = 101\times 174.8\ \Omega = 17.66\ \text{k}\Omega$$ $$R_{in} = 31.97\parallel 17.66 = 11.38\ \text{k}\Omega$$</li>
+<li><b>(d) 이득.</b> $R_C\parallel R_L = 6.8\parallel 10 = 4.048$ kΩ이다. $$A_v = -0.9901\times\frac{4.048\ \text{k}\Omega}{0.1748\ \text{k}\Omega} = -22.92\ \text{V/V}$$ $$G_v = \frac{11.38}{11.38+10}\times(-22.92) = 0.5322\times(-22.92) = -12.20\ \text{V/V}$$</li>
+<li><b>(e) $R_e$까지 바이패스.</b> DC는 그대로이므로 $r_e$도 같고, 식에서 $R_e$만 0이 된다. $$R_{in} = 31.97\parallel(101\times 24.82\ \Omega) = 31.97\parallel 2.507 = 2.325\ \text{k}\Omega$$ $$A_v = -0.9901\times\frac{4.048\ \text{k}\Omega}{0.02482\ \text{k}\Omega} = -161.5\ \text{V/V}$$ $$G_v = 0.1886\times(-161.5) = -30.45\ \text{V/V}$$</li>
+<li><b>(e) 비교.</b> $R_e$는 입력 저항을 2.325 kΩ에서 11.38 kΩ으로 키우는 대신 전체 이득의 크기를 30.45에서 12.20으로 줄인다.</li>
+</ol>
+<p class="ans"><b>답</b> (a) $I_E = 1.007$ mA, $V_C = 8.219$ V > $V_B = 4.477$ V이므로 활성 (b) $r_e = 24.82$ Ω (c) $R_{in} = 11.38$ kΩ (d) $G_v = -12.20$ V/V (e) $G_v = -30.45$ V/V. $R_e$는 $R_{in}$을 키우는 대신 이득의 크기를 줄인다</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>DC에서는 $R_e + R_{E2}$, 교류에서는 $R_e$만 쓴다. 둘을 섞으면 $I_E$나 이득이 틀린다.</li><li>이득의 분모는 $R_e$만이 아니라 $r_e + R_e$이다.</li><li>(e)에서 이득만 다시 계산하고 $R_{in}$을 그대로 두면 틀린다. $R_e$가 없어지면 $R_{in}$도 작아진다.</li></ul>

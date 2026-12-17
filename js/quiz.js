@@ -660,6 +660,24 @@
       if (isHtml()) {
         document.getElementById("grade-all").textContent = "풀이 모두 보기";
       }
+      // 세트 앞에 한 번 보이는 안내 조각(예: 외울 식 표). 접었다 펼 수 있다.
+      if (isHtml() && d.intro) {
+        var det = el("details", "set-intro");
+        det.open = !!d.introOpen;
+        det.appendChild(el("summary", null, d.introTitle || "안내"));
+        var ib = el("div", "frag");
+        det.appendChild(ib);
+        var listEl = document.getElementById("items");
+        listEl.parentNode.insertBefore(det, listEl);
+        fetchText((d.base || "") + d.intro)
+          .then(function (html) {
+            ib.appendChild(fragment(html));
+            EQ.math(ib);
+          })
+          .catch(function (e) {
+            ib.appendChild(el("p", "notice", "안내를 불러오지 못했습니다 (" + e.message + ")."));
+          });
+      }
       footer.hidden = false;
       renderAll();
       // 듣기 모드(js/listen.js)가 같은 세트를 읽을 수 있게 넘겨준다.

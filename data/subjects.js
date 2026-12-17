@@ -35,6 +35,18 @@ window.EXAM_SUBJECTS = [
       count: 33, verified: true, note: "B급: 교안에는 있으나 강의에서 말로 다루지 않은 내용(중요도 낮음). 범위 5~10장." }
   ] },
   { id: "circuits", name: "전자전기공학실험", examDate: "2026-12-18", sets: [
+    { id: "mock-e1", title: "기말 모의 1회 (3문항, 50분)", group: "기말 모의 (BJT·MOSFET 앰프)",
+      count: 3, verified: true,
+      note: "기말 범위(BJT·MOSFET 앰프)에 맞춰 새로 만든 문제입니다. 외울 식 표가 문항 위에 있습니다. 배점과 문제지 언어는 공지에 없어 추정입니다. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." },
+    { id: "mock-e2", title: "기말 모의 2회 (3문항, 50분)", group: "기말 모의 (BJT·MOSFET 앰프)",
+      count: 3, verified: true,
+      note: "기말 범위(BJT·MOSFET 앰프)에 맞춰 새로 만든 문제입니다. 외울 식 표가 문항 위에 있습니다. 배점과 문제지 언어는 공지에 없어 추정입니다. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." },
+    { id: "mock-e3", title: "기말 모의 3회 (3문항, 50분)", group: "기말 모의 (BJT·MOSFET 앰프)",
+      count: 3, verified: true,
+      note: "기말 범위(BJT·MOSFET 앰프)에 맞춰 새로 만든 문제입니다. 외울 식 표가 문항 위에 있습니다. 배점과 문제지 언어는 공지에 없어 추정입니다. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." },
+    { id: "mock-e4", title: "보충 (2문항)", group: "기말 모의 (BJT·MOSFET 앰프)",
+      count: 2, verified: true,
+      note: "기말 범위(BJT·MOSFET 앰프)에 맞춰 새로 만든 문제입니다. 외울 식 표가 문항 위에 있습니다. 배점과 문제지 언어는 공지에 없어 추정입니다. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." },
     { id: "past-f2020", title: "기말 2020 봄 원본 (5문항)", group: "기출 원본",
       count: 5, verified: true,
       note: "기말 범위(BJT·MOSFET 앰프) 문항: 5번. 시험지 원본 그림과 한국어 번역, 주어진 값 표가 함께 나옵니다. 5문항, 각 20점. 계산형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." },

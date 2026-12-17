@@ -411,3 +411,8 @@ body.listen-open main { padding-bottom: 200px; }
 .choice.choice-none { margin-top: 10px; border-style: dashed; }
 .choice.choice-none .choice-text { color: var(--muted); }
 .choice.choice-none.is-answer .choice-text { color: var(--ok); font-weight: 600; }
+
+/* 세트 앞 안내 조각(외울 식 표 등) */
+.set-intro { margin: 0 0 16px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--soft); }
+.set-intro > summary { cursor: pointer; font-weight: 700; color: var(--accent); }
+.set-intro .frag table { background: var(--bg, transparent); }

@@ -1,0 +1,19 @@
+<!-- E4-1 · 기말 모의 3회 #3 (32점, (1) 4/(2) 4/(3) 4/(4) 4/(5) 4/(6) 4/(7) 4/(8) 4) · 증폭기 개념 단답 8개 — 풀이 -->
+<div class="tbl-wrap"><table class="gv">
+<tbody><tr><td style="white-space:nowrap">쓰는 식</td><td style="line-height:2.5">활성 조건(BJT) $V_C > V_B$, 포화 조건(MOSFET) $V_{DS} > V_{GS} - V_t$, $g_m = \dfrac{I_C}{V_T}$, $g_m = k_nV_{OV} = \dfrac{2I_D}{V_{OV}}$, $R_o = R_C\parallel r_o$</td></tr></tbody></table></div>
+<div class="psol">
+</div>
+<p class="sl">풀이</p>
+<ol class="steps">
+<li><b>(1)</b> $V_{BE} = 0.7$ V로 켜져 있고 $V_{CE} = 0.5 - 0.3 = 0.2$ V이다. $V_B$가 $V_C$보다 0.5 V 높아 컬렉터–베이스 접합이 순방향이므로 <b>포화</b>이다. 증폭기는 활성 영역에서 쓰므로 이 상태로는 <b>쓸 수 없다</b>.</li>
+<li><b>(2)</b> $V_{OV} = 3 - 0 - 1 = 2$ V이고 $V_{DS} = 1.5$ V < $V_{OV}$이므로 <b>트라이오드</b>이다. 증폭기는 포화 영역에서 쓰므로 이 상태로는 <b>쓸 수 없다</b>.</li>
+<li><b>(3)</b> 커패시터는 DC에서 개방이므로 있으나 없으나 <b>동작점은 그대로</b>이다. 교류에서는 이미터에 $R_E$가 남아 이득의 분모가 $r_e$에서 $r_e + R_E$로 커지므로 <b>이득은 작아진다</b>.</li>
+<li><b>(4)</b> <b>DC를 막고 신호(교류)를 통과시킨다</b>. DC를 막으므로 신호원이 베이스의 바이어스를 바꾸지 못한다.</li>
+<li><b>(5)</b> (가) <b>CB</b>: $R_{in} = r_e$이다. (나) <b>CC</b>: 베이스에서 출력까지의 이득이 $R_L/(r_e + R_L)$이다. (다) <b>CE</b>: 이득이 $-g_m(R_C\parallel R_L)$로 음수이다.</li>
+<li><b>(6)</b> (가) <b>CG</b>: $R_{in} = 1/g_m$이고 CS와 CD는 ∞이다. (나) <b>CD</b>: 이득이 $R_L/(R_L + 1/g_m)$이다. (다) <b>CS</b>: 이득이 $-g_m(R_D\parallel R_L)$로 음수이다.</li>
+<li><b>(7)</b> (가) $g_m = I_C/V_T$이므로 <b>2배</b>이다. (나) $I_D = \dfrac12k_nV_{OV}^2$에서 $V_{OV} = \sqrt{2I_D/k_n}$이므로 $$g_m = k_nV_{OV} = \sqrt{2k_nI_D}$$ $I_D$가 2배이면 $g_m$은 <b>$\sqrt2$배(1.414배)</b>이다.</li>
+<li><b>(8)</b> 이득에는 $R_C\parallel R_L\parallel r_o$, 출력 저항에는 $R_C\parallel r_o$가 들어간다. 병렬 저항이 하나 더해지므로 <b>둘 다 작아진다</b>.</li>
+</ol>
+<p class="ans"><b>답</b> (1) 포화, 쓸 수 없다 (2) 트라이오드, 쓸 수 없다 (3) 동작점은 그대로, 이득은 작아진다 (4) DC를 막고 신호를 통과시킨다 (5) CB, CC, CE (6) CG, CD, CS (7) 2배, $\sqrt2$배(1.414배) (8) 둘 다 작아진다</p>
+<p class="sl">점검</p>
+<ul class="chk"><li>BJT와 MOSFET은 '포화'의 뜻이 다르다. BJT는 활성 영역에서, MOSFET은 포화 영역에서 증폭기로 쓴다.</li><li>(7)에서 MOSFET도 2배라고 적기 쉽다. $g_m = 2I_D/V_{OV}$에서 $I_D$가 2배가 될 때 $V_{OV}$도 $\sqrt2$배가 되는 것을 빠뜨린 것이다.</li></ul>
