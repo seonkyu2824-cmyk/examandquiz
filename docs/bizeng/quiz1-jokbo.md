@@ -51,7 +51,7 @@
 - 함정: 1번과 5번을 서로 바꾸기 쉽다.
 - 근거: Class 2 슬라이드 41쪽(shift work와 graveyard shift의 뜻), 45쪽 Activity 4.
 
-### 4번
+### 4번 `[확정]`
 I work **for** an automotive engineering company … I leave **for** work … I go **to** work … get **to** work by 8:30 … I'm always **at** work until 6 … I was **off** work for over a month … permanently out **of** work.
 - 함정: go for work(×).
 - 첫 칸은 in도 정답으로 인정된 것으로 보인다 `[추정]`. 수업 표현은 work for(회사) / work in(분야)이므로 for를 권한다.
@@ -86,10 +86,10 @@ I am writing **regarding** the **position** of reporter … As noted in my **enc
 - 함정: 2·3번을 Good으로, 4번을 Bad로 고르기 쉽다.
 - 근거: Class 4 슬라이드 37쪽(실제 약점은 말하지 않는다, 극복한 약점을 말한다, 일을 너무 열심히 한다는 답은 하지 않는다).
 
-### 11번
+### 11번 (3번 칸만 `[추정]`, 나머지는 `[확정]`)
 1. 'WIN' inside a red star, on stationery → corporate logo
 2. bad idea, lost a fortune, company collapsed → commercial disaster
-3. based in England, operate in 40 countries → corporate headquarters `[추정]`
+3. based in England, operate in over 40 countries → corporate headquarters `[추정]`
 4. expensive but best quality로 보이고 싶다 → corporate image
 5. **meet once a month, aim to help local businesses → chamber of commerce** `[확정]`
 6. manager, working my way up → corporate ladder
@@ -98,7 +98,7 @@ I am writing **regarding** the **position** of reporter … As noted in my **enc
 - 일곱 칸 가운데 한 칸은 답을 확정하지 못했다. 3번이 가장 의심된다. "operate in over 40 countries"는 multinational의 뜻(Class 5 슬라이드 11쪽)과 겹치므로, 보기에 multinational이 있으면 그것이 답일 수 있다.
 - 근거: Class 5 슬라이드 12·14쪽(corporate 연어), 15쪽(기업을 돕는 단체의 예로 chambers of commerce), 16·18쪽(commercial 연어. commercial land는 사무실·공장용 땅, commercial disaster는 큰돈을 잃은 실패), 12/23 강의. 이 짝짓기 활동 자체는 슬라이드에 없다.
 
-### 12번
+### 12번 (risk만 `[추정]`, 나머지는 `[확정]`)
 owned by the **state** … inefficient and **bureaucratic** … trying to **privatise** them … not easy to find **investors** … happy to **risk** their money on new businesses `[추정]` … a new enterprise **culture** is growing.
 - 함정: nation(×), save(×), commerce(×).
 - 근거: Class 5 슬라이드 19쪽(state-owned, nationalised, bureaucratic, privatised, sold to investors), 20쪽(enterprise culture, 돈을 걸고 위험을 진다는 enterprise의 뜻), 12/23 강의. risk는 보기를 확인하지 못해 추정이다.

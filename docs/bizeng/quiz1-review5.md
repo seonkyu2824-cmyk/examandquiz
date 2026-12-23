@@ -2,7 +2,7 @@
 
 단답 5문항이고 배점은 없다. 근거의 "Class N 슬라이드"는 수업 슬라이드의 쪽 번호다.
 
-교수가 12/23 Companies 수업에서 퀴즈를 언급한 범위(회사 유형과 법적 형태, commercial 연어, enterprise) 가운데 두 세트에 빠진 것이다.
+교수가 12/23 Companies 수업에서 퀴즈를 언급한 범위(회사 유형과 법적 형태, commercial 연어, enterprise) 가운데 모의 세트 A·B가 직접 묻지 않은 세부 내용이다.
 
 **R1.** What does *Ltd* stand for, and what does *limited liability* mean for the shareholders?
 - 정답: Ltd = limited (company). 회사가 빚을 져도 주주는 집·차 같은 개인 재산으로 갚지 않아도 된다. Ltd는 주식 거래소에서 주식을 팔지 않는다.

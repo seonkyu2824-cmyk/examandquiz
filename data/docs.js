@@ -8,8 +8,8 @@ window.EXAM_DOCS = [
     "file": "docs/bizeng/quiz1-expressions.pdf",
     "sizeKB": 280,
     "updated": "2026-12-23",
-    "v": "20261223215942",
-    "source": "Quiz1_표현_치팅차트_사이트용.pdf"
+    "v": "20261223220653",
+    "source": "Quiz1_표현_치팅차트_사이트용_v2.pdf"
   },
   {
     "subject": "bizeng",
@@ -19,7 +19,7 @@ window.EXAM_DOCS = [
     "file": "docs/bizeng/quiz1-expressions.md",
     "sizeKB": 13,
     "updated": "2026-12-23",
-    "v": "20261223215937",
+    "v": "20261223220637",
     "source": "Quiz1_표현_치팅차트_사이트용.md"
   },
   {
@@ -50,9 +50,9 @@ window.EXAM_DOCS = [
     "note": "족보 문항별 답과 근거. [추정] 표시가 있는 답은 확정이 아님. 비즈니스영어팀 검수 전.",
     "kind": "md",
     "file": "docs/bizeng/quiz1-jokbo.md",
-    "sizeKB": 9,
+    "sizeKB": 10,
     "updated": "2026-12-23",
-    "v": "20261223215923",
+    "v": "20261223220637",
     "source": "Quiz1_족보분석_사이트용.md"
   },
   {
@@ -63,7 +63,7 @@ window.EXAM_DOCS = [
     "file": "docs/bizeng/quiz1-review5.md",
     "sizeKB": 3,
     "updated": "2026-12-23",
-    "v": "20261223214749",
+    "v": "20261223220637",
     "source": "Quiz1_모의세트B_사이트용_복습5문항.md"
   }
 ];

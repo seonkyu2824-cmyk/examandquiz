@@ -11,7 +11,7 @@
 | leave **for** work / go **to** work / get **to** work | go for work × |
 | be **at** work / be **off** work | |
 | in charge **of** / responsible **for** | responsible of × |
-| **deal with** people | work with × |
+| **deal with** people | 이 칸에 work ×(work는 다른 칸에 쓴다) |
 | is my **responsibility** | |
 | I am writing **regarding** the **position** of | writing to the manager × |
 | my **enclosed** C.V. | previous × |
@@ -173,9 +173,9 @@ reliable ↔ unreliable / persuasive ↔ unpersuasive / decisive ↔ **in**decis
 | corporate **logo** ★ | 회사 로고 | initials inside a red star |
 | corporate **image** ★ | 대중이 회사를 보는 인상 | want people to see us as … |
 | corporate **ladder** ★ | 승진 사다리. climb the corporate ladder | working my way up |
-| corporate **headquarters** ★ | 본사 | based in … |
+| corporate **headquarters** ★ | 본사 | based in … (족보 답은 추정. 보기에 multinational이 있으면 그쪽일 수 있다) |
 | corporate **culture** | 회사 안의 행동·사고방식 | |
-| corporate **profits** | 회사 이익 | profits are rising |
+| corporate **profits** | 회사 이익 | |
 
 ### commerce, commercial + 명사 ★◆ (족보 11번)
 
