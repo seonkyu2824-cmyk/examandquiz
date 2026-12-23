@@ -248,6 +248,24 @@
         para = null;
         continue;
       }
+      // 인용(> 로 시작하는 줄의 묶음): 지문 상자. 안의 줄은 줄바꿈 그대로, 빈 인용 줄(>)은 문단 나눔.
+      if (/^\s*>( |$)/.test(line)) {
+        var bq = EQ.el("blockquote", "rich-quote");
+        var qp = null;
+        while (i < lines.length && /^\s*>( |$)/.test(lines[i])) {
+          var ql = lines[i].replace(/^\s*> ?/, "");
+          if (/^\s*$/.test(ql)) qp = null;
+          else {
+            if (qp) qp.appendChild(document.createElement("br"));
+            else { qp = EQ.el("p"); bq.appendChild(qp); }
+            renderInline(ql, qp);
+          }
+          i++;
+        }
+        target.appendChild(bq);
+        para = null;
+        continue;
+      }
       var fig = line.trim().match(/^!\[([^\]]*)\]\((img\/[^)\s]+)\)$/);
       var block = fig ? renderFigure(fig[1], fig[2]) : /^\s*\$\$/.test(line) ? renderDisplayMath(line) : null;
       if (block) {

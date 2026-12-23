@@ -1,0 +1,118 @@
+{
+  "id": "quiz1-mock-a",
+  "subject": "bizeng",
+  "title": "Quiz 1 모의 세트 A (Day 1~2, 15문항 72점)",
+  "verified": true,
+  "note": "40분. 범위 Day 1(Work & Jobs), Day 2(Finding a Job, Interviews). 실제 Quiz 1의 범위와 문항 형식은 공지되지 않아 추정입니다. 서술형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다.",
+  "source": {
+    "question": "8. 2학년 겨울학기/01_비즈니스영어/04_시험대비/Quiz1/Quiz1_모의세트A_최종_문제지.md",
+    "solution": "8. 2학년 겨울학기/01_비즈니스영어/04_시험대비/Quiz1/Quiz1_모의세트A_사이트용_해설.md"
+  },
+  "items": [
+    {
+      "no": 1,
+      "type": "essay",
+      "typeLabel": "3 points",
+      "body": "(3 points) Fill in each blank with **job**, **career** or **occupation**. Use each word once.\n\n(a) Painting the kitchen this weekend is going to be a big ________.\n(b) During her 25-year ________, she worked in sales, studied for an MBA and joined two professional associations.\n(c) On the visa application form, write your ________ — for example, \"teacher\", \"nurse\" or \"student\".",
+      "modelAnswer": "(3점) — 정답: (a) job (b) career (c) occupation\n- **의도**: job(집안일도 포함), career(학력·단체 활동을 포함한 working life), occupation(line of work)의 구별.\n- **근거**: Class 2 슬라이드 9쪽, 12/21 강의, 12/21 워크시트 Activity 1.\n- **확신**: 중. 강의 내용."
+    },
+    {
+      "no": 2,
+      "type": "essay",
+      "typeLabel": "4 points",
+      "body": "(4 points) You are waiting for a job interview. Choose the best answer.\n\n(i) Interviewer: \"Sorry to keep you waiting. My last meeting ran a little late.\"\n  a) That's quite all right. I was just admiring your new lobby.\n  b) Yes, I've been here for 20 minutes.\n  c) Don't worry, I'm never on time either.\n  d) Why did it run late?\n\n(ii) Interviewer: \"How was the traffic this morning?\"\n  a) Terrible. The bus driver was rude and I almost went home.\n  b) Not bad at all, thanks. I took the subway, so it was quick.\n  c) Traffic is traffic.\n  d) Why do you ask?\n\n(iii) Which topic is best **avoided** in small talk before an interview?\n  a) the weather\n  b) a recent football match\n  c) your opinion of a political party\n  d) how long the company has been based in the city\n\n(iv) Interviewer: \"Did you watch the game last night?\" (Your favourite team beat the interviewer's team 5–0.)\n  a) Yes! We won 5–0 — your team had no chance, ha ha.\n  b) Yes, it was a tough game for your team, but they played well in the first half.\n  c) No. Sports are a waste of time.\n  d) I don't want to talk about sports.",
+      "modelAnswer": "(4점, 각 1점) — 정답: (i) a (ii) b (iii) c (iv) b\n- **(i)** 사과를 받아 주고 긍정적인 화제로 넘긴다(Be positive, Be agreeable). 수업 짝짓기에서 \"I'm sorry to keep you waiting…\"에 짝지은 답이 \"That's ok, I was just admiring the office.\"이고, \"That's quite all right.\"도 같은 활동의 답이다. b는 기다린 것을 따지는 불평, c는 부적절한 농담, d는 캐묻기다.\n- **(ii)** 짧고 긍정적으로 답한다(Be positive). a는 부정적이고, c·d는 대화를 끊는다(Be agreeable에 어긋남). \"How was the traffic?\"은 수업의 출퇴근 화제 질문이다.\n- **(iii)** 정치 같은 사적인 신념은 꺼내지 않는다(Don't bring up inappropriate topics). 슬라이드는 무엇이 부적절한지 예를 들지 않는다. 정치를 부적절한 화제로 본 것은 일반 상식 `[보충]`이고, CV Interests 슬라이드의 \"Don't reveal political/religious affiliations\"(Class 3 슬라이드 57쪽)와 같은 원칙이다. 날씨·스포츠·회사(based here long)는 수업에서 권한 화제다.\n- **(iv)** 이긴 쪽이 상대의 패배를 즐기지 않는다(Avoid \"gloating\"). a가 바로 gloating이다. c·d는 Be agreeable에 어긋난다. b는 상대 팀을 배려하면서 대화를 이어 간다.\n- **의도**: small talk의 네 팁을 상황에서 판단한다. 수업 문장을 외웠는지가 아니라 왜 그 답이 좋은지를 묻는다.\n- **근거**: Class 4 슬라이드 21쪽(Small Talk Tips), 22~25쪽(Weather, Sports, Commute, Them/Company), 28쪽(짝짓기 정답), 30~31쪽(대화 완성), Interview Skills 워크시트 Activity 2·3.\n- **확신**: 중. 자료 근거. 답은 하나로 정해진다."
+    },
+    {
+      "no": 3,
+      "type": "essay",
+      "typeLabel": "5 points",
+      "body": "(5 points) The paragraph below contains **five** examples of atypical language. Find each one and correct it.\n\n> I work for a large hospital in Seoul. I work about the hospital's new patient records system, and six technicians work below me. I'm in charge for the IT support budget, and one of my main responsibility is to make sure that the system never goes down. My work also involves to deal with doctors and nurses who have problems with their computers.",
+      "modelAnswer": "(5점, 각 1점) — 정답\nwork about → work **on** / work below me → work **under** me / in charge for → in charge **of** / one of my main responsibility → one of my main **responsibilities** / involves to deal → involves **dealing**\n- **허용**: \"I'm responsible for the IT support budget\"도 인정. below는 뜻이 통하지만 수업 표현은 under.\n- **의도**: 워크시트 Activity 2와 같은 방식으로 직무 표현의 전치사, 수, 동명사를 고친다.\n- **근거**: Class 2 슬라이드 19·21쪽, Class 2 슬라이드 43쪽(My work involves + 동명사), 12/21 강의.\n- **확신**: 상. 강의 내용."
+    },
+    {
+      "no": 4,
+      "type": "essay",
+      "typeLabel": "6 points",
+      "body": "(6 points) Rewrite each sentence using the word in brackets. Keep the meaning the same.\n\n(a) My job is to make sure that the factory runs smoothly. (**responsible**)\n(b) The production schedule is my responsibility. (**charge**)\n(c) Checking the safety equipment every morning is one of my main duties. (**responsibilities**)",
+      "modelAnswer": "(6점, 각 2점) — 모범답안\n(a) I'm responsible for making sure / ensuring (that) the factory runs smoothly.\n(b) I'm in charge of the production schedule.\n(c) One of my main responsibilities is to check / checking the safety equipment every morning.\n- **채점(제안)**: 형태 1점(전치사+동명사, 복수형), 뜻 1점. \"responsible to make sure\"는 형태 점수 0.\n- **의도**: Class 2 슬라이드 19쪽 규칙(be responsible for / in charge of + 동명사, My responsibility is + to부정사·동명사)을 직접 써 본다.\n- **근거**: Class 2 슬라이드 19쪽, 12/21 강의, 12/21 워크시트 Activity 7.\n- **확신**: 중(바꿔 쓰기 형식은 추정). 강의 내용."
+    },
+    {
+      "no": 5,
+      "type": "essay",
+      "typeLabel": "6 points",
+      "body": "(6 points) Complete the text with **one or two words** in each blank.\n\n> Daniel is a nurse at a hospital in Daegu. He leaves home (1) ______ work at 6.15 a.m. and usually gets (2) ______ work by seven. He is often (3) ______ work until late in the evening. Last month he caught the flu and was (4) ______ work for a whole week. His brother lost his job in March and has been (5) ______ work since then, so Daniel feels lucky to be (6) ______ work.",
+      "modelAnswer": "(6점, 각 1점) — 정답: (1) for (2) to (3) at (4) off (5) out of (6) in\n- **허용**: (2) into, (4) away from / absent from `[보충]`. (3)에 in, (6)에 at은 문맥상 오답.\n- **의도**: leave for / get to / be at / be off / be out of / be in work의 구별.\n- **근거**: Class 2 슬라이드 23~25·27쪽, 12/21 강의.\n- **확신**: 상. 강의 내용."
+    },
+    {
+      "no": 6,
+      "type": "essay",
+      "typeLabel": "6 points",
+      "body": "(6 points) Write one sentence about each person. Use the word in brackets in each answer. In (a) and (b), use **two** job-type words.\n\n(a) Yuna has worked in a bookshop on Saturday and Sunday mornings for six years. Her contract has no end date. (job)\n(b) Jisoo works at a hotel from 9 a.m. to 6 p.m., Monday to Friday, but her contract finishes at the end of August. (job)\n(c) Tom is helping at a trade fair for five days. (work)",
+      "modelAnswer": "(6점, 각 2점) — 모범답안\n(a) Yuna has a permanent part-time job. (b) Jisoo has a temporary full-time job. (a full-time temporary job도 인정) (c) Tom is doing / has (some) temporary work.\n- **채점(제안)**: (a)(b)는 형용사 하나만 맞으면 1점. (c) \"a temporary work\", \"temporary works\"는 1점 감점, \"a temporary job\"은 괄호 조건 위반으로 1점.\n- **의도**: full-time/part-time과 permanent/temporary가 다른 축이라 함께 쓸 수 있음, work는 불가산.\n- **근거**: Class 2 슬라이드 30·31·33쪽(정답 \"Mia has temporary work.\"), 12/21 강의, 12/21 워크시트 Activity 4.\n- **확신**: 상. 강의 내용."
+    },
+    {
+      "no": 7,
+      "type": "essay",
+      "typeLabel": "5 points",
+      "body": "(5 points) Match each person (1–5) to the way of working (A–E). Use each letter once.\n\n1. A hospital nurse who works days one week and nights the next week\n2. An accountant who must work 40 hours a week but can start at any time between 7 and 10 a.m.\n3. A translator who lives on Jeju Island, sends all her work to a Seoul company online, and visits the office twice a year\n4. A bank clerk who lives in Incheon and travels 90 minutes each way to an office in Seoul every day\n5. A factory worker whose arrival and departure times are recorded by a machine at the gate every day\n\nA. works flexitime  B. telecommutes  C. clocks on and off  D. works shifts  E. commutes",
+      "modelAnswer": "(5점, 각 1점) — 정답: 1-D, 2-A, 3-B, 4-E, 5-C\n- **의도**: 근무 방식 어휘(shifts, flexitime, telecommute, commute, clock on/off)를 상황 묘사에서 알아본다.\n- **근거**: Class 2 슬라이드 39~42·45쪽, 12/21 강의.\n- **확신**: 상. 강의 내용."
+    },
+    {
+      "no": 8,
+      "type": "essay",
+      "typeLabel": "4 points",
+      "body": "(4 points) Complete each sentence with **in**, **to** or **at**.\n\n(a) I'm fluent ______ Spanish and Korean.\n(b) I'm not very good ______ speaking in public.\n(c) I recently managed ______ finish my first marathon.\n(d) I have five years' experience ______ quality control.",
+      "modelAnswer": "(4점, 각 1점) — 정답: (a) in (b) at (c) to (d) in\n- **의도**: 자기 평가 표현(fluent in, good at, managed to, experience in)의 전치사.\n- **근거**: Class 3 슬라이드 13·16쪽, Finding a Job 워크시트 Activity 1.\n- **확신**: 중. 자료 근거."
+    },
+    {
+      "no": 9,
+      "type": "essay",
+      "typeLabel": "4 points",
+      "body": "(4 points) Write **one** adjective that describes each person. Use the positive or negative form (e.g. *creative / uncreative*).\n\n(a) Tom often promises to send reports on Friday, but then forgets. → Tom is ________.\n(b) Mina takes ages to choose anything; she can never make up her mind. → Mina is ________.\n(c) Joon gets very upset when plans change at the last minute. → Joon is ________.\n(d) Sara's files are always in perfect order, and she plans her work weeks ahead. → Sara is ________.",
+      "modelAnswer": "(4점, 각 1점) — 정답: (a) unreliable (b) indecisive (c) inflexible (d) organized / organised\n- **허용**: 접두사가 틀리면 0점(\"unflexible\", \"undecisive\").\n- **의도**: Class 3 슬라이드 15쪽의 성격 형용사 짝과 부정 접두사.\n- **근거**: Class 3 슬라이드 15쪽.\n- **확신**: 중. 자료 근거."
+    },
+    {
+      "no": 10,
+      "type": "essay",
+      "typeLabel": "4 points",
+      "body": "(4 points) Complete the sentences with the verbs in the box. Use the correct form. You will not need two of the verbs.\n\n> delegate · meet · resolve · conduct · implement · analyse\n\n(a) As team leader, I had to ________ tasks to five junior members of staff.\n(b) Even in our busiest month, we never failed to ________ a deadline.\n(c) I helped to ________ a dispute between two of our suppliers.\n(d) Last spring we ________ a survey by phoning 500 customers.",
+      "modelAnswer": "(4점, 각 1점) — 정답: (a) delegate (b) meet (c) resolve (d) conducted\n- **의도**: 기술 동사 연어(delegate tasks, meet deadlines, resolve a dispute, conduct a survey). implement와 analyse는 문맥에 맞지 않는다.\n- **근거**: Class 3 슬라이드 22쪽, Finding a Job 워크시트 3쪽.\n- **확신**: 중. 자료 근거."
+    },
+    {
+      "no": 11,
+      "type": "essay",
+      "typeLabel": "6 points",
+      "body": "(6 points) Complete the text with **one word** in each blank.\n\n> I (1) ________ from Pusan National University (2) ________ 2021 (3) ________ a BSc (4) ________ Mechanical Engineering. Two years later, I (5) ________ a Master's in Robotics, and I now (6) ________ a professional engineering licence.",
+      "modelAnswer": "(6점, 각 1점) — 정답: (1) graduated (2) in (3) with (4) in (5) completed / obtained (6) hold\n- **허용**: (5) did / earned / got, (6) have `[보충]`.\n- **의도**: graduate from + 학교 + with + 학위 + in + 전공, in + 연도, hold a qualification.\n- **근거**: Class 3 슬라이드 25~29쪽, Finding a Job 워크시트 Activity 4.\n- **확신**: 상. 정답 슬라이드가 다섯 장이다."
+    },
+    {
+      "no": 12,
+      "type": "essay",
+      "typeLabel": "5 points",
+      "body": "(5 points)\n\n(i) (2 points) In many cultures, which of these should you **not** include on a CV?\n  a) your email address  b) your date of birth  c) your degree  d) your computer skills\n\n(ii) (2 points) How should the Experience and Education sections of a CV usually be ordered?\n  a) alphabetically  b) oldest first  c) most recent first  d) most interesting first\n\n(iii) (1 point) In American English, a CV is usually called a ________.",
+      "modelAnswer": "(5점) — 정답: (i) b (ii) c (iii) résumé (resume도 인정)\n- **의도**: CV에 넣지 않을 항목(사진·생년월일·성별·결혼 여부), reverse chronological order, CV(UK) = Résumé(US).\n- **근거**: Class 3 슬라이드 40·42·54·55쪽.\n- **확신**: 중. 자료 근거. (iii)은 세트에서 새로 더한 소문항이다."
+    },
+    {
+      "no": 13,
+      "type": "essay",
+      "typeLabel": "4 points",
+      "body": "(4 points) Name the type of interview.\n\n(i) You and four other candidates discuss a business problem together while two managers watch.\n(ii) You sit alone in front of three managers, who take turns asking you questions.\n\n  a) one-to-one  b) panel  c) group  d) video-based",
+      "modelAnswer": "(4점, 각 2점) — 정답: (i) c (group) (ii) b (panel)\n- **의도**: panel(지원자 1명, 면접관 여럿)과 group(지원자 여럿)의 구별.\n- **근거**: Class 4 슬라이드 16쪽.\n- **확신**: 중. 자료 근거."
+    },
+    {
+      "no": 14,
+      "type": "essay",
+      "typeLabel": "4 points",
+      "body": "(4 points) Most interview questions are one of three types:\n\n**1** = about yourself (ambitions, personality, interests) **2** = about whether you have researched the job and the company **3** = about whether you have the skills and experience required.\nWrite 1, 2 or 3 for each question.\n\n(a) Who do you think are our main competitors?\n(b) Tell me about a time you solved a difficult problem at work.\n(c) What do you enjoy doing in your free time?\n(d) Why did you decide to study engineering?",
+      "modelAnswer": "(4점, 각 1점) — 정답: (a) 2 (b) 3 (c) 1 (d) 1\n- **유의**: (d)는 교수 정답 슬라이드가 \"What university did you attend and why did you choose it?\"을 1로 분류한 것을 따랐다.\n- **의도**: 질문이 확인하려는 것(나 / 조사 / 역량)을 알아본다.\n- **근거**: Class 4 슬라이드 33쪽, Interview Skills 워크시트 Activity 4.\n- **확신**: 중."
+    },
+    {
+      "no": 15,
+      "type": "essay",
+      "typeLabel": "6 points",
+      "body": "(6 points)\n\n(i) (2 points) The interviewer asks, \"Why are you leaving your current job?\" Which answer follows the advice from class?\n  a) My boss is impossible to work with.\n  b) To be honest, the job is boring.\n  c) I'm looking for a more challenging role where I can build on my experience.\n  d) I want a job like yours one day.\n\n(ii) (4 points) The interviewer asks, \"What is your greatest weakness?\" Write a 2–3 sentence answer that follows the advice from class.",
+      "modelAnswer": "(6점) — 정답: (i) c (ii) 모범답안\n(ii) In the past, I found it difficult to delegate tasks because I wanted to control every detail. In my last project, I started sharing work with my teammates and checking progress in weekly meetings. As a result, we finished on time, and I have become much better at trusting others.\n- **채점(제안, ii)**: 극복했거나 고치고 있는 약점 2점, 극복 방법이나 결과 1점, 정확성 1점. \"I work too hard\" 같은 상투어는 내용 0점.\n- **유의**: 모범답안은 가상의 예다. 실제로 쓸 때는 자기 경험으로 쓴다.\n- **의도**: 흔한 면접 질문 요령(상사 험담 금지, \"more challenging role\", 극복한 약점).\n- **근거**: Class 4 슬라이드 37·41쪽.\n- **확신**: 중(내용). 서술 분량과 채점은 추정."
+    }
+  ]
+}

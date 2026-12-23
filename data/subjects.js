@@ -79,5 +79,13 @@ window.EXAM_SUBJECTS = [
       count: 18, verified: true, note: "스스로 푼 뒤 정답과 해설을 펼쳐 봅니다." },
     { id: "output", title: "실행 결과 연습 30문제", group: "유형별 연습",
       count: 30, verified: true, note: "코드의 출력을 스스로 적은 뒤 정답과 해설을 펼쳐 봅니다." }
+  ] },
+  { id: "bizeng", name: "비즈니스영어", examDate: "2026-12-24", sets: [
+    { id: "quiz1-mock-a", title: "Quiz 1 모의 세트 A (Day 1~2, 15문항 72점)", group: "Quiz 1 대비",
+      count: 15, verified: true,
+      note: "40분. 범위 Day 1(Work & Jobs), Day 2(Finding a Job, Interviews). 실제 Quiz 1의 범위와 문항 형식은 공지되지 않아 추정입니다. 서술형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." },
+    { id: "quiz1-mock-b", title: "Quiz 1 모의 세트 B (Day 1~3, 15문항 72점)", group: "Quiz 1 대비",
+      count: 15, verified: false,
+      note: "40분. 범위 Day 1~3(Companies, Companies & Careers 포함). 세트 A와 겹치지 않는 주제입니다. 7번과 12번은 고친 뒤 재검수 전입니다. 실제 Quiz 1의 범위와 문항 형식은 공지되지 않아 추정입니다. 서술형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." }
   ] }
 ];

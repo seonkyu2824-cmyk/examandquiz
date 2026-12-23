@@ -416,3 +416,7 @@ body.listen-open main { padding-bottom: 200px; }
 .set-intro { margin: 0 0 16px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--soft); }
 .set-intro > summary { cursor: pointer; font-weight: 700; color: var(--accent); }
 .set-intro .frag table { background: var(--bg, transparent); }
+
+/* 본문 글의 인용(지문 상자) */
+.rich blockquote.rich-quote { margin: 8px 0; padding: 8px 12px; border-left: 3px solid var(--line, #c9ced6); background: rgba(127,127,127,.08); border-radius: 4px; }
+.rich blockquote.rich-quote p { margin: 4px 0; }
