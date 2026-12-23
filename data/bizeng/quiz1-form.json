@@ -2,8 +2,8 @@
   "id": "quiz1-form",
   "subject": "bizeng",
   "title": "Quiz 1 실전 형식 연습 세트 (Day 1~3, 15문항 72점)",
-  "verified": true,
-  "note": "40분. 이전 학기 Quiz 1과 문항 수, 배점, 유형, 묻는 표현을 같게 맞춘 연습 세트입니다. 문장과 지문은 새로 썼습니다. 보기 목록은 수업 슬라이드의 표현으로 꾸몄고, 실제 퀴즈의 보기 목록은 확인하지 못했습니다. 빈칸·항목 하나에 1점씩 채점합니다(7번은 고른 것이 정답과 완전히 같아야 6점). 입력 문항은 대소문자와 앞뒤 공백만 무시합니다.",
+  "verified": false,
+  "note": "40분. 이전 학기 Quiz 1과 문항 수, 배점, 유형, 묻는 표현을 같게 맞춘 연습 세트입니다. 문장과 지문은 새로 썼습니다. 보기 목록은 수업 슬라이드의 표현으로 꾸몄고, 실제 퀴즈의 보기 목록은 확인하지 못했습니다. 직접 입력은 없고 전부 고르는 문항입니다. 빈칸·항목 하나에 1점씩 채점합니다(7번은 고른 것이 정답과 완전히 같아야 6점). 1, 4, 6, 14번의 보기는 과목 팀 재검수 전입니다.",
   "source": {
     "question": "8. 2학년 겨울학기/01_비즈니스영어/04_시험대비/Quiz1/Quiz1_실전형식_연습세트_문제지.md",
     "solution": "8. 2학년 겨울학기/01_비즈니스영어/04_시험대비/Quiz1/Quiz1_실전형식_연습세트_사이트용_해설.md"
@@ -11,12 +11,18 @@
   "items": [
     {
       "no": 1,
-      "typeLabel": "1점 · 입력",
+      "typeLabel": "1점 · 드롭다운",
       "points": 1,
-      "body": "Write one word in the blank.",
+      "body": "Choose the best word for the blank.",
       "type": "blanks",
-      "kind": "input",
+      "kind": "select",
       "passage": "Minho worked at a design studio for ten years, but his contract ended last month. He is looking for his next position. At the moment we can say he is 'out of work' or, more gently, '(1) jobs'.",
+      "options": [
+        "among",
+        "between",
+        "lost",
+        "without"
+      ],
       "answer": [
         "between"
       ],
@@ -89,24 +95,22 @@
     },
     {
       "no": 4,
-      "typeLabel": "7점 · 입력",
+      "typeLabel": "7점 · 드롭다운",
       "points": 7,
-      "body": "Type one word in each blank to complete the text.",
+      "body": "Choose the best word for each blank to complete the text.",
       "type": "blanks",
-      "kind": "input",
-      "passage": "My name is Jiwoo Han and I work (1) a pharmaceutical company in Songdo. I leave (2) work at 7:30 every morning. I go (3) work by bus, and I usually get (4) work just before 9. I'm normally (5) work until about 7 in the evening. Last winter I had the flu, so I was (6) work for two weeks. I enjoy what I do, so I would hate to be out (7) work.",
-      "accept": [
-        [
-          "in",
-          "at"
-        ],
-        [],
-        [],
-        [],
-        [],
-        [],
-        []
+      "kind": "select",
+      "passage": "My name is Jiwoo Han. I work (1) Dr. Kang, who owns a small pharmaceutical company in Songdo. I leave (2) work at 7:30 every morning. I go (3) work by bus, and the journey takes about an hour, so I get (4) work at about 8:30. I'm busy in the lab all day, so I'm normally (5) work until about 7 in the evening. Last winter I had the flu, so I was (6) work for two weeks. I enjoy what I do, so I would hate to be out (7) work.",
+      "options": [
+        "at",
+        "for",
+        "in",
+        "of",
+        "off",
+        "on",
+        "to"
       ],
+      "optionsNote": "모든 빈칸 공통, 여러 번 쓸 수 있고 쓰지 않는 보기가 있다",
       "answer": [
         "for",
         "for",
@@ -116,7 +120,7 @@
         "off",
         "of"
       ],
-      "explanation": "(7점, 빈칸당 1점) — 정답: (1) for (2) for (3) to (4) to (5) at (6) off (7) of\n- **풀이**: work **for** + 회사 / leave **for** work / go **to** work / get **to** work / be **at** work / be **off** work(아파서 쉼) / be out **of** work.\n- **함정**: (3) go for work ×. 나서는 것은 leave for, 가는 것은 go to다.\n- **허용**: (1)은 in, at도 영어로 자연스러워 정답으로 채점한다. 다만 수업 표현은 work **for** + 회사이므로 실전에서는 for를 쓴다. in은 수업에서 분야 앞에 썼다(work in accounting).\n- **근거**: Class 2 슬라이드 13·15쪽(work in / for), 24쪽(leave for, go to, get to, at, off), 25·27쪽(out of work)."
+      "explanation": "(7점, 빈칸당 1점) — 정답: (1) for (2) for (3) to (4) to (5) at (6) off (7) of\n- **풀이**: work **for** + 고용주(사람·회사) / leave **for** work / go **to** work / get **to** work(도착하다) / be **at** work / be **off** work(아파서 쉼) / be out **of** work.\n- **함정**: (3) go for work ×. 나서는 것은 leave for, 가는 것은 go to다. (4)는 한 시간 걸려 도착한다는 뜻이므로 get to다. get off work는 퇴근한다는 뜻이다.\n- **참고**: 회사 이름이나 회사를 가리키는 말 앞에서도 수업 표현은 work **for**다(work for a large car manufacturer). in은 수업에서 분야 앞에 썼다(work in accounting).\n- **근거**: Class 2 슬라이드 13·15쪽(work in / for), 24쪽(leave for, go to, get to, at, off), 25·27쪽(out of work)."
     },
     {
       "no": 5,
@@ -149,12 +153,28 @@
     },
     {
       "no": 6,
-      "typeLabel": "7점 · 입력",
+      "typeLabel": "7점 · 드롭다운",
       "points": 7,
-      "body": "Complete the cover letter. Type one word in each blank.",
+      "body": "Complete the cover letter. Choose the best word for each blank.",
       "type": "blanks",
-      "kind": "input",
+      "kind": "select",
       "passage": "Dear Mr. Lee,\n\nI am writing (1) the (2) of sales assistant advertised in yesterday's newspaper. As you can see from my (3) C.V., I will graduate in February with a degree in business administration, and I have two years' (4) working in a campus bookshop. I am confident that I would be able to (5) effectively to your sales team. I look forward to (6) my application further at your (7).\n\nYours sincerely,\nDana Choi",
+      "options": [
+        "career",
+        "contribute",
+        "convenience",
+        "convenient",
+        "discussing",
+        "enclosed",
+        "experience",
+        "manager",
+        "position",
+        "previous",
+        "regarding",
+        "submit",
+        "to"
+      ],
+      "optionsNote": "모든 빈칸 공통, 쓰지 않는 보기가 있다",
       "answer": [
         "regarding",
         "position",
@@ -164,7 +184,7 @@
         "discussing",
         "convenience"
       ],
-      "explanation": "(7점, 빈칸당 1점) — 정답: (1) regarding (2) position (3) enclosed (4) experience (5) contribute (6) discussing (7) convenience\n- **풀이**: I am writing **regarding** ~ / the **position** of ~ / my **enclosed** C.V. / two years' **experience** / **contribute** to ~ / look forward to **discussing** ~ / at your **convenience**.\n- **함정**: writing to, manager, previous, career, submit, company 같은 단어를 넣기 쉽다. look forward to 뒤는 -ing다.\n- **주의**: 직접 입력이라 철자가 틀리면 0점이다. about, post, attached도 영어로는 맞지만, 실제 퀴즈에서 인정되는지 확인하지 못해 이 세트는 슬라이드 표현만 정답으로 한다.\n- **근거**: Class 3 슬라이드 61쪽((1)~(4)), Class 3 슬라이드 22쪽과 Class 4 슬라이드 42쪽(contribute). (6)과 (7)은 슬라이드에 없는 관용 표현이다 `[추정]`."
+      "explanation": "(7점, 빈칸당 1점) — 정답: (1) regarding (2) position (3) enclosed (4) experience (5) contribute (6) discussing (7) convenience\n- **풀이**: I am writing **regarding** ~ / the **position** of ~ / my **enclosed** C.V. / two years' **experience** / **contribute** to ~ / look forward to **discussing** ~ / at your **convenience**.\n- **함정**: writing to, manager, previous, career를 고르기 쉽다. look forward to 뒤는 -ing라서 submit은 들어갈 수 없다. at your 뒤는 명사 convenience다(convenient ×).\n- **주의**: 실전에서 단어를 직접 쓰는 칸으로 나올 수도 있으니 철자까지 외워 둔다. 그때는 슬라이드 표현(regarding, position, enclosed)을 그대로 쓴다.\n- **근거**: Class 3 슬라이드 61쪽((1)~(4)), Class 3 슬라이드 22쪽과 Class 4 슬라이드 42쪽(contribute). (6)과 (7)은 슬라이드에 없는 관용 표현이다 `[추정]`."
     },
     {
       "no": 7,
@@ -353,12 +373,23 @@
     },
     {
       "no": 14,
-      "typeLabel": "5점 · 입력",
+      "typeLabel": "5점 · 드롭다운",
       "points": 5,
-      "body": "Write one word in each blank to complete the text.",
+      "body": "Choose the best word for each blank to complete the text.",
       "type": "blanks",
-      "kind": "input",
+      "kind": "select",
       "passage": "Warm Meals is a non-(1) organisation that delivers free lunches to elderly people who live alone. It is one of the best-known charities in the (2) sector. Most of the cooking and delivery is done by (3), who are not paid for their time. The organisation receives no government money: it depends on private (4), the money that people donate to it, and on (5)-raising events such as charity concerts.",
+      "options": [
+        "donations",
+        "fund",
+        "loss",
+        "profit",
+        "public",
+        "voluntary",
+        "volunteering",
+        "volunteers"
+      ],
+      "optionsNote": "모든 빈칸 공통, 쓰지 않는 보기가 있다",
       "answer": [
         "profit",
         "voluntary",
@@ -366,7 +397,7 @@
         "donations",
         "fund"
       ],
-      "explanation": "(5점, 빈칸당 1점) — 정답: (1) profit (2) voluntary (3) volunteers (4) donations (5) fund\n- **풀이**: non-**profit** organisation / **voluntary** sector(자선 단체들의 부문) / **volunteers**(무급 봉사자) / private **donations** / **fund**-raising.\n- **함정**: (2) public ×. public sector는 정부 부문이다. (4) volunteering ×. donate의 명사형 donations를 쓴다.\n- **주의**: 직접 입력이다. volunteers와 donations는 복수형으로 쓴다.\n- **근거**: Class 5 슬라이드 36쪽."
+      "explanation": "(5점, 빈칸당 1점) — 정답: (1) profit (2) voluntary (3) volunteers (4) donations (5) fund\n- **풀이**: non-**profit** organisation / **voluntary** sector(자선 단체들의 부문) / **volunteers**(무급 봉사자) / private **donations** / **fund**-raising.\n- **함정**: (2) public ×. public sector는 정부 부문이다. (4) volunteering ×. donate의 명사형 donations를 쓴다.\n- **주의**: 실전에서 단어를 직접 쓰는 칸으로 나올 수도 있다. volunteers와 donations는 복수형이다.\n- **근거**: Class 5 슬라이드 36쪽."
     },
     {
       "no": 15,
