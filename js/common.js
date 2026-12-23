@@ -78,8 +78,25 @@
   // ---------- 본문 글 렌더러 (문항형식.md "본문 글 규칙") ----------
 
   // 수식 자리. 글은 글자 그대로 넣고, $…$·$$…$$는 quiz.js가 다 그린 뒤 EQ.math로 KaTeX를 입힌다.
+  // 기울임(2026-12-23): *영문 낱말* 꼴만 기울임으로 그린다. 앞뒤가 글자·숫자면(곱셈 a*b*c 등) 건드리지 않고,
+  // 수식($)이 든 조각은 통째로 글자 그대로 둔다.
+  var ITALIC = /(^|[^A-Za-z0-9*)\]])\*([A-Za-z](?:[A-Za-z0-9 ,.'’\/&-]*[A-Za-z0-9.])?)\*(?![A-Za-z0-9*(])/g;
   function renderTextSegment(text, parent) {
-    parent.appendChild(document.createTextNode(text));
+    if (text.indexOf("$") !== -1 || text.indexOf("*") === -1) {
+      parent.appendChild(document.createTextNode(text));
+      return;
+    }
+    var last = 0, m;
+    ITALIC.lastIndex = 0;
+    while ((m = ITALIC.exec(text))) {
+      var start = m.index + m[1].length;
+      if (start > last) parent.appendChild(document.createTextNode(text.slice(last, start)));
+      var em = document.createElement("em");
+      em.textContent = m[2];
+      parent.appendChild(em);
+      last = ITALIC.lastIndex;
+    }
+    if (last < text.length) parent.appendChild(document.createTextNode(text.slice(last)));
   }
   function renderDisplayMath(line) {
     return null; // null이면 보통 줄로 처리한다.

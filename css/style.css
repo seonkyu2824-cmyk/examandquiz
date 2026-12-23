@@ -420,3 +420,12 @@ body.listen-open main { padding-bottom: 200px; }
 /* 본문 글의 인용(지문 상자) */
 .rich blockquote.rich-quote { margin: 8px 0; padding: 8px 12px; border-left: 3px solid var(--line, #c9ced6); background: rgba(127,127,127,.08); border-radius: 4px; }
 .rich blockquote.rich-quote p { margin: 4px 0; }
+
+/* 자료 보기(doc.html) */
+.doc-body { padding: 16px; overflow-wrap: break-word; }
+.doc-body .doc-h { margin: 18px 0 8px; line-height: 1.35; }
+.doc-body .doc-h1 { font-size: 1.25rem; margin-top: 0; }
+.doc-body .doc-h2 { font-size: 1.1rem; padding-top: 10px; border-top: 1px solid var(--line); }
+.doc-body .doc-h3 { font-size: 1rem; }
+.doc-body .doc-h4 { font-size: 0.95rem; }
+.doc-body hr { border: 0; border-top: 1px solid var(--line); margin: 14px 0; }

@@ -23,7 +23,7 @@
     subParts.push("시험 " + +subject.examDate.split("-")[1] + "월 " + +subject.examDate.split("-")[2] + "일");
   document.getElementById("sub").textContent = subParts.join(" · ");
 
-  if (!sets.length && !books.length) {
+  if (!sets.length && !books.length && !(window.EXAM_DOCS || []).some(function (d) { return d.subject === subject.id; })) {
     main.appendChild(el("p", "notice", "아직 올라온 문제 세트가 없습니다."));
   }
 
@@ -79,6 +79,35 @@
     sec.appendChild(ul);
     main.appendChild(sec);
   });
+
+  // ---------- 자료 (data/docs.js): 과목 팀이 준 PDF·마크다운 자료 ----------
+  var docs = (Array.isArray(window.EXAM_DOCS) ? window.EXAM_DOCS : []).filter(function (d) {
+    return d && d.subject === subject.id && d.file;
+  });
+  if (docs.length) {
+    var dsec = el("section", "group docs");
+    dsec.appendChild(el("h2", "group-title", "자료"));
+    var dul = el("ul", "sets");
+    docs.forEach(function (d) {
+      var li = el("li");
+      var a = el("a", "card set-card");
+      if (d.kind === "md") a.href = "doc.html?s=" + encodeURIComponent(subject.id) + "&d=" + encodeURIComponent(d.file);
+      else {
+        a.href = d.file + (d.v ? "?v=" + encodeURIComponent(d.v) : "");
+        a.target = "_blank";
+        a.rel = "noopener";
+      }
+      a.appendChild(el("h3", null, d.title));
+      if (d.note) a.appendChild(el("p", "note", d.note));
+      var meta = el("p", "meta");
+      meta.appendChild(el("span", "count", (d.kind === "pdf" ? "PDF · " : "") + (d.sizeKB || 0) + " KB"));
+      a.appendChild(meta);
+      li.appendChild(a);
+      dul.appendChild(li);
+    });
+    dsec.appendChild(dul);
+    main.appendChild(dsec);
+  }
 
   // ---------- 교재 PDF (문항형식.md "교재 PDF") ----------
   if (books.length) {
