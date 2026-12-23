@@ -2,7 +2,7 @@
   "id": "quiz1-form",
   "subject": "bizeng",
   "title": "Quiz 1 실전 형식 연습 세트 (Day 1~3, 15문항 72점)",
-  "verified": false,
+  "verified": true,
   "note": "40분. 이전 학기 Quiz 1과 문항 수, 배점, 유형, 묻는 표현을 같게 맞춘 연습 세트입니다. 문장과 지문은 새로 썼습니다. 보기 목록은 수업 슬라이드의 표현으로 꾸몄고, 실제 퀴즈의 보기 목록은 확인하지 못했습니다. 빈칸·항목 하나에 1점씩 채점합니다(7번은 고른 것이 정답과 완전히 같아야 6점). 입력 문항은 대소문자와 앞뒤 공백만 무시합니다.",
   "source": {
     "question": "8. 2학년 겨울학기/01_비즈니스영어/04_시험대비/Quiz1/Quiz1_실전형식_연습세트_문제지.md",
@@ -74,7 +74,7 @@
         "A nurse on a hospital ward that is staffed 24 hours a day",
         "A bank clerk who lives in Incheon and takes the train to an office in Seoul every day",
         "A translator who lives in Gangneung and works online for a company in Seoul without going to its office",
-        "An office worker in an old-style factory company where a machine records the time everyone arrives and leaves",
+        "An office worker at a traditional manufacturing firm, where a machine records the time everyone arrives and leaves",
         "A security guard whose working hours are from 11 p.m. to 6 a.m."
       ],
       "optionsNote": "각 한 번씩",
@@ -85,7 +85,7 @@
         "Clocking in/on and off",
         "Working the graveyard shift"
       ],
-      "explanation": "(5점, 항목당 1점) — 정답: 1 Shift work / 2 Commuting / 3 Telecommuting / 4 Clocking in/on and off / 5 Working the graveyard shift\n- **풀이**: 24시간 돌아가는 곳은 shift work, 밤 11시~아침 6시쯤의 심야 근무는 graveyard shift다. 집과 직장을 오가면 commuting, 다른 곳에서 온라인으로 일하면 telecommuting, 출퇴근 시각을 기계에 찍으면 clocking in/on and off다.\n- **함정**: 1번과 5번을 바꾸기 쉽다. 보기를 한 번씩만 쓰므로, 시간대가 심야로 못 박힌 쪽이 graveyard shift다.\n- **근거**: Class 2 슬라이드 41쪽(정의), 45쪽(Activity 4)."
+      "explanation": "(5점, 항목당 1점) — 정답: 1 Shift work / 2 Commuting / 3 Telecommuting / 4 Clocking in/on and off / 5 Working the graveyard shift\n- **풀이**: 24시간 돌아가는 곳은 shift work, 밤 11시~아침 6시쯤의 심야 근무는 graveyard shift다. 집과 직장을 오가면 commuting, 다른 곳에서 온라인으로 일하면 telecommuting, 출퇴근 시각을 기계에 찍으면 clocking in/on and off다.\n- **함정**: 1번과 5번을 바꾸기 쉽다. 보기를 한 번씩만 쓰므로, 시간대가 심야로 못 박힌 쪽이 graveyard shift다.\n- **근거**: Class 2 슬라이드 39쪽(clock in/on, clock out/off), 41쪽(shift work, graveyard shift), 42쪽(commute, telecommute), 45쪽(Activity 4)."
     },
     {
       "no": 4,
@@ -95,6 +95,18 @@
       "type": "blanks",
       "kind": "input",
       "passage": "My name is Jiwoo Han and I work (1) a pharmaceutical company in Songdo. I leave (2) work at 7:30 every morning. I go (3) work by bus, and I usually get (4) work just before 9. I'm normally (5) work until about 7 in the evening. Last winter I had the flu, so I was (6) work for two weeks. I enjoy what I do, so I would hate to be out (7) work.",
+      "accept": [
+        [
+          "in",
+          "at"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
       "answer": [
         "for",
         "for",
@@ -104,7 +116,7 @@
         "off",
         "of"
       ],
-      "explanation": "(7점, 빈칸당 1점) — 정답: (1) for (2) for (3) to (4) to (5) at (6) off (7) of\n- **풀이**: work **for** + 회사 / leave **for** work / go **to** work / get **to** work / be **at** work / be **off** work(아파서 쉼) / be out **of** work.\n- **함정**: (3) go for work ×. 나서는 것은 leave for, 가는 것은 go to다. (1)은 회사 앞이므로 for다. in은 분야·장소 앞에 쓴다(work in accounting, work in a bank).\n- **근거**: Class 2 슬라이드 13·15쪽(work in / for), 24쪽(leave for, go to, get to, at, off), 25·27쪽(out of work)."
+      "explanation": "(7점, 빈칸당 1점) — 정답: (1) for (2) for (3) to (4) to (5) at (6) off (7) of\n- **풀이**: work **for** + 회사 / leave **for** work / go **to** work / get **to** work / be **at** work / be **off** work(아파서 쉼) / be out **of** work.\n- **함정**: (3) go for work ×. 나서는 것은 leave for, 가는 것은 go to다.\n- **허용**: (1)은 in, at도 영어로 자연스러워 정답으로 채점한다. 다만 수업 표현은 work **for** + 회사이므로 실전에서는 for를 쓴다. in은 수업에서 분야 앞에 썼다(work in accounting).\n- **근거**: Class 2 슬라이드 13·15쪽(work in / for), 24쪽(leave for, go to, get to, at, off), 25·27쪽(out of work)."
     },
     {
       "no": 5,
@@ -142,7 +154,7 @@
       "body": "Complete the cover letter. Type one word in each blank.",
       "type": "blanks",
       "kind": "input",
-      "passage": "Dear Mr. Lee,\n\nI am writing (1) the (2) of sales assistant advertised on your website. As you can see from my (3) C.V., I will graduate in February with a degree in business administration, and I have two years' (4) working in a campus bookshop. I am confident that I would be able to (5) effectively to your sales team. I look forward to (6) my application further at your (7).\n\nYours sincerely,\nDana Choi",
+      "passage": "Dear Mr. Lee,\n\nI am writing (1) the (2) of sales assistant advertised in yesterday's newspaper. As you can see from my (3) C.V., I will graduate in February with a degree in business administration, and I have two years' (4) working in a campus bookshop. I am confident that I would be able to (5) effectively to your sales team. I look forward to (6) my application further at your (7).\n\nYours sincerely,\nDana Choi",
       "answer": [
         "regarding",
         "position",
@@ -152,7 +164,7 @@
         "discussing",
         "convenience"
       ],
-      "explanation": "(7점, 빈칸당 1점) — 정답: (1) regarding (2) position (3) enclosed (4) experience (5) contribute (6) discussing (7) convenience\n- **풀이**: I am writing **regarding** ~ / the **position** of ~ / my **enclosed** C.V. / two years' **experience** / **contribute** to ~ / look forward to **discussing** ~ / at your **convenience**.\n- **함정**: writing to, manager, previous, career, submit, company 같은 단어를 넣기 쉽다. look forward to 뒤는 -ing다.\n- **주의**: 직접 입력이라 철자가 틀리면 0점이다. about, post, attached가 정답으로 인정되는지는 확인하지 못했다. 슬라이드 표현 그대로 쓴다.\n- **근거**: Class 3 슬라이드 61쪽((1)~(4)), Class 3 슬라이드 22쪽과 Class 4 슬라이드 42쪽(contribute). (6)과 (7)은 슬라이드에 없는 관용 표현이다 `[추정]`."
+      "explanation": "(7점, 빈칸당 1점) — 정답: (1) regarding (2) position (3) enclosed (4) experience (5) contribute (6) discussing (7) convenience\n- **풀이**: I am writing **regarding** ~ / the **position** of ~ / my **enclosed** C.V. / two years' **experience** / **contribute** to ~ / look forward to **discussing** ~ / at your **convenience**.\n- **함정**: writing to, manager, previous, career, submit, company 같은 단어를 넣기 쉽다. look forward to 뒤는 -ing다.\n- **주의**: 직접 입력이라 철자가 틀리면 0점이다. about, post, attached도 영어로는 맞지만, 실제 퀴즈에서 인정되는지 확인하지 못해 이 세트는 슬라이드 표현만 정답으로 한다.\n- **근거**: Class 3 슬라이드 61쪽((1)~(4)), Class 3 슬라이드 22쪽과 Class 4 슬라이드 42쪽(contribute). (6)과 (7)은 슬라이드에 없는 관용 표현이다 `[추정]`."
     },
     {
       "no": 7,
@@ -181,13 +193,13 @@
         9,
         10
       ],
-      "explanation": "(6점) — 정답: University education, Contact details, Related work experience, High school education, Name, Skills\n- **풀이**: C.V.에는 이름, 연락처, 관련 경력, 학력(대학·고등학교), 기술을 넣는다. Date of birth, Photograph, Gender, Primary school education, Casual work experience는 넣지 않는다.\n- **함정**: Casual work experience. 경력이라도 지원 직무와 관련 없는 것은 넣지 않는다.\n- **근거**: Class 3 슬라이드(C.V. 구성)."
+      "explanation": "(6점) — 정답: University education, Contact details, Related work experience, High school education, Name, Skills\n- **풀이**: C.V.에는 이름, 연락처, 관련 경력, 학력(대학·고등학교), 기술을 넣는다. Date of birth, Photograph, Gender, Primary school education, Casual work experience는 넣지 않는다.\n- **함정**: Casual work experience. 경력이라도 지원 직무와 관련 없는 것은 넣지 않는다.\n- **근거**: Class 3 슬라이드 41쪽(C.V. 구성), 42쪽(넣지 않는 것과 직무에 맞추기), 55쪽(Education)."
     },
     {
       "no": 8,
       "typeLabel": "1점 · 단일 선택",
       "points": 1,
-      "body": "Two C.V.s begin as shown below. Which beginning is better?\n\n**A**\n\n**Curriculum Vitae**\nName: Hyunwoo Seo\nAddress: 25 Daehak-ro, Jongno-gu, Seoul, Korea\nTelephone: 010 0000 1234\nEmail: hyunwoo.seo@example.com\nDate of birth: 3 May 2002\nGender: Male\n\n**B**\n\n**Hyunwoo Seo**\nAddress: 25 Daehak-ro, Jongno-gu, Seoul, Korea\nTelephone: 010 0000 1234\nEmail: hyunwoo.seo@example.com",
+      "body": "Two C.V.s begin as shown below. Which beginning is better?\n\n**A**\n\n**Curriculum Vitae**\nName: Hyunwoo Seo\nAddress: 25 Daehak-ro, Jongno-gu, Seoul, Korea\nTelephone: 010 0000 1234\nEmail: hyunwoo.seo@example.com\nDate of birth: 3 May 2002\nGender: Male\n\n**B**\n\n**Hyunwoo Seo**\n25 Daehak-ro, Jongno-gu, Seoul, Korea\n010 0000 1234\nhyunwoo.seo@example.com",
       "type": "single",
       "choices": [
         "A",
@@ -196,7 +208,7 @@
       "answer": [
         2
       ],
-      "explanation": "(1점) — 정답: B\n- **풀이**: C.V.의 제목은 \"Curriculum Vitae\"가 아니라 **자기 이름**이다. 생년월일과 성별은 적지 않는다.\n- **근거**: Class 3 슬라이드(C.V. 구성)."
+      "explanation": "(1점) — 정답: B\n- **풀이**: C.V.의 제목은 \"Curriculum Vitae\"가 아니라 **자기 이름**이다. 생년월일과 성별은 적지 않는다. \"Telephone:\", \"Email:\" 같은 이름표도 붙이지 않는다.\n- **근거**: Class 3 슬라이드 42쪽, 43쪽(Header)."
     },
     {
       "no": 9,
@@ -297,7 +309,7 @@
       "body": "Choose the best option for each blank.",
       "type": "blanks",
       "kind": "select",
-      "passage": "Thirty years ago, the country's railways, power stations and steel plants were all nationalised: they were owned by the (1). Many of them were slow, inefficient and (2). In the 1990s the government began to (3) them, although it was hard to find (4) who wanted to buy the older companies. Today more and more people are happy to take a chance and (5) their own money on new business ideas, and an enterprise (6) is developing.",
+      "passage": "Forty years ago, the country's railways, power stations and steel plants were all nationalised, or (1)-owned. Many of them were slow, inefficient and (2). In the 1990s the government began to (3) them, although it was hard to find (4) who wanted to buy the older companies. Today more and more people are happy to take a chance and (5) their own money on new business ideas, and an enterprise (6) is developing.",
       "options": [
         "bureaucratic",
         "commerce",
@@ -319,13 +331,13 @@
         "risk",
         "culture"
       ],
-      "explanation": "(6점, 빈칸당 1점) — 정답: (1) state (2) bureaucratic (3) privatise (4) investors (5) risk (6) culture\n- **풀이**: owned by the **state**(= state-owned) / inefficient and **bureaucratic** / **privatise**(nationalised의 반대) / find **investors** / **risk** money on ~ / enterprise **culture**.\n- **함정**: (1) nation ×, (5) save ×, (6) commerce ×. 수업 표현은 state-owned, enterprise culture다.\n- **근거**: Class 5 슬라이드 19쪽, 20쪽. (5) risk는 \"use of money to take risks\"에서 온 답이다 `[추정]`."
+      "explanation": "(6점, 빈칸당 1점) — 정답: (1) state (2) bureaucratic (3) privatise (4) investors (5) risk (6) culture\n- **풀이**: **state**-owned(= owned by the state) / inefficient and **bureaucratic** / **privatise**(nationalised의 반대) / find **investors** / **risk** money on ~ / enterprise **culture**.\n- **함정**: (1) nation ×, (5) save ×, (6) commerce ×. 수업 표현은 state-owned, enterprise culture다.\n- **근거**: Class 5 슬라이드 19쪽, 20쪽. (5) risk는 \"use of money to take risks\"에서 온 답이다 `[추정]`."
     },
     {
       "no": 13,
       "typeLabel": "1점 · 단일 선택",
       "points": 1,
-      "body": "People sometimes confuse this kind of organisation with a *loss-making* company, but it is not trying to make a profit in the first place. What is it?",
+      "body": "People sometimes confuse this kind of organisation with a *loss-making* company, but it is not trying to make a profit in the first place. Which of these is it?",
       "type": "single",
       "choices": [
         "Big business",
@@ -346,7 +358,7 @@
       "body": "Write one word in each blank to complete the text.",
       "type": "blanks",
       "kind": "input",
-      "passage": "Warm Meals is a non-(1) organisation that delivers free lunches to elderly people who live alone. It is one of the best-known charities in the (2) sector. Most of the cooking and delivery is done by (3), who are not paid for their time. The organisation receives no government money: it depends on private (4) and on (5)-raising events such as charity concerts.",
+      "passage": "Warm Meals is a non-(1) organisation that delivers free lunches to elderly people who live alone. It is one of the best-known charities in the (2) sector. Most of the cooking and delivery is done by (3), who are not paid for their time. The organisation receives no government money: it depends on private (4), the money that people donate to it, and on (5)-raising events such as charity concerts.",
       "answer": [
         "profit",
         "voluntary",
@@ -354,7 +366,7 @@
         "donations",
         "fund"
       ],
-      "explanation": "(5점, 빈칸당 1점) — 정답: (1) profit (2) voluntary (3) volunteers (4) donations (5) fund\n- **풀이**: non-**profit** organisation / **voluntary** sector(자선 단체들의 부문) / **volunteers**(무급 봉사자) / private **donations** / **fund**-raising.\n- **함정**: (2) public ×. public sector는 정부 부문이다. (4) volunteering ×.\n- **주의**: 직접 입력이다. volunteers와 donations는 복수형으로 쓴다.\n- **근거**: Class 5 슬라이드 36쪽."
+      "explanation": "(5점, 빈칸당 1점) — 정답: (1) profit (2) voluntary (3) volunteers (4) donations (5) fund\n- **풀이**: non-**profit** organisation / **voluntary** sector(자선 단체들의 부문) / **volunteers**(무급 봉사자) / private **donations** / **fund**-raising.\n- **함정**: (2) public ×. public sector는 정부 부문이다. (4) volunteering ×. donate의 명사형 donations를 쓴다.\n- **주의**: 직접 입력이다. volunteers와 donations는 복수형으로 쓴다.\n- **근거**: Class 5 슬라이드 36쪽."
     },
     {
       "no": 15,
@@ -372,7 +384,7 @@
       ],
       "rows": [
         "A graphic designer who works alone from a home studio and takes jobs from several different clients",
-        "A big American company whose shares are owned by outside shareholders",
+        "A big American company with outside shareholders",
         "Three accountants who own and run a firm together, with no other shareholders",
         "A very large British company whose shares anyone can buy and sell on the stock market"
       ],
@@ -383,7 +395,7 @@
         "Partnership",
         "PLC"
       ],
-      "explanation": "(4점, 항목당 1점) — 정답: 1 Freelancer / 2 Inc. / 3 Partnership / 4 PLC\n- **풀이**: 혼자 여러 곳의 일을 받으면 freelancer, 미국식 대기업 표기는 Inc., 전문직이 함께 소유·운영하고 다른 주주가 없으면 partnership, 누구나 증시에서 주식을 사고팔 수 있으면 PLC다. Mutual은 가입자가 member이고 주주가 없는 회사다.\n- **주의**: 실제 보기에 sole owner나 sole trader가 있으면 1번의 답이 될 수 있다.\n- **근거**: Class 5 슬라이드 31쪽(Activity 5)과 회사 형태 슬라이드."
+      "explanation": "(4점, 항목당 1점) — 정답: 1 Freelancer / 2 Inc. / 3 Partnership / 4 PLC\n- **풀이**: 혼자 여러 곳의 일을 받으면 freelancer, 미국식 대기업 표기는 Inc., 전문직이 함께 소유·운영하고 다른 주주가 없으면 partnership, 누구나 증시에서 주식을 사고팔 수 있으면 PLC다. Mutual은 가입자가 member이고 주주가 없는 회사다.\n- **주의**: 실제 보기에 sole owner나 sole trader가 있으면 1번의 답이 될 수 있다.\n- **근거**: Class 5 슬라이드 25쪽(freelancer, sole owner), 26쪽(partnership), 28쪽(PLC), 29쪽(Inc.), 31쪽(Activity 5), 32쪽(mutuals)."
     }
   ]
 }

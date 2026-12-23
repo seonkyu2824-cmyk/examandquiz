@@ -52,7 +52,12 @@
     var got = Array.isArray(a) ? a[i] : null;
     if (got == null || normWord(got) === "") return false;
     // 입력: 대소문자와 앞뒤 공백만 무시. 고르기: 보기 글과 같아야 한다.
-    return it.kind === "input" ? normWord(got) === normWord(it.answer[i]) : got === it.answer[i];
+    if (it.kind !== "input") return got === it.answer[i];
+    if (normWord(got) === normWord(it.answer[i])) return true;
+    // accept[i]: 정답 말고도 맞게 채점하는 표기(과목 팀이 적어 준 것만)
+    return ((it.accept || [])[i] || []).some(function (w) {
+      return normWord(w) === normWord(got);
+    });
   }
   function blanksRight(it) {
     var n = 0;
@@ -374,7 +379,8 @@
     } else if (it.type === "blanks") {
       sol.appendChild(
         el("p", "answer", "정답: " + (it.answer || []).map(function (a, i) {
-          return "(" + (i + 1) + ") " + a;
+          var more = (it.accept || [])[i] || [];
+          return "(" + (i + 1) + ") " + a + (more.length ? " (" + more.join(", ") + "도 정답)" : "");
         }).join("  "))
       );
       li.querySelectorAll(".blank-field").forEach(function (f) {
