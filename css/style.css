@@ -429,3 +429,21 @@ body.listen-open main { padding-bottom: 200px; }
 .doc-body .doc-h3 { font-size: 1rem; }
 .doc-body .doc-h4 { font-size: 0.95rem; }
 .doc-body hr { border: 0; border-top: 1px solid var(--line); margin: 14px 0; }
+
+/* 빈칸형 문항(입력 · 드롭다운 · 짝짓기) */
+.passage { line-height: 2.3; }
+.blank { display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; white-space: nowrap; margin: 0 2px; }
+.blank-no { color: var(--muted); font-size: 0.85em; }
+.blank-field {
+  font: inherit; padding: 4px 6px; border: 1px solid var(--line, #bbb); border-radius: 6px;
+  background: var(--card, #fff); color: inherit; max-width: 100%;
+}
+input.blank-field { width: 7.5em; }
+.blank-field.is-answer { border-color: var(--ok); background: var(--ok-bg); opacity: 1; }
+.blank-field.is-wrong { border-color: var(--ng); background: var(--ng-bg); opacity: 1; }
+.blank-ans { color: var(--ok); font-weight: 600; white-space: normal; }
+.match-list { margin: 0; padding-left: 1.6em; }
+.match-row { margin: 0 0 14px; }
+.match-text { margin-bottom: 6px; overflow-wrap: anywhere; }
+.match-row .blank { display: flex; white-space: normal; margin: 0; }
+.match-row select.blank-field { min-width: 9em; }

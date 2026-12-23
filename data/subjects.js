@@ -81,6 +81,9 @@ window.EXAM_SUBJECTS = [
       count: 30, verified: true, note: "코드의 출력을 스스로 적은 뒤 정답과 해설을 펼쳐 봅니다." }
   ] },
   { id: "bizeng", name: "비즈니스영어", examDate: "2026-12-24", sets: [
+    { id: "quiz1-form", title: "Quiz 1 실전 형식 연습 세트 (Day 1~3, 15문항 72점)", group: "Quiz 1 대비",
+      count: 15, verified: false,
+      note: "40분. 이전 학기 Quiz 1과 문항 수, 배점, 유형, 묻는 표현을 같게 맞춘 연습 세트입니다. 문장과 지문은 새로 썼습니다. 보기 목록은 수업 슬라이드의 표현으로 꾸몄고, 실제 퀴즈의 보기 목록은 확인하지 못했습니다. 빈칸·항목 하나에 1점씩 채점합니다(7번은 고른 것이 정답과 완전히 같아야 6점). 입력 문항은 대소문자와 앞뒤 공백만 무시합니다." },
     { id: "quiz1-mock-a", title: "Quiz 1 모의 세트 A (Day 1~2, 15문항 72점)", group: "Quiz 1 대비",
       count: 15, verified: true,
       note: "40분. 범위 Day 1(Work & Jobs), Day 2(Finding a Job, Interviews). 실제 Quiz 1의 범위와 문항 형식은 공지되지 않아 추정입니다. 서술형이라 스스로 푼 뒤 풀이를 펼쳐 봅니다." },

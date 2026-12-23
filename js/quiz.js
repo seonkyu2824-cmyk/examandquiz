@@ -39,7 +39,116 @@
   }
 
   function isObjective(it) {
-    return it.type === "multi" || it.type === "single" || it.type === "ox";
+    return it.type === "multi" || it.type === "single" || it.type === "ox" || it.type === "blanks";
+  }
+
+  // 빈칸형(blanks): kind가 input(직접 입력) / select(지문 속 드롭다운) / match(항목마다 보기 고르기).
+  // state.answers[no]는 빈칸 순서대로의 글 배열. 빈칸 하나씩 채점한다.
+  function normWord(s) {
+    return String(s == null ? "" : s).trim().toLowerCase();
+  }
+  function blankRight(it, i) {
+    var a = state.answers[it.no];
+    var got = Array.isArray(a) ? a[i] : null;
+    if (got == null || normWord(got) === "") return false;
+    // 입력: 대소문자와 앞뒤 공백만 무시. 고르기: 보기 글과 같아야 한다.
+    return it.kind === "input" ? normWord(got) === normWord(it.answer[i]) : got === it.answer[i];
+  }
+  function blanksRight(it) {
+    var n = 0;
+    (it.answer || []).forEach(function (_, i) {
+      if (blankRight(it, i)) n++;
+    });
+    return n;
+  }
+  // 배점(points)이 있는 세트의 얻은 점수. 빈칸형은 빈칸 수로 나눠 준다.
+  function earned(it) {
+    if (it.points == null || state.graded[it.no] == null) return 0;
+    if (it.type === "blanks") return (it.points * blanksRight(it)) / ((it.answer || []).length || 1);
+    return state.graded[it.no] === true ? it.points : 0;
+  }
+  function setBlank(it, i, v) {
+    var a = Array.isArray(state.answers[it.no]) ? state.answers[it.no] : [];
+    a[i] = v;
+    state.answers[it.no] = a;
+    save();
+  }
+  function blankField(it, i) {
+    var saved = Array.isArray(state.answers[it.no]) ? state.answers[it.no][i] : null;
+    var f;
+    if (it.kind === "input") {
+      f = el("input", "blank-field");
+      f.type = "text";
+      f.autocomplete = "off";
+      f.spellcheck = false;
+      f.setAttribute("autocapitalize", "off");
+      f.setAttribute("autocorrect", "off");
+      f.size = 12;
+      f.value = saved || "";
+      f.addEventListener("input", function () {
+        setBlank(it, i, f.value);
+      });
+    } else {
+      f = el("select", "blank-field");
+      var o0 = el("option", null, "선택");
+      o0.value = "";
+      f.appendChild(o0);
+      (it.options || []).forEach(function (opt) {
+        var o = el("option", null, opt);
+        o.value = opt;
+        f.appendChild(o);
+      });
+      f.value = saved || "";
+      f.addEventListener("change", function () {
+        setBlank(it, i, f.value);
+      });
+    }
+    f.dataset.i = i;
+    f.setAttribute("aria-label", "빈칸 " + (i + 1));
+    return f;
+  }
+  function renderBlanks(it, form) {
+    var n = (it.answer || []).length;
+    if (it.optionsNote) form.appendChild(el("p", "hint", "보기: " + it.optionsNote));
+    if (it.kind === "match") {
+      var ol = el("ol", "match-list");
+      (it.rows || []).forEach(function (text, i) {
+        var row = el("li", "match-row");
+        var t = el("div", "match-text");
+        EQ.renderInline(text, t);
+        row.appendChild(t);
+        var w = el("div", "blank");
+        w.appendChild(blankField(it, i));
+        row.appendChild(w);
+        ol.appendChild(row);
+      });
+      form.appendChild(ol);
+      return;
+    }
+    var box = el("div", "rich passage");
+    String(it.passage || "").split(/\n{2,}/).forEach(function (par) {
+      var p = el("p");
+      par.split("\n").forEach(function (line, k) {
+        if (k) p.appendChild(el("br"));
+        line.split(/\((\d+)\)/).forEach(function (seg, j) {
+          if (j % 2 === 0) {
+            if (seg) EQ.renderInline(seg, p.appendChild(el("span")));
+            return;
+          }
+          var i = +seg - 1;
+          if (i < 0 || i >= n) {
+            p.appendChild(document.createTextNode("(" + seg + ")"));
+            return;
+          }
+          var w = el("span", "blank");
+          w.appendChild(el("span", "blank-no", "(" + seg + ")"));
+          w.appendChild(blankField(it, i));
+          p.appendChild(w);
+        });
+      });
+      box.appendChild(p);
+    });
+    form.appendChild(box);
   }
 
   // HTML 조각 세트(v2): 채점 대신 풀이를 본 뒤 "맞음 / 틀림"을 스스로 표시한다.
@@ -75,6 +184,7 @@
     }
     if (it.type === "single") return a != null && (it.answer || []).length === 1 && it.answer[0] === a;
     if (it.type === "ox") return a != null && a === oxAnswer(it);
+    if (it.type === "blanks") return blanksRight(it) === (it.answer || []).length;
     return "shown";
   }
 
@@ -168,6 +278,8 @@
         lab.appendChild(t);
         form.appendChild(lab);
       });
+    } else if (it.type === "blanks") {
+      renderBlanks(it, form);
     } else if (it.type === "ox") {
       var row = el("div", "ox-row");
       ["O", "X"].forEach(function (v) {
@@ -229,7 +341,7 @@
     var res = judge(it);
     state.graded[it.no] = res;
     li.classList.add("done");
-    li.querySelectorAll("input, textarea").forEach(function (x) {
+    li.querySelectorAll("input, textarea, select").forEach(function (x) {
       x.disabled = true;
     });
     var btnRow = li.querySelector(".q-actions");
@@ -239,6 +351,9 @@
     if (res === true) {
       li.classList.add("right");
       sol.appendChild(el("p", "verdict ok", "정답입니다"));
+    } else if (res === false && it.type === "blanks") {
+      li.classList.add("wrong");
+      sol.appendChild(el("p", "verdict ng", (it.answer || []).length + "칸 중 " + blanksRight(it) + "칸 정답"));
     } else if (res === false) {
       li.classList.add("wrong");
       var a = state.answers[it.no];
@@ -254,6 +369,19 @@
         var picked = lab.querySelector("input").checked;
         if (ans.indexOf(n) !== -1 || (n === NONE && !ans.length)) lab.classList.add("is-answer");
         else if (picked) lab.classList.add("is-wrong");
+      });
+      section(sol, "해설", it.explanation);
+    } else if (it.type === "blanks") {
+      sol.appendChild(
+        el("p", "answer", "정답: " + (it.answer || []).map(function (a, i) {
+          return "(" + (i + 1) + ") " + a;
+        }).join("  "))
+      );
+      li.querySelectorAll(".blank-field").forEach(function (f) {
+        var i = +f.dataset.i;
+        var ok = blankRight(it, i);
+        f.classList.add(ok ? "is-answer" : "is-wrong");
+        if (!ok) f.parentNode.appendChild(el("span", "blank-ans", "→ " + it.answer[i]));
       });
       section(sol, "해설", it.explanation);
     } else if (it.type === "ox") {
@@ -552,7 +680,18 @@
     }).length;
     state.score = { correct: correct, total: obj.length, date: new Date().toISOString() };
     save();
-    if (obj.length) {
+    var withPts = items.filter(function (it) {
+      return it.points != null;
+    });
+    if (withPts.length) {
+      var got = 0, full = 0;
+      withPts.forEach(function (it) {
+        got += earned(it);
+        full += it.points;
+      });
+      summary.appendChild(el("p", "score", "점수 " + Math.round(got * 100) / 100 + " / " + full + "점"));
+      summary.appendChild(el("p", "hint", "모두 맞힌 문항 " + correct + " / " + obj.length));
+    } else if (obj.length) {
       summary.appendChild(el("p", "score", "객관식 점수 " + correct + " / " + obj.length));
       if (state.only) {
         var vObj = vis.filter(isObjective);

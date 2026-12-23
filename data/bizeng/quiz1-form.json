@@ -1,0 +1,389 @@
+{
+  "id": "quiz1-form",
+  "subject": "bizeng",
+  "title": "Quiz 1 실전 형식 연습 세트 (Day 1~3, 15문항 72점)",
+  "verified": false,
+  "note": "40분. 이전 학기 Quiz 1과 문항 수, 배점, 유형, 묻는 표현을 같게 맞춘 연습 세트입니다. 문장과 지문은 새로 썼습니다. 보기 목록은 수업 슬라이드의 표현으로 꾸몄고, 실제 퀴즈의 보기 목록은 확인하지 못했습니다. 빈칸·항목 하나에 1점씩 채점합니다(7번은 고른 것이 정답과 완전히 같아야 6점). 입력 문항은 대소문자와 앞뒤 공백만 무시합니다.",
+  "source": {
+    "question": "8. 2학년 겨울학기/01_비즈니스영어/04_시험대비/Quiz1/Quiz1_실전형식_연습세트_문제지.md",
+    "solution": "8. 2학년 겨울학기/01_비즈니스영어/04_시험대비/Quiz1/Quiz1_실전형식_연습세트_사이트용_해설.md"
+  },
+  "items": [
+    {
+      "no": 1,
+      "typeLabel": "1점 · 입력",
+      "points": 1,
+      "body": "Write one word in the blank.",
+      "type": "blanks",
+      "kind": "input",
+      "passage": "Minho worked at a design studio for ten years, but his contract ended last month. He is looking for his next position. At the moment we can say he is 'out of work' or, more gently, '(1) jobs'.",
+      "answer": [
+        "between"
+      ],
+      "explanation": "(1점) — 정답: between\n- **풀이**: out of work(실직 상태)를 부드럽게 말하면 **between jobs**다. 일한 적이 있고 다음 자리를 찾는 사람에게 쓴다.\n- **틀리기 쉬운 답**: lost jobs, without jobs.\n- **근거**: Class 2 슬라이드 25·27쪽(out of work)과 수업 설명."
+    },
+    {
+      "no": 2,
+      "typeLabel": "7점 · 짝짓기",
+      "points": 7,
+      "body": "Is each speaker describing full-time, part-time, permanent or temporary work?",
+      "type": "blanks",
+      "kind": "match",
+      "options": [
+        "Full-time",
+        "Part-time",
+        "Permanent",
+        "Temporary"
+      ],
+      "rows": [
+        "I only work on Monday and Wednesday afternoons, about ten hours a week.",
+        "I joined this bank straight after university, and there is no end date in my contract.",
+        "My hours are 8:30 to 5:30, Monday to Friday.",
+        "I'm covering for a colleague on maternity leave until she comes back in March.",
+        "My contract says 38 hours a week, though I usually do a few more.",
+        "I've been with the company for twenty years, and I plan to stay until I retire.",
+        "They hired me just for the three-month Christmas season."
+      ],
+      "optionsNote": "모든 항목 공통, 여러 번 쓸 수 있다",
+      "answer": [
+        "Part-time",
+        "Permanent",
+        "Full-time",
+        "Temporary",
+        "Full-time",
+        "Permanent",
+        "Temporary"
+      ],
+      "explanation": "(7점, 항목당 1점) — 정답: 1 Part-time / 2 Permanent / 3 Full-time / 4 Temporary / 5 Full-time / 6 Permanent / 7 Temporary\n- **풀이**: **시간**을 말하면 full-time / part-time, **기간**을 말하면 permanent / temporary다. 한 주 근무 시간을 다 채우면 full-time, 끝나는 날이 정해져 있으면 temporary다.\n- **함정**: 5번. 주 38시간은 한 주 근무 전체이므로 Full-time이다. \"시간 수가 적혀 있으면 Part-time\"으로 고르면 틀린다.\n- **근거**: Class 2 슬라이드 30쪽(정의), 33쪽(Activity 3)."
+    },
+    {
+      "no": 3,
+      "typeLabel": "5점 · 짝짓기",
+      "points": 5,
+      "body": "Choose the work pattern that best fits each worker. Use each option once.",
+      "type": "blanks",
+      "kind": "match",
+      "options": [
+        "Shift work",
+        "Working the graveyard shift",
+        "Commuting",
+        "Telecommuting",
+        "Clocking in/on and off"
+      ],
+      "rows": [
+        "A nurse on a hospital ward that is staffed 24 hours a day",
+        "A bank clerk who lives in Incheon and takes the train to an office in Seoul every day",
+        "A translator who lives in Gangneung and works online for a company in Seoul without going to its office",
+        "An office worker in an old-style factory company where a machine records the time everyone arrives and leaves",
+        "A security guard whose working hours are from 11 p.m. to 6 a.m."
+      ],
+      "optionsNote": "각 한 번씩",
+      "answer": [
+        "Shift work",
+        "Commuting",
+        "Telecommuting",
+        "Clocking in/on and off",
+        "Working the graveyard shift"
+      ],
+      "explanation": "(5점, 항목당 1점) — 정답: 1 Shift work / 2 Commuting / 3 Telecommuting / 4 Clocking in/on and off / 5 Working the graveyard shift\n- **풀이**: 24시간 돌아가는 곳은 shift work, 밤 11시~아침 6시쯤의 심야 근무는 graveyard shift다. 집과 직장을 오가면 commuting, 다른 곳에서 온라인으로 일하면 telecommuting, 출퇴근 시각을 기계에 찍으면 clocking in/on and off다.\n- **함정**: 1번과 5번을 바꾸기 쉽다. 보기를 한 번씩만 쓰므로, 시간대가 심야로 못 박힌 쪽이 graveyard shift다.\n- **근거**: Class 2 슬라이드 41쪽(정의), 45쪽(Activity 4)."
+    },
+    {
+      "no": 4,
+      "typeLabel": "7점 · 입력",
+      "points": 7,
+      "body": "Type one word in each blank to complete the text.",
+      "type": "blanks",
+      "kind": "input",
+      "passage": "My name is Jiwoo Han and I work (1) a pharmaceutical company in Songdo. I leave (2) work at 7:30 every morning. I go (3) work by bus, and I usually get (4) work just before 9. I'm normally (5) work until about 7 in the evening. Last winter I had the flu, so I was (6) work for two weeks. I enjoy what I do, so I would hate to be out (7) work.",
+      "answer": [
+        "for",
+        "for",
+        "to",
+        "to",
+        "at",
+        "off",
+        "of"
+      ],
+      "explanation": "(7점, 빈칸당 1점) — 정답: (1) for (2) for (3) to (4) to (5) at (6) off (7) of\n- **풀이**: work **for** + 회사 / leave **for** work / go **to** work / get **to** work / be **at** work / be **off** work(아파서 쉼) / be out **of** work.\n- **함정**: (3) go for work ×. 나서는 것은 leave for, 가는 것은 go to다. (1)은 회사 앞이므로 for다. in은 분야·장소 앞에 쓴다(work in accounting, work in a bank).\n- **근거**: Class 2 슬라이드 13·15쪽(work in / for), 24쪽(leave for, go to, get to, at, off), 25·27쪽(out of work)."
+    },
+    {
+      "no": 5,
+      "typeLabel": "7점 · 드롭다운",
+      "points": 7,
+      "body": "Choose a word for each blank. Use each word only once.",
+      "type": "blanks",
+      "kind": "select",
+      "passage": "I (1) for a furniture company in Daegu. I (2) the customer service department. I am in charge (3) a team of twelve advisers, and about thirty part-time staff work (4) me. Training new advisers is my (5). I (6) with complaints from customers every day, and I'm (7) for the department's yearly budget.",
+      "options": [
+        "deal",
+        "manage",
+        "of",
+        "responsibility",
+        "responsible",
+        "under",
+        "work"
+      ],
+      "optionsNote": "모든 빈칸 공통, 각 한 번씩",
+      "answer": [
+        "work",
+        "manage",
+        "of",
+        "under",
+        "responsibility",
+        "deal",
+        "responsible"
+      ],
+      "explanation": "(7점, 빈칸당 1점) — 정답: (1) work (2) manage (3) of (4) under (5) responsibility (6) deal (7) responsible\n- **풀이**: work for + 회사 / manage + 부서 / in charge **of** / work **under** + 사람 / is my **responsibility** / **deal** with / **responsible** for.\n- **함정**: 단어를 한 번씩만 쓴다. work를 (1)에 쓰고 나면 (5)와 (6)에는 쓸 수 없다. \"~ is my\" 뒤는 명사 responsibility, \"I'm ~ for\" 앞은 형용사 responsible이다.\n- **근거**: Class 2 슬라이드 15~17쪽, 19쪽."
+    },
+    {
+      "no": 6,
+      "typeLabel": "7점 · 입력",
+      "points": 7,
+      "body": "Complete the cover letter. Type one word in each blank.",
+      "type": "blanks",
+      "kind": "input",
+      "passage": "Dear Mr. Lee,\n\nI am writing (1) the (2) of sales assistant advertised on your website. As you can see from my (3) C.V., I will graduate in February with a degree in business administration, and I have two years' (4) working in a campus bookshop. I am confident that I would be able to (5) effectively to your sales team. I look forward to (6) my application further at your (7).\n\nYours sincerely,\nDana Choi",
+      "answer": [
+        "regarding",
+        "position",
+        "enclosed",
+        "experience",
+        "contribute",
+        "discussing",
+        "convenience"
+      ],
+      "explanation": "(7점, 빈칸당 1점) — 정답: (1) regarding (2) position (3) enclosed (4) experience (5) contribute (6) discussing (7) convenience\n- **풀이**: I am writing **regarding** ~ / the **position** of ~ / my **enclosed** C.V. / two years' **experience** / **contribute** to ~ / look forward to **discussing** ~ / at your **convenience**.\n- **함정**: writing to, manager, previous, career, submit, company 같은 단어를 넣기 쉽다. look forward to 뒤는 -ing다.\n- **주의**: 직접 입력이라 철자가 틀리면 0점이다. about, post, attached가 정답으로 인정되는지는 확인하지 못했다. 슬라이드 표현 그대로 쓴다.\n- **근거**: Class 3 슬라이드 61쪽((1)~(4)), Class 3 슬라이드 22쪽과 Class 4 슬라이드 42쪽(contribute). (6)과 (7)은 슬라이드에 없는 관용 표현이다 `[추정]`."
+    },
+    {
+      "no": 7,
+      "typeLabel": "6점 · 복수 선택",
+      "points": 6,
+      "body": "Select every item that normally belongs on a C.V. (résumé).",
+      "type": "multi",
+      "choices": [
+        "Date of birth",
+        "University education",
+        "Photograph",
+        "Gender",
+        "Contact details",
+        "Primary school education",
+        "Related work experience",
+        "High school education",
+        "Name",
+        "Skills",
+        "Casual work experience"
+      ],
+      "answer": [
+        2,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "explanation": "(6점) — 정답: University education, Contact details, Related work experience, High school education, Name, Skills\n- **풀이**: C.V.에는 이름, 연락처, 관련 경력, 학력(대학·고등학교), 기술을 넣는다. Date of birth, Photograph, Gender, Primary school education, Casual work experience는 넣지 않는다.\n- **함정**: Casual work experience. 경력이라도 지원 직무와 관련 없는 것은 넣지 않는다.\n- **근거**: Class 3 슬라이드(C.V. 구성)."
+    },
+    {
+      "no": 8,
+      "typeLabel": "1점 · 단일 선택",
+      "points": 1,
+      "body": "Two C.V.s begin as shown below. Which beginning is better?\n\n**A**\n\n**Curriculum Vitae**\nName: Hyunwoo Seo\nAddress: 25 Daehak-ro, Jongno-gu, Seoul, Korea\nTelephone: 010 0000 1234\nEmail: hyunwoo.seo@example.com\nDate of birth: 3 May 2002\nGender: Male\n\n**B**\n\n**Hyunwoo Seo**\nAddress: 25 Daehak-ro, Jongno-gu, Seoul, Korea\nTelephone: 010 0000 1234\nEmail: hyunwoo.seo@example.com",
+      "type": "single",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "(1점) — 정답: B\n- **풀이**: C.V.의 제목은 \"Curriculum Vitae\"가 아니라 **자기 이름**이다. 생년월일과 성별은 적지 않는다.\n- **근거**: Class 3 슬라이드(C.V. 구성)."
+    },
+    {
+      "no": 9,
+      "typeLabel": "4점 · 짝짓기",
+      "points": 4,
+      "body": "In an interview for the role of marketing assistant at a cosmetics company, the interviewer asks: 'Have you ever had a problem with a colleague? How did you overcome it?' Decide whether each answer is good or bad.",
+      "type": "blanks",
+      "kind": "match",
+      "options": [
+        "Good",
+        "Bad"
+      ],
+      "rows": [
+        "A co-worker and I disagreed about how to run a project. We stopped talking to each other, and each of us just did our own part until it was finished.",
+        "A team member kept missing our internal deadlines. I talked to her privately and found out she had too much work, so we agreed to share some tasks. After that, our reports went out on time.",
+        "Yes, my last manager. She was lazy and rude, and honestly nobody in the office could stand her. I was glad when I moved to another team.",
+        "No, never. I get along with everybody, so I can't think of any problems."
+      ],
+      "optionsNote": "모든 항목 공통",
+      "answer": [
+        "Bad",
+        "Good",
+        "Bad",
+        "Bad"
+      ],
+      "explanation": "(4점, 항목당 1점) — 정답: 1 Bad / 2 Good / 3 Bad / 4 Bad\n- **풀이**: 상대가 얼마나 나빴는지가 아니라 **문제를 어떻게 풀었는지**를 말해야 Good이다. 2번만 문제, 한 일, 결과를 말한다.\n- **Bad인 이유**: 1번은 서로 말을 끊었을 뿐 풀지 않았다. 3번은 상대 험담이다. 4번은 질문에 답하지 않았다.\n- **근거**: Class 4 슬라이드 39쪽."
+    },
+    {
+      "no": 10,
+      "typeLabel": "4점 · 짝짓기",
+      "points": 4,
+      "body": "In an interview for the role of accountant at a trading company, the interviewer asks: 'What are your strengths and weaknesses?' Decide whether each answer is good or bad.",
+      "type": "blanks",
+      "kind": "match",
+      "options": [
+        "Good",
+        "Bad"
+      ],
+      "rows": [
+        "My strength is that I'm very organised. As for weaknesses, I honestly can't think of any.",
+        "I'm friendly and I work well in a team. My weakness is that I'm careless with figures, so my calculations are often wrong.",
+        "My strength is that I'm a hard worker. That's my weakness too: I work too much, so I need to learn to take a break sometimes.",
+        "My main strength is that I plan my work carefully. I used to be nervous about giving presentations, so I joined a speaking club and practised every week. Now I present to groups with confidence."
+      ],
+      "optionsNote": "모든 항목 공통",
+      "answer": [
+        "Bad",
+        "Bad",
+        "Bad",
+        "Good"
+      ],
+      "explanation": "(4점, 항목당 1점) — 정답: 1 Bad / 2 Bad / 3 Bad / 4 Good\n- **풀이**: 약점은 **극복한 약점**을 말한다. 4번만 그렇다.\n- **Bad인 이유**: 1번은 약점이 없다고 한다. 2번은 실제 약점이고, 회계 직무의 핵심(숫자)이라 더 나쁘다. 3번은 \"I work too hard\"식 답으로 수업에서 하지 말라고 한 것이다.\n- **근거**: Class 4 슬라이드 37쪽."
+    },
+    {
+      "no": 11,
+      "typeLabel": "7점 · 짝짓기",
+      "points": 7,
+      "body": "What is each speaker talking about? Choose the matching expression.",
+      "type": "blanks",
+      "kind": "match",
+      "options": [
+        "chamber of commerce",
+        "commercial disaster",
+        "commercial land",
+        "commercial television",
+        "corporate culture",
+        "corporate headquarters",
+        "corporate image",
+        "corporate ladder",
+        "corporate logo",
+        "corporate profits"
+      ],
+      "rows": [
+        "Our company symbol is a blue wave with the letters 'HS'. You can see it on every business card and envelope.",
+        "The new product was a terrible mistake. It lost the company millions, and the factory had to close.",
+        "All our major decisions are made at the main office in Busan, where the CEO and the directors work.",
+        "We'd like the public to think of us as friendly and environmentally responsible.",
+        "Owners of shops and small firms in our town belong to this group. It holds regular meetings and supports businesses in the area.",
+        "I started as a trainee and became a team leader, and I'm aiming for a director's job next.",
+        "Nobody is allowed to build houses in this zone. It's reserved for offices and factories."
+      ],
+      "optionsNote": "모든 항목 공통, 쓰지 않는 보기가 있다",
+      "answer": [
+        "corporate logo",
+        "commercial disaster",
+        "corporate headquarters",
+        "corporate image",
+        "chamber of commerce",
+        "corporate ladder",
+        "commercial land"
+      ],
+      "explanation": "(7점, 항목당 1점) — 정답: 1 corporate logo / 2 commercial disaster / 3 corporate headquarters / 4 corporate image / 5 chamber of commerce / 6 corporate ladder / 7 commercial land\n- **풀이**: 상징 그림은 logo, 큰돈을 잃은 실패는 commercial disaster, 본사는 headquarters, 대중이 보는 인상은 image, 지역 기업을 돕는 모임은 chamber of commerce, 승진 단계는 corporate ladder, 사무실·공장용 땅은 commercial land다.\n- **함정**: 5번을 corporate culture로 고르기 쉽다. corporate culture는 회사 안의 행동·사고방식이다.\n- **주의**: 실제 문항에서 \"여러 나라에서 사업한다\"는 단서가 나오고 보기에 multinational이 있으면 그쪽이 답일 수 있다.\n- **근거**: Class 5 슬라이드 11쪽(multinationals), 12·14쪽(corporate + 명사), 15쪽(chambers of commerce), 16·18쪽(commercial + 명사)."
+    },
+    {
+      "no": 12,
+      "typeLabel": "6점 · 드롭다운",
+      "points": 6,
+      "body": "Choose the best option for each blank.",
+      "type": "blanks",
+      "kind": "select",
+      "passage": "Thirty years ago, the country's railways, power stations and steel plants were all nationalised: they were owned by the (1). Many of them were slow, inefficient and (2). In the 1990s the government began to (3) them, although it was hard to find (4) who wanted to buy the older companies. Today more and more people are happy to take a chance and (5) their own money on new business ideas, and an enterprise (6) is developing.",
+      "options": [
+        "bureaucratic",
+        "commerce",
+        "culture",
+        "investors",
+        "nation",
+        "nationalise",
+        "privatise",
+        "risk",
+        "save",
+        "state"
+      ],
+      "optionsNote": "모든 빈칸 공통, 쓰지 않는 보기가 있다",
+      "answer": [
+        "state",
+        "bureaucratic",
+        "privatise",
+        "investors",
+        "risk",
+        "culture"
+      ],
+      "explanation": "(6점, 빈칸당 1점) — 정답: (1) state (2) bureaucratic (3) privatise (4) investors (5) risk (6) culture\n- **풀이**: owned by the **state**(= state-owned) / inefficient and **bureaucratic** / **privatise**(nationalised의 반대) / find **investors** / **risk** money on ~ / enterprise **culture**.\n- **함정**: (1) nation ×, (5) save ×, (6) commerce ×. 수업 표현은 state-owned, enterprise culture다.\n- **근거**: Class 5 슬라이드 19쪽, 20쪽. (5) risk는 \"use of money to take risks\"에서 온 답이다 `[추정]`."
+    },
+    {
+      "no": 13,
+      "typeLabel": "1점 · 단일 선택",
+      "points": 1,
+      "body": "People sometimes confuse this kind of organisation with a *loss-making* company, but it is not trying to make a profit in the first place. What is it?",
+      "type": "single",
+      "choices": [
+        "Big business",
+        "Multinationals",
+        "Non-profit organisations",
+        "Enterprise zones",
+        "Sole traders"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "(1점) — 정답: Non-profit organisations\n- **풀이**: non-profit organisation은 처음부터 이익을 목표로 하지 않는 단체다. 이익을 내려다 못 내는 loss-making company와 다르다.\n- **근거**: Class 5 슬라이드 36쪽."
+    },
+    {
+      "no": 14,
+      "typeLabel": "5점 · 입력",
+      "points": 5,
+      "body": "Write one word in each blank to complete the text.",
+      "type": "blanks",
+      "kind": "input",
+      "passage": "Warm Meals is a non-(1) organisation that delivers free lunches to elderly people who live alone. It is one of the best-known charities in the (2) sector. Most of the cooking and delivery is done by (3), who are not paid for their time. The organisation receives no government money: it depends on private (4) and on (5)-raising events such as charity concerts.",
+      "answer": [
+        "profit",
+        "voluntary",
+        "volunteers",
+        "donations",
+        "fund"
+      ],
+      "explanation": "(5점, 빈칸당 1점) — 정답: (1) profit (2) voluntary (3) volunteers (4) donations (5) fund\n- **풀이**: non-**profit** organisation / **voluntary** sector(자선 단체들의 부문) / **volunteers**(무급 봉사자) / private **donations** / **fund**-raising.\n- **함정**: (2) public ×. public sector는 정부 부문이다. (4) volunteering ×.\n- **주의**: 직접 입력이다. volunteers와 donations는 복수형으로 쓴다.\n- **근거**: Class 5 슬라이드 36쪽."
+    },
+    {
+      "no": 15,
+      "typeLabel": "4점 · 짝짓기",
+      "points": 4,
+      "body": "What type of organisation is each of these?",
+      "type": "blanks",
+      "kind": "match",
+      "options": [
+        "Freelancer",
+        "Inc.",
+        "Mutual",
+        "Partnership",
+        "PLC"
+      ],
+      "rows": [
+        "A graphic designer who works alone from a home studio and takes jobs from several different clients",
+        "A big American company whose shares are owned by outside shareholders",
+        "Three accountants who own and run a firm together, with no other shareholders",
+        "A very large British company whose shares anyone can buy and sell on the stock market"
+      ],
+      "optionsNote": "모든 항목 공통, 쓰지 않는 보기가 있다",
+      "answer": [
+        "Freelancer",
+        "Inc.",
+        "Partnership",
+        "PLC"
+      ],
+      "explanation": "(4점, 항목당 1점) — 정답: 1 Freelancer / 2 Inc. / 3 Partnership / 4 PLC\n- **풀이**: 혼자 여러 곳의 일을 받으면 freelancer, 미국식 대기업 표기는 Inc., 전문직이 함께 소유·운영하고 다른 주주가 없으면 partnership, 누구나 증시에서 주식을 사고팔 수 있으면 PLC다. Mutual은 가입자가 member이고 주주가 없는 회사다.\n- **주의**: 실제 보기에 sole owner나 sole trader가 있으면 1번의 답이 될 수 있다.\n- **근거**: Class 5 슬라이드 31쪽(Activity 5)과 회사 형태 슬라이드."
+    }
+  ]
+}
