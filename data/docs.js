@@ -2,46 +2,24 @@
 window.EXAM_DOCS = [
   {
     "subject": "bizeng",
-    "title": "Quiz 1 표현 치팅차트 (PDF, A4 5쪽) · 검증 전",
-    "note": "Day 1~3 연어·고정 표현. ★는 지난 Quiz 1 족보에 나온 표현.",
-    "kind": "pdf",
-    "file": "docs/bizeng/quiz1-expressions.pdf",
-    "sizeKB": 280,
-    "updated": "2026-12-23",
-    "v": "20261223220653",
-    "source": "Quiz1_표현_치팅차트_사이트용_v2.pdf"
-  },
-  {
-    "subject": "bizeng",
     "title": "Quiz 1 표현 치팅차트 (화면으로 보기) · 검증 전",
-    "note": "위 PDF와 같은 자료.",
+    "note": "",
     "kind": "md",
     "file": "docs/bizeng/quiz1-expressions.md",
     "sizeKB": 13,
-    "updated": "2026-12-23",
-    "v": "20261223220637",
+    "updated": "2026-12-24",
+    "v": "20261224151036",
     "source": "Quiz1_표현_치팅차트_사이트용.md"
   },
   {
     "subject": "bizeng",
-    "title": "Quiz 1 치팅시트 (PDF, A4 2쪽) · 검증 전",
-    "note": "지난 Quiz 1 족보 15문항의 답과 문장 단서. ? 표시는 추정 답.",
-    "kind": "pdf",
-    "file": "docs/bizeng/quiz1-cheatsheet.pdf",
-    "sizeKB": 143,
-    "updated": "2026-12-23",
-    "v": "20261223215939",
-    "source": "Quiz1_치팅시트_사이트용.pdf"
-  },
-  {
-    "subject": "bizeng",
     "title": "Quiz 1 치팅시트 (화면으로 보기) · 검증 전",
-    "note": "위 PDF와 같은 자료.",
+    "note": "",
     "kind": "md",
     "file": "docs/bizeng/quiz1-cheatsheet.md",
     "sizeKB": 6,
-    "updated": "2026-12-23",
-    "v": "20261223215937",
+    "updated": "2026-12-24",
+    "v": "20261224151248",
     "source": "Quiz1_치팅시트_사이트용.md"
   },
   {
@@ -51,8 +29,8 @@ window.EXAM_DOCS = [
     "kind": "md",
     "file": "docs/bizeng/quiz1-jokbo.md",
     "sizeKB": 10,
-    "updated": "2026-12-23",
-    "v": "20261223220637",
+    "updated": "2026-12-24",
+    "v": "20261224151248",
     "source": "Quiz1_족보분석_사이트용.md"
   },
   {

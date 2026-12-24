@@ -7,19 +7,19 @@
 | 번 | 점 | 답 |
 |---|---|---|
 | 1 | 1 | **between** (jobs) |
-| 2 | 7 | Part-time / Permanent / Full-time / Temporary / **Full-time** / Permanent / Temporary |
-| 3 | 5 | **Shift work** / Commuting / Telecommuting / Clocking in/on and off / **Working the graveyard shift** |
-| 4 | 7 | **for / for / to / to / at / off / of** |
-| 5 | 7 | work / manage / of / under / **responsibility** / **deal** / responsible |
-| 6 | 7 | **regarding / position / enclosed / experience / contribute / discussing? / convenience?** |
+| 2 | 7 | Part-time / Permanent / Full-time / Temporary / Full-time / Permanent / Temporary |
+| 3 | 5 | Shift work / Commuting / Telecommuting / Clocking in/on and off / Working the graveyard shift |
+| 4 | 7 | for / for / to / to / at / off / of |
+| 5 | 7 | work / manage / of / under / responsibility / deal / responsible |
+| 6 | 7 | regarding / position / enclosed / experience / contribute / discussing? / convenience? |
 | 7 | 6 | University education, Contact details, Related work experience, High school education, Name, Skills |
-| 8 | 1 | **B** (이름이 제목, 생년월일·성별 없음) |
-| 9 | 4 | Bad / Bad / **Good** / Bad |
-| 10 | 4 | Bad / Bad / Bad / **Good** |
-| 11 | 7 | corporate logo / commercial disaster / corporate headquarters? / corporate image / **chamber of commerce** / corporate ladder / commercial land |
-| 12 | 6 | **state** / bureaucratic / privatise / investors / **risk?** / **culture** |
-| 13 | 1 | **Non-profit organisations** |
-| 14 | 5 | profit / **voluntary** / volunteers / **donations** / fund |
+| 8 | 1 | B (이름이 제목, 생년월일·성별 없음) |
+| 9 | 4 | Bad / Bad / Good / Bad |
+| 10 | 4 | Bad / Bad / Bad / Good |
+| 11 | 7 | corporate logo / commercial disaster / corporate headquarters? / corporate image / chamber of commerce / corporate ladder / commercial land |
+| 12 | 6 | state / bureaucratic / privatise / investors / risk? / culture |
+| 13 | 1 | Non-profit organisations |
+| 14 | 5 | profit / voluntary / volunteers / donations / fund |
 | 15 | 4 | Freelancer / Inc. / Partnership / PLC |
 
 ## 문장 단서 → 답
@@ -65,15 +65,15 @@
 - lost a fortune, company collapsed → commercial disaster
 - based in England, operate in over 40 countries → corporate headquarters? (보기에 multinational이 있으면 그쪽일 수 있다)
 - seen as expensive but best quality → corporate image
-- meet once a month, help local businesses → **chamber of commerce**
+- meet once a month, help local businesses → chamber of commerce
 - working my way up, hope to be a director → corporate ladder
 - can't live here, industrial purposes → commercial land
 
 **12번** owned by the **state** / inefficient and **bureaucratic** / trying to **privatise** / find **investors** / **risk**? their money / enterprise **culture**
-- 함정: nation(×), save(×), commerce(×)
+- 기준: owned by the state / take risks / enterprise culture
 
 **14번** non-**profit** / **voluntary** sector / **volunteers** / private **donations** / **fund**-raising
-- 함정: public sector(×), volunteering(×)
+- 기준: 자선 단체 부문 = voluntary sector / private + 명사 donations
 
 **15번**
 - works alone from home → Freelancer (보기에 Sole owner가 있으면 그것도 같은 뜻)

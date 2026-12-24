@@ -3,24 +3,24 @@
 - **★** 이전 학기 Quiz 1 족보에 나온 표현. **◆** 교수가 수업 중 "quiz"를 언급한 대목. 표시 없음은 같은 슬라이드·활동에 있는 이웃 표현으로, 문항이 바뀌면 대신 나올 수 있다.
 - 족보 15문항은 모두 Class 2~5에서 나왔다. 급하면 ★만 본다.
 
-## 먼저 볼 14개 (족보에서 점수가 갈린 곳 가운데 수업자료에 있는 것)
+## 먼저 볼 14개 (족보에 나온 표현 가운데 꼴이 헷갈리는 것)
 
-| 표현 | 틀리기 쉬운 꼴 |
+| 표현 | 가르는 기준 |
 |---|---|
-| out of work = **between jobs** | lost jobs × |
-| leave **for** work / go **to** work / get **to** work | go for work × |
+| out of work = **between jobs** | |
+| leave **for** work / go **to** work / get **to** work | 나서다 leave for, 가다 go to |
 | be **at** work / be **off** work | |
 | in charge **of** / responsible **for** | responsible of × |
-| **deal with** people | 이 칸에 work ×(work는 다른 칸에 쓴다) |
+| **deal with** people | 사람을 상대하다 |
 | is my **responsibility** | |
-| I am writing **regarding** the **position** of | writing to the manager × |
-| my **enclosed** C.V. | previous × |
-| several years' **experience** | career × |
-| **chamber of commerce** (지역 기업을 돕는 모임) | corporate culture × |
-| **state**-owned / owned by the state | nation × |
-| enterprise **culture** | commerce × |
-| **voluntary** sector | public sector × |
-| private **donations** | volunteering × |
+| I am writing **regarding** the **position** of | ~에 관하여 / 직책 앞 |
+| my **enclosed** C.V. | 동봉한 |
+| several years' **experience** | 경력 기간을 말하는 고정 표현 |
+| **chamber of commerce** (지역 기업을 돕는 모임) | |
+| **state**-owned / owned by the state | 국가 소유 |
+| enterprise **culture** | 돈벌이 활동을 장려하는 분위기 |
+| **voluntary** sector | 자선 단체들이 이루는 부문 |
+| private **donations** | private + 명사 |
 
 ---
 
@@ -41,7 +41,7 @@
 | be **in** work | 직업이 있다(employed) | |
 | be **out of** work ★ | 실직 상태(unemployed, jobless) | |
 | **between jobs** ★ | 구직 중. out of work의 부드러운 말 | 일한 적이 있는 사람만 쓴다 |
-| do some work | work는 불가산 | a work ×, temporary works × |
+| do some work | work는 불가산 | a work × |
 
 ### 직무 설명 ★ (족보 5번, 7점)
 
