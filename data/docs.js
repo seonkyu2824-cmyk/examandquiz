@@ -3,7 +3,7 @@ window.EXAM_DOCS = [
   {
     "subject": "bizeng",
     "title": "Quiz 1 표현 치팅차트 (PDF, A4 5쪽) · 검증 전",
-    "note": "Day 1~3 연어·고정 표현. ★는 지난 Quiz 1 족보에 나온 표현. 비즈니스영어팀 검수 전.",
+    "note": "Day 1~3 연어·고정 표현. ★는 지난 Quiz 1 족보에 나온 표현.",
     "kind": "pdf",
     "file": "docs/bizeng/quiz1-expressions.pdf",
     "sizeKB": 280,
@@ -25,7 +25,7 @@ window.EXAM_DOCS = [
   {
     "subject": "bizeng",
     "title": "Quiz 1 치팅시트 (PDF, A4 2쪽) · 검증 전",
-    "note": "지난 Quiz 1 족보 15문항의 답과 문장 단서. ? 표시는 추정 답. 비즈니스영어팀 검수 전.",
+    "note": "지난 Quiz 1 족보 15문항의 답과 문장 단서. ? 표시는 추정 답.",
     "kind": "pdf",
     "file": "docs/bizeng/quiz1-cheatsheet.pdf",
     "sizeKB": 143,
@@ -47,7 +47,7 @@ window.EXAM_DOCS = [
   {
     "subject": "bizeng",
     "title": "Quiz 1 족보 분석 · 검증 전",
-    "note": "족보 문항별 답과 근거. [추정] 표시가 있는 답은 확정이 아님. 비즈니스영어팀 검수 전.",
+    "note": "족보 문항별 답과 근거. [추정] 표시가 있는 답은 확정이 아님.",
     "kind": "md",
     "file": "docs/bizeng/quiz1-jokbo.md",
     "sizeKB": 10,
@@ -58,7 +58,7 @@ window.EXAM_DOCS = [
   {
     "subject": "bizeng",
     "title": "퀴즈 직전 복습 5문항 (모의 세트 B 뒤) · 검증 전",
-    "note": "문항과 정답이 한 화면에 함께 나옵니다. 비즈니스영어팀 검수 전.",
+    "note": "문항과 정답이 한 화면에 함께 나옵니다.",
     "kind": "md",
     "file": "docs/bizeng/quiz1-review5.md",
     "sizeKB": 3,
